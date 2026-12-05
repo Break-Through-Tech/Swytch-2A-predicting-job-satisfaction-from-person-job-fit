@@ -1,0 +1,4 @@
+task,comparison,change,lower,upper
+Binary,Training-selected model minus earlier fixed-setting job-conditions forest,-0.018859892632937025,-0.0436839849143875,0.0035444552213741713
+Four-class,Training-selected model minus earlier fixed-setting job-conditions forest,-0.008151829025584978,-0.03709912696775041,0.019587344513441837
+Four-class,Tuned job-conditions forest minus earlier fixed-setting job-conditions forest,0.014590655124865348,-0.002583778423555516,0.030801041695580147

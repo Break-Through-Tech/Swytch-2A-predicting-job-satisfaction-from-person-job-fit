@@ -1,0 +1,43 @@
+{
+  "sample": "Training only; no test outcomes used for this exploration.",
+  "training_n": 2742,
+  "complete_core_pairs_n": 2609,
+  "mapped_training_n": 1606,
+  "minimum_field_n_for_charts": 50,
+  "gap_vs_original_satisfaction_spearman_rho": 0.40183491856566994,
+  "direction": "Original satisfaction codes run from 1 best to 7 worst; positive rho means more gaps accompany worse satisfaction.",
+  "wave_correlations": [
+    {
+      "year": 1989,
+      "n": 607,
+      "spearman_rho": 0.4713687972219954
+    },
+    {
+      "year": 1997,
+      "n": 586,
+      "spearman_rho": 0.3989954177802018
+    },
+    {
+      "year": 2005,
+      "n": 744,
+      "spearman_rho": 0.3294869955499787
+    },
+    {
+      "year": 2015,
+      "n": 672,
+      "spearman_rho": 0.4073701050748571
+    }
+  ],
+  "field_group_count": 12,
+  "eligible_field_respondents": 1266,
+  "field_vs_top_class_chi_square": {
+    "chi2": 16.73190110542306,
+    "df": 11,
+    "p": 0.11605981007228271,
+    "cramers_v": 0.11496239204219112,
+    "min_expected_count": 9.023696682464456
+  },
+  "field_means_ecological_spearman_rho": 0.25874125874125875,
+  "interpretation": "Exploratory and unweighted. Raw associations do not control for other differences or establish causes. Conventional chi-square and Wilson intervals assume independent respondents; occupation clustering and survey design are not modeled. No multiple-comparison adjustment; field patterns are examples for future study, not established rankings.",
+  "analysis_sha256": "87a45fa602c36cc65c3141111936911acebc634e243394ebce4e014b4a0f78c5"
+}

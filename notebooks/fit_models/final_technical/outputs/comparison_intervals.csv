@@ -1,0 +1,91 @@
+task,subset,added,reference,metric,change,lower,upper
+Binary,all_test,Unmet flags (7),Baseline,average_precision,0.06464699643475336,0.017048532839327373,0.11846884397935174
+Binary,all_test,Unmet share (7),Baseline,average_precision,0.052302204933908414,0.02066093221133704,0.08764071928505936
+Binary,all_test,Severity score (7),Unmet share (7),average_precision,0.020659012879502336,-0.008449124390363043,0.05100976221212315
+Binary,all_test,Weighted severity (7),Unmet share (7),average_precision,0.0046428339525039775,-0.025905111009284276,0.03440994473825019
+Binary,all_test,Weighted severity (7),Severity score (7),average_precision,-0.01601617892699836,-0.040372826936191,0.005047213938377273
+Binary,all_test,Weighted severity (7),Unmet flags (7),average_precision,-0.007701957548340965,-0.04890906438130805,0.027710468131002242
+Binary,all_test,Unmet share (7),Unmet flags (7),average_precision,-0.012344791500844943,-0.04751157163786095,0.018179976292898567
+Binary,all_test,Unmet flags (8),Unmet flags (7),average_precision,-0.009921637706898412,-0.020415966299937607,0.0031151409306710686
+Binary,all_test,ISSP fit + O*NET,Unmet flags (8),average_precision,0.01947561074326959,0.0051263512185149565,0.038060871043550264
+Binary,all_test,O*NET autonomy + shortfall,O*NET autonomy,average_precision,0.004108323661999869,-0.0045883850102983095,0.014331854587359348
+Binary,all_test,Job conditions,Unmet flags (8),average_precision,0.12182147735501758,0.056169925350603084,0.18493515886206105
+Binary,all_test,Conditions + priorities,Job conditions,average_precision,-0.01297561493962529,-0.026447020303733512,0.006763189796469249
+Binary,all_test,Components + fit,Conditions + priorities,average_precision,0.0013996806559368191,-0.012819216614463284,0.01570295752858948
+Binary,all_test,Components + severity score,Conditions + priorities,average_precision,0.004919961873335876,-0.013519070977156518,0.023596423521734338
+Binary,all_test,Components + weighted score,Conditions + priorities,average_precision,0.0015080083822741064,-0.015720248591920095,0.018524031215890163
+Binary,complete_pairs_test,Unmet flags (7),Baseline,average_precision,0.06620591876284226,0.010854670786565889,0.11859079077159222
+Binary,complete_pairs_test,Unmet share (7),Baseline,average_precision,0.05536240786140356,0.020647858336141252,0.09148526008989066
+Binary,complete_pairs_test,Severity score (7),Unmet share (7),average_precision,0.019222570044817366,-0.010884594601703079,0.050634689310755154
+Binary,complete_pairs_test,Weighted severity (7),Unmet share (7),average_precision,0.006011947625174319,-0.023419602670754457,0.03662183089082475
+Binary,complete_pairs_test,Weighted severity (7),Severity score (7),average_precision,-0.013210622419643048,-0.03926430286852832,0.008600626243844256
+Binary,complete_pairs_test,Weighted severity (7),Unmet flags (7),average_precision,-0.004831563276264383,-0.043164639762934734,0.031977090321406776
+Binary,complete_pairs_test,Unmet share (7),Unmet flags (7),average_precision,-0.010843510901438702,-0.04156035161197449,0.02191976091733855
+Binary,complete_pairs_test,Unmet flags (8),Unmet flags (7),average_precision,-0.009789952523665102,-0.018978180930207065,0.00218193845264069
+Binary,complete_pairs_test,ISSP fit + O*NET,Unmet flags (8),average_precision,0.020358027249004595,0.004477973485096256,0.03836049094281395
+Binary,complete_pairs_test,O*NET autonomy + shortfall,O*NET autonomy,average_precision,0.00446249010992994,-0.006090100880619027,0.016547505788009963
+Binary,complete_pairs_test,Job conditions,Unmet flags (8),average_precision,0.11642286338698798,0.04840739964933735,0.18219733028861987
+Binary,complete_pairs_test,Conditions + priorities,Job conditions,average_precision,-0.013156501916920527,-0.028633764454524965,0.004509290811583614
+Binary,complete_pairs_test,Components + fit,Conditions + priorities,average_precision,0.0009362778299041308,-0.012671082994456143,0.017331565861201093
+Binary,complete_pairs_test,Components + severity score,Conditions + priorities,average_precision,0.005242523013146816,-0.013995136765095987,0.026864923152063774
+Binary,complete_pairs_test,Components + weighted score,Conditions + priorities,average_precision,0.0027342383707029683,-0.015068425695738524,0.022636597182486416
+Binary,matched_autonomy_test,Unmet flags (7),Baseline,average_precision,0.0829738768948616,0.03428888066379721,0.14346566878196776
+Binary,matched_autonomy_test,Unmet share (7),Baseline,average_precision,0.06727045726230793,0.036710505930210365,0.11290102552633154
+Binary,matched_autonomy_test,Severity score (7),Unmet share (7),average_precision,0.02496550972930578,-0.0038935805645500528,0.05962277405159968
+Binary,matched_autonomy_test,Weighted severity (7),Unmet share (7),average_precision,0.023850625173697015,-0.010378614135308162,0.055297308226981416
+Binary,matched_autonomy_test,Weighted severity (7),Severity score (7),average_precision,-0.0011148845556087639,-0.027002043645464817,0.022133082358892536
+Binary,matched_autonomy_test,Weighted severity (7),Unmet flags (7),average_precision,0.008147205541143343,-0.039991715999722344,0.05524895927085712
+Binary,matched_autonomy_test,Unmet share (7),Unmet flags (7),average_precision,-0.015703419632553672,-0.05699248481375313,0.021692291635725794
+Binary,matched_autonomy_test,Unmet flags (8),Unmet flags (7),average_precision,-0.00607342001750899,-0.021307006240924898,0.007179655652120501
+Binary,matched_autonomy_test,ISSP fit + O*NET,Unmet flags (8),average_precision,0.03208206562435212,0.009474189165257774,0.0598860452907674
+Binary,matched_autonomy_test,O*NET autonomy + shortfall,O*NET autonomy,average_precision,0.005591316646986977,-0.009717470889234405,0.023822564906528634
+Binary,matched_autonomy_test,Job conditions,Unmet flags (8),average_precision,0.12195695746108337,0.03711107066712756,0.21273909402763425
+Binary,matched_autonomy_test,Conditions + priorities,Job conditions,average_precision,-0.017078300282527326,-0.04020190586807802,-0.0003156890878806873
+Binary,matched_autonomy_test,Components + fit,Conditions + priorities,average_precision,0.010695526903447883,-0.011051284039079,0.034531875803738295
+Binary,matched_autonomy_test,Components + severity score,Conditions + priorities,average_precision,0.01064260592895755,-0.012981844729384752,0.03128596541773324
+Binary,matched_autonomy_test,Components + weighted score,Conditions + priorities,average_precision,0.0033440142580294374,-0.019269362179606977,0.026079812161205366
+Four-class,all_test,Unmet flags (7),Baseline,macro_f1,0.11555171853098445,0.08309636849186756,0.15210737989683032
+Four-class,all_test,Unmet share (7),Baseline,macro_f1,0.047320487895403995,0.01878496875424948,0.07887575828740699
+Four-class,all_test,Severity score (7),Unmet share (7),macro_f1,0.07081378903715557,0.0474826309030683,0.09283750933148624
+Four-class,all_test,Weighted severity (7),Unmet share (7),macro_f1,0.07763514377715391,0.053532630765361904,0.10421208233249663
+Four-class,all_test,Weighted severity (7),Severity score (7),macro_f1,0.006821354739998342,-0.018527632883013505,0.03420799046683241
+Four-class,all_test,Weighted severity (7),Unmet flags (7),macro_f1,0.009403913141573461,-0.0214154658390743,0.042405478788252945
+Four-class,all_test,Unmet share (7),Unmet flags (7),macro_f1,-0.06823123063558045,-0.09893174861163825,-0.04054238504952902
+Four-class,all_test,Unmet flags (8),Unmet flags (7),macro_f1,-0.0015024836238096695,-0.019119760844580943,0.015589701889835257
+Four-class,all_test,ISSP fit + O*NET,Unmet flags (8),macro_f1,-0.007253103312781839,-0.02526534944468455,0.008047086859265567
+Four-class,all_test,O*NET autonomy + shortfall,O*NET autonomy,macro_f1,-0.010358143398592867,-0.025719434305056674,0.004816474587439453
+Four-class,all_test,Job conditions,Unmet flags (8),macro_f1,0.06259237923578143,0.024757331973103737,0.09754323501333126
+Four-class,all_test,Conditions + priorities,Job conditions,macro_f1,-0.01875393792583835,-0.03838108618370258,-0.00017358435860873446
+Four-class,all_test,Components + fit,Conditions + priorities,macro_f1,0.01543237245090634,-0.003306832822806736,0.03475892006554846
+Four-class,all_test,Components + severity score,Conditions + priorities,macro_f1,0.008563241828418111,-0.01262010093768206,0.027964347230675268
+Four-class,all_test,Components + weighted score,Conditions + priorities,macro_f1,0.006952248848592302,-0.012071667429038382,0.026751103016216696
+Four-class,complete_pairs_test,Unmet flags (7),Baseline,macro_f1,0.11231608736905285,0.0772673857526384,0.1484791975633038
+Four-class,complete_pairs_test,Unmet share (7),Baseline,macro_f1,0.04689936274602918,0.018330334583217017,0.07842348092189935
+Four-class,complete_pairs_test,Severity score (7),Unmet share (7),macro_f1,0.07267425572411018,0.0485036663343311,0.09914036756247495
+Four-class,complete_pairs_test,Weighted severity (7),Unmet share (7),macro_f1,0.08079836529018469,0.05192812650996249,0.10628318094382401
+Four-class,complete_pairs_test,Weighted severity (7),Severity score (7),macro_f1,0.008124109566074511,-0.018573572296228368,0.030244178419672856
+Four-class,complete_pairs_test,Weighted severity (7),Unmet flags (7),macro_f1,0.015381640667161023,-0.021177876237530712,0.047647142157848474
+Four-class,complete_pairs_test,Unmet share (7),Unmet flags (7),macro_f1,-0.06541672462302367,-0.09432192847290223,-0.038757906667852664
+Four-class,complete_pairs_test,Unmet flags (8),Unmet flags (7),macro_f1,-0.0004133925100677227,-0.018687358550168905,0.017500453975959313
+Four-class,complete_pairs_test,ISSP fit + O*NET,Unmet flags (8),macro_f1,-0.00850301657616892,-0.025868235602336066,0.008598233074444628
+Four-class,complete_pairs_test,O*NET autonomy + shortfall,O*NET autonomy,macro_f1,-0.00943366690319336,-0.024225601744764104,0.005105065276058737
+Four-class,complete_pairs_test,Job conditions,Unmet flags (8),macro_f1,0.05888648207661007,0.023663982910032955,0.09160013595084665
+Four-class,complete_pairs_test,Conditions + priorities,Job conditions,macro_f1,-0.02041442082507794,-0.03876230043498638,-0.0009020119392316684
+Four-class,complete_pairs_test,Components + fit,Conditions + priorities,macro_f1,0.018043554184079658,-0.0008263279589611572,0.036249870944715885
+Four-class,complete_pairs_test,Components + severity score,Conditions + priorities,macro_f1,0.009869620451085803,-0.011292312398478556,0.029665623777632
+Four-class,complete_pairs_test,Components + weighted score,Conditions + priorities,macro_f1,0.00850877181457721,-0.011936387816665022,0.029161287174664208
+Four-class,matched_autonomy_test,Unmet flags (7),Baseline,macro_f1,0.11795712741675196,0.07004709547390124,0.16819335887613135
+Four-class,matched_autonomy_test,Unmet share (7),Baseline,macro_f1,0.05534439334422192,0.01317092352997688,0.09316260198272842
+Four-class,matched_autonomy_test,Severity score (7),Unmet share (7),macro_f1,0.06135677667394834,0.03173731309590416,0.08841716967038933
+Four-class,matched_autonomy_test,Weighted severity (7),Unmet share (7),macro_f1,0.08447160793952091,0.054679221592800864,0.11584214246133515
+Four-class,matched_autonomy_test,Weighted severity (7),Severity score (7),macro_f1,0.023114831265572566,-0.005722208370101592,0.051219414731821226
+Four-class,matched_autonomy_test,Weighted severity (7),Unmet flags (7),macro_f1,0.02185887386699087,-0.020508743344859345,0.060537907844863896
+Four-class,matched_autonomy_test,Unmet share (7),Unmet flags (7),macro_f1,-0.06261273407253004,-0.09900266356304346,-0.02832392488691698
+Four-class,matched_autonomy_test,Unmet flags (8),Unmet flags (7),macro_f1,-0.0005439243111235448,-0.022525138347421664,0.020663235661693004
+Four-class,matched_autonomy_test,ISSP fit + O*NET,Unmet flags (8),macro_f1,0.0007195802446193778,-0.023896425904770067,0.02403897605366556
+Four-class,matched_autonomy_test,O*NET autonomy + shortfall,O*NET autonomy,macro_f1,-0.012699878286397737,-0.034791404024913895,0.008477126301738042
+Four-class,matched_autonomy_test,Job conditions,Unmet flags (8),macro_f1,0.059412580736207865,0.014878127359234081,0.1012196981328485
+Four-class,matched_autonomy_test,Conditions + priorities,Job conditions,macro_f1,-0.026828282634863643,-0.05236270967604097,-0.003953766699088902
+Four-class,matched_autonomy_test,Components + fit,Conditions + priorities,macro_f1,0.02724312460650452,0.00042393573923031386,0.053917521476053214
+Four-class,matched_autonomy_test,Components + severity score,Conditions + priorities,macro_f1,0.022067331335756668,-0.0018458675637782636,0.04730161898937973
+Four-class,matched_autonomy_test,Components + weighted score,Conditions + priorities,macro_f1,0.010155886271615733,-0.01623677183255012,0.034642979931109874

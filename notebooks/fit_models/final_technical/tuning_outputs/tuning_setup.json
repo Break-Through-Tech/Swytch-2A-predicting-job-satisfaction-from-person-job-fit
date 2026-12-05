@@ -1,0 +1,235 @@
+{
+  "seed": 42,
+  "train_n": 2742,
+  "test_n": 914,
+  "variants": {
+    "Baseline": [],
+    "ISSP fit + O*NET": [
+      "unmet_job_security",
+      "unmet_income",
+      "unmet_advancement",
+      "unmet_interesting",
+      "unmet_independence",
+      "unmet_help_others",
+      "unmet_useful_society",
+      "unmet_decide_hours",
+      "onet_autonomy",
+      "onet_autonomy_shortfall"
+    ],
+    "Job conditions": [
+      "actual_job_secure",
+      "actual_income_high",
+      "actual_advancement_high",
+      "actual_job_interesting",
+      "actual_work_independently",
+      "actual_help_others",
+      "actual_useful_society",
+      "working_hours_conditions"
+    ],
+    "All features": [
+      "actual_job_secure",
+      "actual_income_high",
+      "actual_advancement_high",
+      "actual_job_interesting",
+      "actual_work_independently",
+      "actual_help_others",
+      "actual_useful_society",
+      "working_hours_conditions",
+      "imp_job_security",
+      "imp_income",
+      "imp_advancement",
+      "imp_interesting",
+      "imp_independence",
+      "imp_help_others",
+      "imp_useful_society",
+      "imp_decide_hours",
+      "unmet_job_security",
+      "unmet_income",
+      "unmet_advancement",
+      "unmet_interesting",
+      "unmet_independence",
+      "unmet_help_others",
+      "unmet_useful_society",
+      "unmet_decide_hours",
+      "onet_autonomy",
+      "onet_autonomy_shortfall"
+    ]
+  },
+  "search_grids": {
+    "Random forest": [
+      {
+        "class_weight": null,
+        "max_depth": 4,
+        "min_samples_leaf": 5
+      },
+      {
+        "class_weight": null,
+        "max_depth": 4,
+        "min_samples_leaf": 25
+      },
+      {
+        "class_weight": null,
+        "max_depth": 8,
+        "min_samples_leaf": 5
+      },
+      {
+        "class_weight": null,
+        "max_depth": 8,
+        "min_samples_leaf": 25
+      },
+      {
+        "class_weight": null,
+        "max_depth": null,
+        "min_samples_leaf": 5
+      },
+      {
+        "class_weight": null,
+        "max_depth": null,
+        "min_samples_leaf": 25
+      },
+      {
+        "class_weight": "balanced",
+        "max_depth": 4,
+        "min_samples_leaf": 5
+      },
+      {
+        "class_weight": "balanced",
+        "max_depth": 4,
+        "min_samples_leaf": 25
+      },
+      {
+        "class_weight": "balanced",
+        "max_depth": 8,
+        "min_samples_leaf": 5
+      },
+      {
+        "class_weight": "balanced",
+        "max_depth": 8,
+        "min_samples_leaf": 25
+      },
+      {
+        "class_weight": "balanced",
+        "max_depth": null,
+        "min_samples_leaf": 5
+      },
+      {
+        "class_weight": "balanced",
+        "max_depth": null,
+        "min_samples_leaf": 25
+      }
+    ],
+    "Logistic regression": [
+      {
+        "C": 0.1,
+        "class_weight": null
+      },
+      {
+        "C": 0.1,
+        "class_weight": "balanced"
+      },
+      {
+        "C": 1.0,
+        "class_weight": null
+      },
+      {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      {
+        "C": 10.0,
+        "class_weight": null
+      },
+      {
+        "C": 10.0,
+        "class_weight": "balanced"
+      }
+    ],
+    "Decision tree": [
+      {
+        "max_depth": 3,
+        "min_samples_leaf": 10
+      },
+      {
+        "max_depth": 3,
+        "min_samples_leaf": 25
+      },
+      {
+        "max_depth": 5,
+        "min_samples_leaf": 10
+      },
+      {
+        "max_depth": 5,
+        "min_samples_leaf": 25
+      },
+      {
+        "max_depth": 8,
+        "min_samples_leaf": 10
+      },
+      {
+        "max_depth": 8,
+        "min_samples_leaf": 25
+      },
+      {
+        "max_depth": null,
+        "min_samples_leaf": 10
+      },
+      {
+        "max_depth": null,
+        "min_samples_leaf": 25
+      }
+    ],
+    "Keras": [
+      {
+        "units": [
+          32
+        ],
+        "dropout": 0.2,
+        "balanced": true
+      },
+      {
+        "units": [
+          64,
+          32
+        ],
+        "dropout": 0.3,
+        "balanced": true
+      },
+      {
+        "units": [
+          32
+        ],
+        "dropout": 0.2,
+        "balanced": false
+      }
+    ]
+  },
+  "selection_metrics": {
+    "Binary": "mean training-fold average precision",
+    "Four-class": "mean training-fold macro F1"
+  },
+  "folds": "Three shuffled stratified training folds per task, identical across candidates and feature sets.",
+  "keras": {
+    "backend": "torch",
+    "max_epochs": 80,
+    "early_stopping_patience": 8,
+    "learning_rate": 0.001,
+    "l2": 0.001,
+    "batch_size": 64,
+    "early_stopping": "Within each outer training fold, a stratified 20% subset is used only for stopping. Preprocessing fits only the other 80%.",
+    "final_refit": "All 2742 training records; epoch count is the median best stopping epoch across the three folds."
+  },
+  "binary_threshold": "Choose satisfied-class F1 maximum over 0.05\u20130.95 in steps of 0.01 using selected model's out-of-fold training predictions; ties closest to 0.5. AP is unchanged by cutoff.",
+  "multiclass_decision": "Default largest probability; no binary cutoff applied to four-class predictions.",
+  "limitations": "Existing test sample is reused and results remain exploratory. Threshold and model selection share training folds; training-validation estimates may be optimistic. Test results are never used for settings or cutoff selection.",
+  "versions": {
+    "python": "3.14.0",
+    "sklearn": "1.9.0",
+    "keras": "3.16.0",
+    "torch": "2.15.0"
+  },
+  "documentation": [
+    "https://keras.io/getting_started/",
+    "https://keras.io/api/callbacks/early_stopping/"
+  ],
+  "source_sha256": "9de6d60a01498760b48c7de4f2ee90396373311a7c810854c4f5640cb4a77762"
+}

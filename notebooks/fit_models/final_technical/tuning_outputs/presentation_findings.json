@@ -1,0 +1,35 @@
+{
+  "selection": "Model family and inputs selected by training CV, not the highest test score.",
+  "training_selected_winners": {
+    "Binary": {
+      "family": "Random forest",
+      "variant": "All features",
+      "cv_mean": 0.4295885057342966,
+      "threshold": 0.51
+    },
+    "Four-class": {
+      "family": "Decision tree",
+      "variant": "Job conditions",
+      "cv_mean": 0.46846964642058175,
+      "threshold": 0.5
+    }
+  },
+  "four_class_test_macro_f1": 0.4395891494376761,
+  "earlier_four_class_macro_f1": 0.4477409784632611,
+  "tuned_job_conditions_forest_macro_f1": 0.4623316335881264,
+  "four_class_accuracy": 0.4398249452954048,
+  "binary_test_ap": 0.4169627526765326,
+  "binary_cutoff": 0.51,
+  "binary_default_top_f1": 0.4593967517401392,
+  "binary_tuned_top_f1": 0.4582338902147971,
+  "binary_default_precision": 0.36,
+  "binary_tuned_precision": 0.3650190114068441,
+  "binary_default_recall": 0.6346153846153846,
+  "binary_tuned_recall": 0.6153846153846154,
+  "keras_binary_ap": 0.4321836589725428,
+  "keras_four_class_macro_f1": 0.4453973943221255,
+  "four_class_errors_between_neighboring_groups_share": 0.783203125,
+  "keras_four_class_train_macro_f1": 0.5194167845420807,
+  "keras_four_class_oof_macro_f1": 0.4427596436489953,
+  "limitations": "One reused test sample; no independent external validation, calibration, or causal conclusions. Small score differences may be uncertain."
+}

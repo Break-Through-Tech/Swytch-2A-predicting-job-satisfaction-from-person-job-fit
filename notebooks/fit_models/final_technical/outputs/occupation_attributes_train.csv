@@ -1,0 +1,1659 @@
+code,title,attribute,important_observed_n,met_n,unmet_n,met_share,top_share_met,top_share_unmet,n_at_least_20
+11-1021.00,General and Operations Managers,Job security,44,35,9,0.7954545454545454,0.2,0.0,True
+11-2022.00,Sales Managers,Job security,11,9,2,0.8181818181818182,0.1111111111111111,0.0,False
+11-3021.00,Computer and Information Systems Managers,Job security,3,3,0,1.0,0.3333333333333333,,False
+11-3031.00,Financial Managers,Job security,11,10,1,0.9090909090909091,0.3,0.0,False
+11-3051.00,Industrial Production Managers,Job security,3,3,0,1.0,0.3333333333333333,,False
+11-3071.00,"Transportation, Storage, and Distribution Managers",Job security,2,2,0,1.0,0.0,,False
+11-3121.00,Human Resources Managers,Job security,1,0,1,0.0,,0.0,False
+11-9021.00,Construction Managers,Job security,4,3,1,0.75,0.3333333333333333,0.0,False
+11-9032.00,"Education Administrators, Kindergarten through Secondary",Job security,3,2,1,0.6666666666666666,0.0,1.0,False
+11-9041.00,Architectural and Engineering Managers,Job security,1,1,0,1.0,0.0,,False
+11-9051.00,Food Service Managers,Job security,3,3,0,1.0,0.3333333333333333,,False
+11-9081.00,Lodging Managers,Job security,3,2,1,0.6666666666666666,0.0,0.0,False
+11-9111.00,Medical and Health Services Managers,Job security,5,4,1,0.8,0.0,0.0,False
+11-9151.00,Social and Community Service Managers,Job security,2,2,0,1.0,0.0,,False
+13-1023.00,"Purchasing Agents, Except Wholesale, Retail, and Farm Products",Job security,3,2,1,0.6666666666666666,0.0,0.0,False
+13-1031.00,"Claims Adjusters, Examiners, and Investigators",Job security,17,15,2,0.8823529411764706,0.13333333333333333,0.0,False
+13-1041.00,Compliance Officers,Job security,6,6,0,1.0,0.3333333333333333,,False
+13-1071.00,Human Resources Specialists,Job security,13,11,2,0.8461538461538461,0.18181818181818182,0.0,False
+13-1082.00,Project Management Specialists,Job security,23,20,3,0.8695652173913043,0.15,0.0,True
+13-1111.00,Management Analysts,Job security,6,2,4,0.3333333333333333,0.5,0.0,False
+13-1161.00,Market Research Analysts and Marketing Specialists,Job security,2,1,1,0.5,1.0,0.0,False
+13-1199.00,"Business Operations Specialists, All Other",Job security,12,8,4,0.6666666666666666,0.0,0.25,False
+13-2011.00,Accountants and Auditors,Job security,22,15,7,0.6818181818181818,0.06666666666666667,0.0,True
+13-2051.00,Financial and Investment Analysts,Job security,1,0,1,0.0,,0.0,False
+13-2072.00,Loan Officers,Job security,3,3,0,1.0,0.0,,False
+15-1232.00,Computer User Support Specialists,Job security,4,3,1,0.75,0.3333333333333333,0.0,False
+15-1241.00,Computer Network Architects,Job security,1,1,0,1.0,1.0,,False
+15-1244.00,Network and Computer Systems Administrators,Job security,1,1,0,1.0,0.0,,False
+15-1252.00,Software Developers,Job security,2,2,0,1.0,0.0,,False
+15-1299.00,"Computer Occupations, All Other",Job security,2,2,0,1.0,0.5,,False
+17-1011.00,"Architects, Except Landscape and Naval",Job security,3,2,1,0.6666666666666666,0.0,0.0,False
+17-1022.00,Surveyors,Job security,1,1,0,1.0,0.0,,False
+17-2041.00,Chemical Engineers,Job security,2,2,0,1.0,0.0,,False
+17-2051.00,Civil Engineers,Job security,5,4,1,0.8,0.25,0.0,False
+17-2071.00,Electrical Engineers,Job security,6,3,3,0.5,0.0,0.0,False
+17-2112.00,Industrial Engineers,Job security,1,1,0,1.0,0.0,,False
+17-2141.00,Mechanical Engineers,Job security,12,8,4,0.6666666666666666,0.0,0.0,False
+17-2199.00,"Engineers, All Other",Job security,11,5,6,0.45454545454545453,0.2,0.0,False
+17-3011.00,Architectural and Civil Drafters,Job security,1,1,0,1.0,1.0,,False
+17-3023.00,Electrical and Electronic Engineering Technologists and Technicians,Job security,7,1,6,0.14285714285714285,0.0,0.0,False
+17-3029.00,"Engineering Technologists and Technicians, Except Drafters, All Other",Job security,2,2,0,1.0,0.5,,False
+19-2012.00,Physicists,Job security,1,1,0,1.0,0.0,,False
+19-2021.00,Atmospheric and Space Scientists,Job security,1,1,0,1.0,0.0,,False
+19-2031.00,Chemists,Job security,5,1,4,0.2,0.0,0.0,False
+19-2042.00,"Geoscientists, Except Hydrologists and Geographers",Job security,1,1,0,1.0,0.0,,False
+19-3011.00,Economists,Job security,1,0,1,0.0,,0.0,False
+19-3034.00,School Psychologists,Job security,4,1,3,0.25,0.0,0.0,False
+19-3091.00,Anthropologists and Archeologists,Job security,3,1,2,0.3333333333333333,0.0,0.5,False
+19-4012.00,Agricultural Technicians,Job security,1,0,1,0.0,,0.0,False
+19-4099.00,"Life, Physical, and Social Science Technicians, All Other",Job security,3,3,0,1.0,0.0,,False
+21-1012.00,"Educational, Guidance, and Career Counselors and Advisors",Job security,9,6,3,0.6666666666666666,0.16666666666666666,0.0,False
+21-1021.00,"Child, Family, and School Social Workers",Job security,19,16,3,0.8421052631578947,0.0625,0.3333333333333333,False
+21-1093.00,Social and Human Service Assistants,Job security,4,3,1,0.75,0.0,0.0,False
+21-2011.00,Clergy,Job security,7,5,2,0.7142857142857143,0.4,0.5,False
+21-2099.00,"Religious Workers, All Other",Job security,1,1,0,1.0,0.0,,False
+23-1011.00,Lawyers,Job security,13,10,3,0.7692307692307693,0.3,0.0,False
+23-1023.00,"Judges, Magistrate Judges, and Magistrates",Job security,1,1,0,1.0,0.0,,False
+23-2011.00,Paralegals and Legal Assistants,Job security,7,7,0,1.0,0.14285714285714285,,False
+25-1071.00,"Health Specialties Teachers, Postsecondary",Job security,14,13,1,0.9285714285714286,0.07692307692307693,0.0,False
+25-2011.00,"Preschool Teachers, Except Special Education",Job security,6,6,0,1.0,0.16666666666666666,,False
+25-2021.00,"Elementary School Teachers, Except Special Education",Job security,40,34,6,0.85,0.14705882352941177,0.3333333333333333,True
+25-2031.00,"Secondary School Teachers, Except Special and Career/Technical Education",Job security,31,26,5,0.8387096774193549,0.19230769230769232,0.2,True
+25-2056.00,"Special Education Teachers, Elementary School",Job security,6,6,0,1.0,0.5,,False
+25-4012.00,Curators,Job security,1,1,0,1.0,0.0,,False
+25-4022.00,Librarians and Media Collections Specialists,Job security,7,7,0,1.0,0.14285714285714285,,False
+25-9042.00,"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",Job security,6,6,0,1.0,0.5,,False
+27-1013.00,"Fine Artists, Including Painters, Sculptors, and Illustrators",Job security,3,2,1,0.6666666666666666,0.0,1.0,False
+27-1026.00,Merchandise Displayers and Window Trimmers,Job security,12,7,5,0.5833333333333334,0.2857142857142857,0.0,False
+27-2011.00,Actors,Job security,4,2,2,0.5,0.5,0.0,False
+27-2012.00,Producers and Directors,Job security,2,1,1,0.5,0.0,0.0,False
+27-2022.00,Coaches and Scouts,Job security,2,0,2,0.0,,0.0,False
+27-2031.00,Dancers,Job security,1,0,1,0.0,,0.0,False
+27-2042.00,Musicians and Singers,Job security,3,2,1,0.6666666666666666,0.0,0.0,False
+27-3031.00,Public Relations Specialists,Job security,2,1,1,0.5,0.0,0.0,False
+27-3041.00,Editors,Job security,4,3,1,0.75,0.3333333333333333,0.0,False
+27-4011.00,Audio and Video Technicians,Job security,4,3,1,0.75,0.3333333333333333,0.0,False
+29-1021.00,"Dentists, General",Job security,1,1,0,1.0,0.0,,False
+29-1031.00,Dietitians and Nutritionists,Job security,4,3,1,0.75,0.0,0.0,False
+29-1051.00,Pharmacists,Job security,1,1,0,1.0,0.0,,False
+29-1122.00,Occupational Therapists,Job security,2,2,0,1.0,0.0,,False
+29-1123.00,Physical Therapists,Job security,5,4,1,0.8,0.0,0.0,False
+29-1126.00,Respiratory Therapists,Job security,2,2,0,1.0,0.0,,False
+29-1131.00,Veterinarians,Job security,1,1,0,1.0,1.0,,False
+29-1141.00,Registered Nurses,Job security,17,13,4,0.7647058823529411,0.23076923076923078,0.25,False
+29-1229.00,"Physicians, All Other",Job security,2,2,0,1.0,0.0,,False
+29-2011.00,Medical and Clinical Laboratory Technologists,Job security,12,8,4,0.6666666666666666,0.125,0.0,False
+29-2034.00,Radiologic Technologists and Technicians,Job security,5,5,0,1.0,0.2,,False
+29-2042.00,Emergency Medical Technicians,Job security,2,1,1,0.5,0.0,0.0,False
+29-2061.00,Licensed Practical and Licensed Vocational Nurses,Job security,6,5,1,0.8333333333333334,0.0,0.0,False
+29-2072.00,Medical Records Specialists,Job security,1,1,0,1.0,0.0,,False
+31-1122.00,Personal Care Aides,Job security,6,5,1,0.8333333333333334,0.0,0.0,False
+31-1131.00,Nursing Assistants,Job security,17,14,3,0.8235294117647058,0.35714285714285715,0.0,False
+31-9091.00,Dental Assistants,Job security,7,6,1,0.8571428571428571,0.0,0.0,False
+31-9092.00,Medical Assistants,Job security,15,11,4,0.7333333333333333,0.2727272727272727,0.0,False
+33-2011.00,Firefighters,Job security,2,2,0,1.0,0.5,,False
+33-3012.00,Correctional Officers and Jailers,Job security,7,7,0,1.0,0.14285714285714285,,False
+33-3021.00,Detectives and Criminal Investigators,Job security,2,2,0,1.0,0.0,,False
+33-3051.00,Police and Sheriff's Patrol Officers,Job security,10,9,1,0.9,0.1111111111111111,0.0,False
+33-9032.00,Security Guards,Job security,6,3,3,0.5,0.0,0.0,False
+33-9099.00,"Protective Service Workers, All Other",Job security,10,8,2,0.8,0.5,0.0,False
+35-1012.00,First-Line Supervisors of Food Preparation and Serving Workers,Job security,2,2,0,1.0,0.0,,False
+35-2014.00,"Cooks, Restaurant",Job security,21,13,8,0.6190476190476191,0.38461538461538464,0.125,True
+35-2021.00,Food Preparation Workers,Job security,8,7,1,0.875,0.2857142857142857,0.0,False
+35-3011.00,Bartenders,Job security,2,1,1,0.5,0.0,0.0,False
+35-3023.00,Fast Food and Counter Workers,Job security,4,3,1,0.75,0.0,0.0,False
+35-3031.00,Waiters and Waitresses,Job security,6,5,1,0.8333333333333334,0.2,0.0,False
+37-1011.00,First-Line Supervisors of Housekeeping and Janitorial Workers,Job security,13,8,5,0.6153846153846154,0.25,0.0,False
+37-1012.00,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",Job security,2,2,0,1.0,1.0,,False
+37-2011.00,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",Job security,25,17,8,0.68,0.35294117647058826,0.0,True
+37-2012.00,Maids and Housekeeping Cleaners,Job security,15,12,3,0.8,0.25,0.0,False
+37-2019.00,"Building Cleaning Workers, All Other",Job security,1,1,0,1.0,0.0,,False
+37-3011.00,Landscaping and Groundskeeping Workers,Job security,5,4,1,0.8,0.5,0.0,False
+39-1022.00,First-Line Supervisors of Personal Service Workers,Job security,2,2,0,1.0,0.5,,False
+39-3091.00,Amusement and Recreation Attendants,Job security,7,5,2,0.7142857142857143,0.0,0.0,False
+39-5012.00,"Hairdressers, Hairstylists, and Cosmetologists",Job security,5,4,1,0.8,0.5,0.0,False
+39-9011.00,Childcare Workers,Job security,21,13,8,0.6190476190476191,0.23076923076923078,0.0,True
+39-9031.00,Exercise Trainers and Group Fitness Instructors,Job security,1,0,1,0.0,,0.0,False
+41-1011.00,First-Line Supervisors of Retail Sales Workers,Job security,14,12,2,0.8571428571428571,0.16666666666666666,0.0,False
+41-1012.00,First-Line Supervisors of Non-Retail Sales Workers,Job security,15,12,3,0.8,0.25,0.0,False
+41-2011.00,Cashiers,Job security,30,16,14,0.5333333333333333,0.125,0.07142857142857142,True
+41-2021.00,Counter and Rental Clerks,Job security,6,5,1,0.8333333333333334,0.4,0.0,False
+41-2031.00,Retail Salespersons,Job security,55,39,16,0.7090909090909091,0.28205128205128205,0.125,True
+41-3021.00,Insurance Sales Agents,Job security,19,14,5,0.7368421052631579,0.42857142857142855,0.0,False
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Job security,3,3,0,1.0,0.3333333333333333,,False
+41-9091.00,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",Job security,4,1,3,0.25,0.0,0.0,False
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Job security,9,8,1,0.8888888888888888,0.0,0.0,False
+43-2011.00,"Switchboard Operators, Including Answering Service",Job security,5,4,1,0.8,0.0,0.0,False
+43-3011.00,Bill and Account Collectors,Job security,2,1,1,0.5,0.0,0.0,False
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",Job security,25,20,5,0.8,0.45,0.2,True
+43-3051.00,Payroll and Timekeeping Clerks,Job security,2,1,1,0.5,1.0,0.0,False
+43-3071.00,Tellers,Job security,8,4,4,0.5,0.0,0.0,False
+43-4051.00,Customer Service Representatives,Job security,10,7,3,0.7,0.2857142857142857,0.0,False
+43-4071.00,File Clerks,Job security,1,1,0,1.0,0.0,,False
+43-4081.00,"Hotel, Motel, and Resort Desk Clerks",Job security,1,1,0,1.0,0.0,,False
+43-4171.00,Receptionists and Information Clerks,Job security,7,4,3,0.5714285714285714,0.0,0.3333333333333333,False
+43-5021.00,Couriers and Messengers,Job security,6,5,1,0.8333333333333334,0.6,0.0,False
+43-5032.00,"Dispatchers, Except Police, Fire, and Ambulance",Job security,11,6,5,0.5454545454545454,0.3333333333333333,0.0,False
+43-5052.00,Postal Service Mail Carriers,Job security,7,7,0,1.0,0.0,,False
+43-5061.00,"Production, Planning, and Expediting Clerks",Job security,8,5,3,0.625,0.0,0.0,False
+43-5071.00,"Shipping, Receiving, and Inventory Clerks",Job security,1,1,0,1.0,1.0,,False
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Job security,7,5,2,0.7142857142857143,0.0,0.0,False
+43-6013.00,Medical Secretaries and Administrative Assistants,Job security,1,0,1,0.0,,0.0,False
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Job security,33,27,6,0.8181818181818182,0.14814814814814814,0.0,True
+43-9021.00,Data Entry Keyers,Job security,3,1,2,0.3333333333333333,0.0,0.0,False
+43-9022.00,Word Processors and Typists,Job security,1,1,0,1.0,0.0,,False
+43-9041.00,Insurance Claims and Policy Processing Clerks,Job security,6,4,2,0.6666666666666666,0.25,0.0,False
+43-9061.00,"Office Clerks, General",Job security,8,8,0,1.0,0.375,,False
+43-9199.00,"Office and Administrative Support Workers, All Other",Job security,16,15,1,0.9375,0.13333333333333333,0.0,False
+45-2011.00,Agricultural Inspectors,Job security,1,1,0,1.0,0.0,,False
+45-2091.00,Agricultural Equipment Operators,Job security,11,10,1,0.9090909090909091,0.4,0.0,False
+45-2092.00,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",Job security,3,1,2,0.3333333333333333,1.0,0.0,False
+45-4011.00,Forest and Conservation Workers,Job security,1,0,1,0.0,,0.0,False
+47-1011.00,First-Line Supervisors of Construction Trades and Extraction Workers,Job security,1,1,0,1.0,0.0,,False
+47-2021.00,Brickmasons and Blockmasons,Job security,4,3,1,0.75,1.0,0.0,False
+47-2031.00,Carpenters,Job security,3,2,1,0.6666666666666666,0.5,0.0,False
+47-2044.00,Tile and Stone Setters,Job security,22,13,9,0.5909090909090909,0.3076923076923077,0.2222222222222222,True
+47-2061.00,Construction Laborers,Job security,16,10,6,0.625,0.2,0.16666666666666666,False
+47-2073.00,Operating Engineers and Other Construction Equipment Operators,Job security,5,3,2,0.6,0.0,0.5,False
+47-2081.00,Drywall and Ceiling Tile Installers,Job security,2,1,1,0.5,1.0,0.0,False
+47-2111.00,Electricians,Job security,11,7,4,0.6363636363636364,0.2857142857142857,0.25,False
+47-2121.00,Glaziers,Job security,1,1,0,1.0,0.0,,False
+47-2131.00,"Insulation Workers, Floor, Ceiling, and Wall",Job security,1,0,1,0.0,,0.0,False
+47-2141.00,"Painters, Construction and Maintenance",Job security,7,4,3,0.5714285714285714,0.0,0.3333333333333333,False
+47-2152.00,"Plumbers, Pipefitters, and Steamfitters",Job security,5,2,3,0.4,0.0,0.0,False
+47-2181.00,Roofers,Job security,2,1,1,0.5,1.0,0.0,False
+47-2211.00,Sheet Metal Workers,Job security,6,5,1,0.8333333333333334,0.2,1.0,False
+47-4011.00,Construction and Building Inspectors,Job security,1,1,0,1.0,0.0,,False
+47-4041.00,Hazardous Materials Removal Workers,Job security,1,1,0,1.0,0.0,,False
+47-5022.00,"Excavating and Loading Machine and Dragline Operators, Surface Mining",Job security,1,0,1,0.0,,0.0,False
+47-5032.00,"Explosives Workers, Ordnance Handling Experts, and Blasters",Job security,1,1,0,1.0,0.0,,False
+49-1011.00,"First-Line Supervisors of Mechanics, Installers, and Repairers",Job security,23,19,4,0.8260869565217391,0.21052631578947367,0.25,True
+49-3023.00,Automotive Service Technicians and Mechanics,Job security,19,13,6,0.6842105263157895,0.23076923076923078,0.0,False
+49-9071.00,"Maintenance and Repair Workers, General",Job security,7,7,0,1.0,0.42857142857142855,,False
+51-1011.00,First-Line Supervisors of Production and Operating Workers,Job security,4,4,0,1.0,0.0,,False
+51-2031.00,Engine and Other Machine Assemblers,Job security,1,0,1,0.0,,0.0,False
+51-2041.00,Structural Metal Fabricators and Fitters,Job security,1,0,1,0.0,,1.0,False
+51-2092.00,Team Assemblers,Job security,8,5,3,0.625,0.0,0.0,False
+51-3011.00,Bakers,Job security,2,2,0,1.0,0.5,,False
+51-3022.00,"Meat, Poultry, and Fish Cutters and Trimmers",Job security,3,2,1,0.6666666666666666,0.0,1.0,False
+51-3092.00,Food Batchmakers,Job security,2,1,1,0.5,0.0,0.0,False
+51-4021.00,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",Job security,4,3,1,0.75,0.0,1.0,False
+51-4041.00,Machinists,Job security,2,1,1,0.5,1.0,0.0,False
+51-4111.00,Tool and Die Makers,Job security,9,4,5,0.4444444444444444,0.25,0.2,False
+51-4121.00,"Welders, Cutters, Solderers, and Brazers",Job security,7,6,1,0.8571428571428571,0.0,0.0,False
+51-5112.00,Printing Press Operators,Job security,6,3,3,0.5,0.3333333333333333,0.3333333333333333,False
+51-5113.00,Print Binding and Finishing Workers,Job security,1,1,0,1.0,0.0,,False
+51-6031.00,Sewing Machine Operators,Job security,1,1,0,1.0,0.0,,False
+51-6041.00,Shoe and Leather Workers and Repairers,Job security,1,1,0,1.0,1.0,,False
+51-6052.00,"Tailors, Dressmakers, and Custom Sewers",Job security,3,1,2,0.3333333333333333,0.0,0.5,False
+51-6061.00,Textile Bleaching and Dyeing Machine Operators and Tenders,Job security,7,4,3,0.5714285714285714,0.25,0.0,False
+51-6093.00,Upholsterers,Job security,4,1,3,0.25,0.0,0.0,False
+51-6099.00,"Textile, Apparel, and Furnishings Workers, All Other",Job security,2,1,1,0.5,0.0,1.0,False
+51-7011.00,Cabinetmakers and Bench Carpenters,Job security,1,1,0,1.0,0.0,,False
+51-7041.00,"Sawing Machine Setters, Operators, and Tenders, Wood",Job security,3,1,2,0.3333333333333333,0.0,0.5,False
+51-8021.00,Stationary Engineers and Boiler Operators,Job security,1,1,0,1.0,1.0,,False
+51-9011.00,Chemical Equipment Operators and Tenders,Job security,2,2,0,1.0,0.0,,False
+51-9021.00,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",Job security,2,1,1,0.5,0.0,0.0,False
+51-9023.00,"Mixing and Blending Machine Setters, Operators, and Tenders",Job security,2,1,1,0.5,1.0,0.0,False
+51-9061.00,"Inspectors, Testers, Sorters, Samplers, and Weighers",Job security,3,1,2,0.3333333333333333,0.0,0.0,False
+51-9071.00,Jewelers and Precious Stone and Metal Workers,Job security,1,0,1,0.0,,0.0,False
+51-9081.00,Dental Laboratory Technicians,Job security,1,1,0,1.0,0.0,,False
+51-9111.00,Packaging and Filling Machine Operators and Tenders,Job security,1,1,0,1.0,0.0,,False
+51-9124.00,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",Job security,3,3,0,1.0,0.3333333333333333,,False
+53-1043.00,First-Line Supervisors of Material-Moving Machine and Vehicle Operators,Job security,8,8,0,1.0,0.25,,False
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Job security,33,22,11,0.6666666666666666,0.13636363636363635,0.0,True
+53-3033.00,Light Truck Drivers,Job security,12,8,4,0.6666666666666666,0.25,0.0,False
+53-3051.00,"Bus Drivers, School",Job security,10,6,4,0.6,0.5,0.0,False
+53-7011.00,Conveyor Operators and Tenders,Job security,36,16,20,0.4444444444444444,0.125,0.05,True
+53-7051.00,Industrial Truck and Tractor Operators,Job security,11,7,4,0.6363636363636364,0.2857142857142857,0.0,False
+53-7061.00,Cleaners of Vehicles and Equipment,Job security,1,0,1,0.0,,0.0,False
+53-7062.00,"Laborers and Freight, Stock, and Material Movers, Hand",Job security,31,20,11,0.6451612903225806,0.15,0.0,True
+53-7064.00,"Packers and Packagers, Hand",Job security,1,1,0,1.0,0.0,,False
+53-7065.00,Stockers and Order Fillers,Job security,15,7,8,0.4666666666666667,0.2857142857142857,0.125,False
+55-2013.00,First-Line Supervisors of All Other Tactical Operations Specialists,Job security,1,1,0,1.0,1.0,,False
+55-3016.00,Infantry,Job security,1,1,0,1.0,0.0,,False
+11-1021.00,General and Operations Managers,High income,35,13,22,0.37142857142857144,0.3076923076923077,0.09090909090909091,True
+11-1031.00,Legislators,High income,1,1,0,1.0,0.0,,False
+11-2022.00,Sales Managers,High income,11,5,6,0.45454545454545453,0.0,0.16666666666666666,False
+11-3021.00,Computer and Information Systems Managers,High income,3,2,1,0.6666666666666666,0.5,0.0,False
+11-3031.00,Financial Managers,High income,10,6,4,0.6,0.16666666666666666,0.25,False
+11-3051.00,Industrial Production Managers,High income,2,2,0,1.0,0.5,,False
+11-3071.00,"Transportation, Storage, and Distribution Managers",High income,2,0,2,0.0,,0.0,False
+11-3121.00,Human Resources Managers,High income,2,1,1,0.5,0.0,0.0,False
+11-9021.00,Construction Managers,High income,2,1,1,0.5,1.0,0.0,False
+11-9032.00,"Education Administrators, Kindergarten through Secondary",High income,3,1,2,0.3333333333333333,0.0,0.5,False
+11-9041.00,Architectural and Engineering Managers,High income,1,1,0,1.0,0.0,,False
+11-9051.00,Food Service Managers,High income,3,0,3,0.0,,0.3333333333333333,False
+11-9081.00,Lodging Managers,High income,3,0,3,0.0,,0.0,False
+11-9111.00,Medical and Health Services Managers,High income,4,3,1,0.75,0.0,0.0,False
+11-9151.00,Social and Community Service Managers,High income,1,0,1,0.0,,0.0,False
+13-1023.00,"Purchasing Agents, Except Wholesale, Retail, and Farm Products",High income,2,0,2,0.0,,0.0,False
+13-1031.00,"Claims Adjusters, Examiners, and Investigators",High income,11,6,5,0.5454545454545454,0.3333333333333333,0.0,False
+13-1041.00,Compliance Officers,High income,4,1,3,0.25,0.0,0.6666666666666666,False
+13-1071.00,Human Resources Specialists,High income,10,6,4,0.6,0.16666666666666666,0.0,False
+13-1082.00,Project Management Specialists,High income,20,9,11,0.45,0.1111111111111111,0.18181818181818182,True
+13-1111.00,Management Analysts,High income,3,1,2,0.3333333333333333,1.0,0.0,False
+13-1161.00,Market Research Analysts and Marketing Specialists,High income,1,0,1,0.0,,0.0,False
+13-1199.00,"Business Operations Specialists, All Other",High income,10,7,3,0.7,0.0,0.0,False
+13-2011.00,Accountants and Auditors,High income,18,4,14,0.2222222222222222,0.0,0.07142857142857142,False
+13-2051.00,Financial and Investment Analysts,High income,1,0,1,0.0,,0.0,False
+13-2072.00,Loan Officers,High income,2,1,1,0.5,0.0,0.0,False
+15-1232.00,Computer User Support Specialists,High income,4,1,3,0.25,1.0,0.0,False
+15-1241.00,Computer Network Architects,High income,1,1,0,1.0,1.0,,False
+15-1244.00,Network and Computer Systems Administrators,High income,1,0,1,0.0,,0.0,False
+15-1252.00,Software Developers,High income,2,1,1,0.5,0.0,0.0,False
+15-1299.00,"Computer Occupations, All Other",High income,1,1,0,1.0,0.0,,False
+15-2031.00,Operations Research Analysts,High income,1,0,1,0.0,,0.0,False
+17-1011.00,"Architects, Except Landscape and Naval",High income,3,1,2,0.3333333333333333,0.0,0.0,False
+17-1022.00,Surveyors,High income,1,1,0,1.0,0.0,,False
+17-2041.00,Chemical Engineers,High income,1,1,0,1.0,0.0,,False
+17-2051.00,Civil Engineers,High income,2,2,0,1.0,0.5,,False
+17-2071.00,Electrical Engineers,High income,6,2,4,0.3333333333333333,0.0,0.0,False
+17-2112.00,Industrial Engineers,High income,1,0,1,0.0,,0.0,False
+17-2141.00,Mechanical Engineers,High income,11,6,5,0.5454545454545454,0.0,0.0,False
+17-2199.00,"Engineers, All Other",High income,11,3,8,0.2727272727272727,0.3333333333333333,0.0,False
+17-3011.00,Architectural and Civil Drafters,High income,1,1,0,1.0,1.0,,False
+17-3023.00,Electrical and Electronic Engineering Technologists and Technicians,High income,6,1,5,0.16666666666666666,0.0,0.0,False
+17-3029.00,"Engineering Technologists and Technicians, Except Drafters, All Other",High income,2,0,2,0.0,,0.5,False
+19-2012.00,Physicists,High income,1,0,1,0.0,,0.0,False
+19-2021.00,Atmospheric and Space Scientists,High income,1,1,0,1.0,0.0,,False
+19-2031.00,Chemists,High income,2,0,2,0.0,,0.0,False
+19-3011.00,Economists,High income,1,0,1,0.0,,0.0,False
+19-3034.00,School Psychologists,High income,3,1,2,0.3333333333333333,0.0,0.0,False
+19-4012.00,Agricultural Technicians,High income,1,1,0,1.0,0.0,,False
+19-4099.00,"Life, Physical, and Social Science Technicians, All Other",High income,3,3,0,1.0,0.0,,False
+21-1012.00,"Educational, Guidance, and Career Counselors and Advisors",High income,8,1,7,0.125,0.0,0.14285714285714285,False
+21-1021.00,"Child, Family, and School Social Workers",High income,17,1,16,0.058823529411764705,1.0,0.0,False
+21-1093.00,Social and Human Service Assistants,High income,2,1,1,0.5,0.0,0.0,False
+21-2011.00,Clergy,High income,4,0,4,0.0,,0.75,False
+21-2099.00,"Religious Workers, All Other",High income,2,1,1,0.5,0.0,1.0,False
+23-1011.00,Lawyers,High income,12,5,7,0.4166666666666667,0.2,0.14285714285714285,False
+23-1023.00,"Judges, Magistrate Judges, and Magistrates",High income,1,0,1,0.0,,0.0,False
+23-2011.00,Paralegals and Legal Assistants,High income,6,0,6,0.0,,0.16666666666666666,False
+25-1071.00,"Health Specialties Teachers, Postsecondary",High income,8,3,5,0.375,0.0,0.0,False
+25-2011.00,"Preschool Teachers, Except Special Education",High income,6,2,4,0.3333333333333333,0.5,0.25,False
+25-2021.00,"Elementary School Teachers, Except Special Education",High income,27,5,22,0.18518518518518517,0.0,0.22727272727272727,True
+25-2031.00,"Secondary School Teachers, Except Special and Career/Technical Education",High income,17,1,16,0.058823529411764705,0.0,0.125,False
+25-2056.00,"Special Education Teachers, Elementary School",High income,5,2,3,0.4,0.5,0.3333333333333333,False
+25-4022.00,Librarians and Media Collections Specialists,High income,5,1,4,0.2,0.0,0.25,False
+25-9042.00,"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",High income,4,0,4,0.0,,0.25,False
+27-1013.00,"Fine Artists, Including Painters, Sculptors, and Illustrators",High income,2,0,2,0.0,,0.5,False
+27-1026.00,Merchandise Displayers and Window Trimmers,High income,10,2,8,0.2,0.5,0.125,False
+27-2011.00,Actors,High income,4,1,3,0.25,0.0,0.3333333333333333,False
+27-2012.00,Producers and Directors,High income,1,0,1,0.0,,0.0,False
+27-2022.00,Coaches and Scouts,High income,1,0,1,0.0,,0.0,False
+27-2042.00,Musicians and Singers,High income,2,2,0,1.0,0.0,,False
+27-3031.00,Public Relations Specialists,High income,1,0,1,0.0,,0.0,False
+27-3041.00,Editors,High income,3,0,3,0.0,,0.3333333333333333,False
+27-4011.00,Audio and Video Technicians,High income,4,4,0,1.0,0.25,,False
+29-1021.00,"Dentists, General",High income,1,1,0,1.0,0.0,,False
+29-1031.00,Dietitians and Nutritionists,High income,3,0,3,0.0,,0.0,False
+29-1051.00,Pharmacists,High income,1,1,0,1.0,0.0,,False
+29-1122.00,Occupational Therapists,High income,1,0,1,0.0,,0.0,False
+29-1123.00,Physical Therapists,High income,4,0,4,0.0,,0.0,False
+29-1126.00,Respiratory Therapists,High income,3,1,2,0.3333333333333333,0.0,0.0,False
+29-1131.00,Veterinarians,High income,1,1,0,1.0,1.0,,False
+29-1141.00,Registered Nurses,High income,16,8,8,0.5,0.375,0.125,False
+29-1229.00,"Physicians, All Other",High income,1,1,0,1.0,0.0,,False
+29-2011.00,Medical and Clinical Laboratory Technologists,High income,11,3,8,0.2727272727272727,0.0,0.125,False
+29-2034.00,Radiologic Technologists and Technicians,High income,4,1,3,0.25,1.0,0.0,False
+29-2042.00,Emergency Medical Technicians,High income,2,1,1,0.5,0.0,0.0,False
+29-2061.00,Licensed Practical and Licensed Vocational Nurses,High income,5,2,3,0.4,0.0,0.0,False
+29-2072.00,Medical Records Specialists,High income,1,1,0,1.0,0.0,,False
+31-1122.00,Personal Care Aides,High income,5,0,5,0.0,,0.0,False
+31-1131.00,Nursing Assistants,High income,14,2,12,0.14285714285714285,0.5,0.25,False
+31-9091.00,Dental Assistants,High income,6,2,4,0.3333333333333333,0.0,0.0,False
+31-9092.00,Medical Assistants,High income,14,0,14,0.0,,0.14285714285714285,False
+33-3012.00,Correctional Officers and Jailers,High income,6,1,5,0.16666666666666666,0.0,0.2,False
+33-3021.00,Detectives and Criminal Investigators,High income,2,1,1,0.5,0.0,0.0,False
+33-3051.00,Police and Sheriff's Patrol Officers,High income,10,3,7,0.3,0.0,0.14285714285714285,False
+33-9032.00,Security Guards,High income,4,0,4,0.0,,0.0,False
+33-9099.00,"Protective Service Workers, All Other",High income,8,1,7,0.125,1.0,0.2857142857142857,False
+35-1012.00,First-Line Supervisors of Food Preparation and Serving Workers,High income,1,0,1,0.0,,0.0,False
+35-2014.00,"Cooks, Restaurant",High income,22,2,20,0.09090909090909091,0.5,0.25,True
+35-2021.00,Food Preparation Workers,High income,7,1,6,0.14285714285714285,1.0,0.16666666666666666,False
+35-3011.00,Bartenders,High income,2,0,2,0.0,,0.0,False
+35-3023.00,Fast Food and Counter Workers,High income,4,0,4,0.0,,0.0,False
+35-3031.00,Waiters and Waitresses,High income,3,0,3,0.0,,0.3333333333333333,False
+37-1011.00,First-Line Supervisors of Housekeeping and Janitorial Workers,High income,12,2,10,0.16666666666666666,0.5,0.2,False
+37-1012.00,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",High income,2,2,0,1.0,1.0,,False
+37-2011.00,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",High income,23,4,19,0.17391304347826086,0.5,0.2631578947368421,True
+37-2012.00,Maids and Housekeeping Cleaners,High income,11,1,10,0.09090909090909091,0.0,0.3,False
+37-3011.00,Landscaping and Groundskeeping Workers,High income,3,1,2,0.3333333333333333,1.0,0.0,False
+39-1022.00,First-Line Supervisors of Personal Service Workers,High income,2,0,2,0.0,,0.5,False
+39-3091.00,Amusement and Recreation Attendants,High income,5,0,5,0.0,,0.0,False
+39-5012.00,"Hairdressers, Hairstylists, and Cosmetologists",High income,4,1,3,0.25,0.0,0.6666666666666666,False
+39-9011.00,Childcare Workers,High income,19,2,17,0.10526315789473684,0.0,0.17647058823529413,False
+41-1011.00,First-Line Supervisors of Retail Sales Workers,High income,10,3,7,0.3,0.0,0.2857142857142857,False
+41-1012.00,First-Line Supervisors of Non-Retail Sales Workers,High income,14,4,10,0.2857142857142857,0.5,0.0,False
+41-2011.00,Cashiers,High income,23,2,21,0.08695652173913043,0.5,0.09523809523809523,True
+41-2021.00,Counter and Rental Clerks,High income,5,2,3,0.4,0.5,0.3333333333333333,False
+41-2031.00,Retail Salespersons,High income,46,9,37,0.1956521739130435,0.3333333333333333,0.1891891891891892,True
+41-3021.00,Insurance Sales Agents,High income,16,6,10,0.375,0.3333333333333333,0.2,False
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",High income,3,1,2,0.3333333333333333,0.0,0.5,False
+41-9091.00,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",High income,3,1,2,0.3333333333333333,0.0,0.0,False
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,High income,9,3,6,0.3333333333333333,0.0,0.0,False
+43-2011.00,"Switchboard Operators, Including Answering Service",High income,3,1,2,0.3333333333333333,0.0,0.0,False
+43-3011.00,Bill and Account Collectors,High income,2,0,2,0.0,,0.0,False
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",High income,18,7,11,0.3888888888888889,0.7142857142857143,0.18181818181818182,False
+43-3051.00,Payroll and Timekeeping Clerks,High income,1,0,1,0.0,,1.0,False
+43-3071.00,Tellers,High income,7,1,6,0.14285714285714285,0.0,0.0,False
+43-4051.00,Customer Service Representatives,High income,10,2,8,0.2,1.0,0.0,False
+43-4071.00,File Clerks,High income,1,0,1,0.0,,0.0,False
+43-4081.00,"Hotel, Motel, and Resort Desk Clerks",High income,1,0,1,0.0,,0.0,False
+43-4171.00,Receptionists and Information Clerks,High income,6,2,4,0.3333333333333333,0.0,0.25,False
+43-5021.00,Couriers and Messengers,High income,5,1,4,0.2,1.0,0.25,False
+43-5032.00,"Dispatchers, Except Police, Fire, and Ambulance",High income,9,0,9,0.0,,0.2222222222222222,False
+43-5052.00,Postal Service Mail Carriers,High income,6,2,4,0.3333333333333333,0.0,0.0,False
+43-5061.00,"Production, Planning, and Expediting Clerks",High income,7,3,4,0.42857142857142855,0.0,0.0,False
+43-5071.00,"Shipping, Receiving, and Inventory Clerks",High income,1,0,1,0.0,,1.0,False
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,High income,7,2,5,0.2857142857142857,0.0,0.0,False
+43-6013.00,Medical Secretaries and Administrative Assistants,High income,1,0,1,0.0,,0.0,False
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",High income,29,2,27,0.06896551724137931,0.5,0.07407407407407407,True
+43-9021.00,Data Entry Keyers,High income,3,0,3,0.0,,0.0,False
+43-9022.00,Word Processors and Typists,High income,1,0,1,0.0,,0.0,False
+43-9041.00,Insurance Claims and Policy Processing Clerks,High income,6,3,3,0.5,0.3333333333333333,0.0,False
+43-9061.00,"Office Clerks, General",High income,6,0,6,0.0,,0.16666666666666666,False
+43-9199.00,"Office and Administrative Support Workers, All Other",High income,13,4,9,0.3076923076923077,0.5,0.0,False
+45-2011.00,Agricultural Inspectors,High income,1,0,1,0.0,,0.0,False
+45-2091.00,Agricultural Equipment Operators,High income,10,4,6,0.4,0.5,0.3333333333333333,False
+45-2092.00,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",High income,2,1,1,0.5,1.0,0.0,False
+45-4011.00,Forest and Conservation Workers,High income,1,0,1,0.0,,0.0,False
+47-1011.00,First-Line Supervisors of Construction Trades and Extraction Workers,High income,1,0,1,0.0,,0.0,False
+47-2021.00,Brickmasons and Blockmasons,High income,4,3,1,0.75,1.0,0.0,False
+47-2031.00,Carpenters,High income,2,1,1,0.5,0.0,0.0,False
+47-2044.00,Tile and Stone Setters,High income,16,7,9,0.4375,0.14285714285714285,0.2222222222222222,False
+47-2061.00,Construction Laborers,High income,15,0,15,0.0,,0.13333333333333333,False
+47-2073.00,Operating Engineers and Other Construction Equipment Operators,High income,4,1,3,0.25,0.0,0.3333333333333333,False
+47-2081.00,Drywall and Ceiling Tile Installers,High income,1,0,1,0.0,,1.0,False
+47-2111.00,Electricians,High income,11,5,6,0.45454545454545453,0.4,0.0,False
+47-2121.00,Glaziers,High income,1,0,1,0.0,,0.0,False
+47-2131.00,"Insulation Workers, Floor, Ceiling, and Wall",High income,1,0,1,0.0,,0.0,False
+47-2141.00,"Painters, Construction and Maintenance",High income,6,0,6,0.0,,0.16666666666666666,False
+47-2152.00,"Plumbers, Pipefitters, and Steamfitters",High income,5,2,3,0.4,0.0,0.0,False
+47-2181.00,Roofers,High income,3,1,2,0.3333333333333333,0.0,0.5,False
+47-2211.00,Sheet Metal Workers,High income,6,3,3,0.5,0.3333333333333333,0.3333333333333333,False
+47-4011.00,Construction and Building Inspectors,High income,1,0,1,0.0,,0.0,False
+47-4041.00,Hazardous Materials Removal Workers,High income,1,1,0,1.0,0.0,,False
+47-5022.00,"Excavating and Loading Machine and Dragline Operators, Surface Mining",High income,1,0,1,0.0,,0.0,False
+47-5032.00,"Explosives Workers, Ordnance Handling Experts, and Blasters",High income,1,0,1,0.0,,0.0,False
+49-1011.00,"First-Line Supervisors of Mechanics, Installers, and Repairers",High income,20,7,13,0.35,0.2857142857142857,0.23076923076923078,True
+49-3023.00,Automotive Service Technicians and Mechanics,High income,17,7,10,0.4117647058823529,0.2857142857142857,0.1,False
+49-9071.00,"Maintenance and Repair Workers, General",High income,6,3,3,0.5,0.6666666666666666,0.3333333333333333,False
+51-1011.00,First-Line Supervisors of Production and Operating Workers,High income,3,1,2,0.3333333333333333,0.0,0.0,False
+51-2031.00,Engine and Other Machine Assemblers,High income,1,0,1,0.0,,0.0,False
+51-2041.00,Structural Metal Fabricators and Fitters,High income,1,0,1,0.0,,1.0,False
+51-2092.00,Team Assemblers,High income,7,0,7,0.0,,0.0,False
+51-3011.00,Bakers,High income,1,1,0,1.0,0.0,,False
+51-3022.00,"Meat, Poultry, and Fish Cutters and Trimmers",High income,2,2,0,1.0,0.5,,False
+51-3092.00,Food Batchmakers,High income,2,0,2,0.0,,0.0,False
+51-4021.00,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",High income,3,0,3,0.0,,0.3333333333333333,False
+51-4041.00,Machinists,High income,2,0,2,0.0,,0.5,False
+51-4111.00,Tool and Die Makers,High income,9,4,5,0.4444444444444444,0.25,0.2,False
+51-4121.00,"Welders, Cutters, Solderers, and Brazers",High income,8,3,5,0.375,0.0,0.0,False
+51-5112.00,Printing Press Operators,High income,6,0,6,0.0,,0.3333333333333333,False
+51-5113.00,Print Binding and Finishing Workers,High income,1,0,1,0.0,,0.0,False
+51-6031.00,Sewing Machine Operators,High income,1,0,1,0.0,,0.0,False
+51-6041.00,Shoe and Leather Workers and Repairers,High income,1,0,1,0.0,,1.0,False
+51-6052.00,"Tailors, Dressmakers, and Custom Sewers",High income,3,0,3,0.0,,0.3333333333333333,False
+51-6061.00,Textile Bleaching and Dyeing Machine Operators and Tenders,High income,5,2,3,0.4,0.5,0.0,False
+51-6093.00,Upholsterers,High income,2,2,0,1.0,0.0,,False
+51-6099.00,"Textile, Apparel, and Furnishings Workers, All Other",High income,2,0,2,0.0,,0.5,False
+51-7011.00,Cabinetmakers and Bench Carpenters,High income,1,0,1,0.0,,1.0,False
+51-7041.00,"Sawing Machine Setters, Operators, and Tenders, Wood",High income,3,0,3,0.0,,0.3333333333333333,False
+51-8021.00,Stationary Engineers and Boiler Operators,High income,1,0,1,0.0,,1.0,False
+51-9011.00,Chemical Equipment Operators and Tenders,High income,2,1,1,0.5,0.0,0.0,False
+51-9021.00,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",High income,2,2,0,1.0,0.0,,False
+51-9023.00,"Mixing and Blending Machine Setters, Operators, and Tenders",High income,2,1,1,0.5,1.0,0.0,False
+51-9061.00,"Inspectors, Testers, Sorters, Samplers, and Weighers",High income,2,0,2,0.0,,0.0,False
+51-9071.00,Jewelers and Precious Stone and Metal Workers,High income,1,0,1,0.0,,0.0,False
+51-9111.00,Packaging and Filling Machine Operators and Tenders,High income,1,0,1,0.0,,0.0,False
+51-9124.00,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",High income,3,1,2,0.3333333333333333,0.0,0.5,False
+53-1043.00,First-Line Supervisors of Material-Moving Machine and Vehicle Operators,High income,6,2,4,0.3333333333333333,1.0,0.0,False
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,High income,28,7,21,0.25,0.5714285714285714,0.0,True
+53-3033.00,Light Truck Drivers,High income,12,1,11,0.08333333333333333,1.0,0.09090909090909091,False
+53-3051.00,"Bus Drivers, School",High income,9,1,8,0.1111111111111111,0.0,0.375,False
+53-7011.00,Conveyor Operators and Tenders,High income,33,4,29,0.12121212121212122,0.25,0.06896551724137931,True
+53-7051.00,Industrial Truck and Tractor Operators,High income,10,1,9,0.1,1.0,0.1111111111111111,False
+53-7061.00,Cleaners of Vehicles and Equipment,High income,1,0,1,0.0,,0.0,False
+53-7062.00,"Laborers and Freight, Stock, and Material Movers, Hand",High income,27,3,24,0.1111111111111111,0.0,0.08333333333333333,True
+53-7064.00,"Packers and Packagers, Hand",High income,1,0,1,0.0,,0.0,False
+53-7065.00,Stockers and Order Fillers,High income,13,4,9,0.3076923076923077,0.0,0.3333333333333333,False
+55-2013.00,First-Line Supervisors of All Other Tactical Operations Specialists,High income,1,1,0,1.0,1.0,,False
+11-1021.00,General and Operations Managers,Advancement,41,20,21,0.4878048780487805,0.3,0.09523809523809523,True
+11-1031.00,Legislators,Advancement,1,1,0,1.0,0.0,,False
+11-2022.00,Sales Managers,Advancement,10,7,3,0.7,0.14285714285714285,0.0,False
+11-3021.00,Computer and Information Systems Managers,Advancement,3,0,3,0.0,,0.3333333333333333,False
+11-3031.00,Financial Managers,Advancement,11,8,3,0.7272727272727273,0.375,0.0,False
+11-3051.00,Industrial Production Managers,Advancement,3,1,2,0.3333333333333333,0.0,0.5,False
+11-3071.00,"Transportation, Storage, and Distribution Managers",Advancement,1,1,0,1.0,0.0,,False
+11-3121.00,Human Resources Managers,Advancement,2,0,2,0.0,,0.0,False
+11-9021.00,Construction Managers,Advancement,4,3,1,0.75,0.3333333333333333,0.0,False
+11-9032.00,"Education Administrators, Kindergarten through Secondary",Advancement,3,1,2,0.3333333333333333,0.0,0.5,False
+11-9041.00,Architectural and Engineering Managers,Advancement,1,0,1,0.0,,0.0,False
+11-9051.00,Food Service Managers,Advancement,3,0,3,0.0,,0.3333333333333333,False
+11-9081.00,Lodging Managers,Advancement,3,0,3,0.0,,0.0,False
+11-9111.00,Medical and Health Services Managers,Advancement,5,5,0,1.0,0.0,,False
+11-9151.00,Social and Community Service Managers,Advancement,2,0,2,0.0,,0.0,False
+13-1023.00,"Purchasing Agents, Except Wholesale, Retail, and Farm Products",Advancement,3,0,3,0.0,,0.0,False
+13-1031.00,"Claims Adjusters, Examiners, and Investigators",Advancement,17,4,13,0.23529411764705882,0.0,0.15384615384615385,False
+13-1041.00,Compliance Officers,Advancement,6,2,4,0.3333333333333333,0.0,0.5,False
+13-1071.00,Human Resources Specialists,Advancement,10,6,4,0.6,0.16666666666666666,0.25,False
+13-1082.00,Project Management Specialists,Advancement,22,10,12,0.45454545454545453,0.3,0.0,True
+13-1111.00,Management Analysts,Advancement,5,1,4,0.2,0.0,0.25,False
+13-1161.00,Market Research Analysts and Marketing Specialists,Advancement,2,2,0,1.0,0.5,,False
+13-1199.00,"Business Operations Specialists, All Other",Advancement,9,3,6,0.3333333333333333,0.0,0.16666666666666666,False
+13-2011.00,Accountants and Auditors,Advancement,19,8,11,0.42105263157894735,0.0,0.09090909090909091,False
+13-2051.00,Financial and Investment Analysts,Advancement,1,0,1,0.0,,0.0,False
+13-2072.00,Loan Officers,Advancement,3,3,0,1.0,0.0,,False
+15-1232.00,Computer User Support Specialists,Advancement,4,1,3,0.25,1.0,0.0,False
+15-1241.00,Computer Network Architects,Advancement,1,1,0,1.0,1.0,,False
+15-1244.00,Network and Computer Systems Administrators,Advancement,1,0,1,0.0,,0.0,False
+15-1252.00,Software Developers,Advancement,2,1,1,0.5,0.0,0.0,False
+15-1299.00,"Computer Occupations, All Other",Advancement,2,2,0,1.0,0.5,,False
+15-2031.00,Operations Research Analysts,Advancement,1,1,0,1.0,0.0,,False
+17-1011.00,"Architects, Except Landscape and Naval",Advancement,3,1,2,0.3333333333333333,0.0,0.0,False
+17-1022.00,Surveyors,Advancement,1,0,1,0.0,,0.0,False
+17-2041.00,Chemical Engineers,Advancement,2,1,1,0.5,0.0,0.0,False
+17-2051.00,Civil Engineers,Advancement,5,1,4,0.2,0.0,0.25,False
+17-2071.00,Electrical Engineers,Advancement,4,1,3,0.25,0.0,0.0,False
+17-2112.00,Industrial Engineers,Advancement,1,1,0,1.0,0.0,,False
+17-2141.00,Mechanical Engineers,Advancement,11,4,7,0.36363636363636365,0.0,0.0,False
+17-2199.00,"Engineers, All Other",Advancement,12,7,5,0.5833333333333334,0.14285714285714285,0.2,False
+17-3023.00,Electrical and Electronic Engineering Technologists and Technicians,Advancement,7,3,4,0.42857142857142855,0.0,0.0,False
+17-3029.00,"Engineering Technologists and Technicians, Except Drafters, All Other",Advancement,3,2,1,0.6666666666666666,0.5,0.0,False
+19-2012.00,Physicists,Advancement,1,1,0,1.0,0.0,,False
+19-2021.00,Atmospheric and Space Scientists,Advancement,1,0,1,0.0,,0.0,False
+19-2031.00,Chemists,Advancement,5,2,3,0.4,0.0,0.0,False
+19-2042.00,"Geoscientists, Except Hydrologists and Geographers",Advancement,1,1,0,1.0,0.0,,False
+19-3011.00,Economists,Advancement,1,0,1,0.0,,0.0,False
+19-3034.00,School Psychologists,Advancement,3,0,3,0.0,,0.0,False
+19-3091.00,Anthropologists and Archeologists,Advancement,3,1,2,0.3333333333333333,0.0,0.5,False
+19-4012.00,Agricultural Technicians,Advancement,1,1,0,1.0,0.0,,False
+19-4099.00,"Life, Physical, and Social Science Technicians, All Other",Advancement,4,2,2,0.5,0.0,0.0,False
+21-1012.00,"Educational, Guidance, and Career Counselors and Advisors",Advancement,9,4,5,0.4444444444444444,0.25,0.0,False
+21-1021.00,"Child, Family, and School Social Workers",Advancement,17,5,12,0.29411764705882354,0.4,0.0,False
+21-1093.00,Social and Human Service Assistants,Advancement,4,2,2,0.5,0.0,0.0,False
+21-2011.00,Clergy,Advancement,5,1,4,0.2,1.0,0.5,False
+21-2099.00,"Religious Workers, All Other",Advancement,2,2,0,1.0,0.5,,False
+23-1011.00,Lawyers,Advancement,13,6,7,0.46153846153846156,0.6666666666666666,0.0,False
+23-1023.00,"Judges, Magistrate Judges, and Magistrates",Advancement,1,0,1,0.0,,0.0,False
+23-2011.00,Paralegals and Legal Assistants,Advancement,6,4,2,0.6666666666666666,0.25,0.0,False
+25-1071.00,"Health Specialties Teachers, Postsecondary",Advancement,12,9,3,0.75,0.1111111111111111,0.0,False
+25-2011.00,"Preschool Teachers, Except Special Education",Advancement,7,4,3,0.5714285714285714,0.5,0.0,False
+25-2021.00,"Elementary School Teachers, Except Special Education",Advancement,30,9,21,0.3,0.3333333333333333,0.14285714285714285,True
+25-2031.00,"Secondary School Teachers, Except Special and Career/Technical Education",Advancement,22,7,15,0.3181818181818182,0.42857142857142855,0.06666666666666667,True
+25-2056.00,"Special Education Teachers, Elementary School",Advancement,6,4,2,0.6666666666666666,0.5,0.5,False
+25-4012.00,Curators,Advancement,1,1,0,1.0,0.0,,False
+25-4022.00,Librarians and Media Collections Specialists,Advancement,6,1,5,0.16666666666666666,0.0,0.2,False
+25-9042.00,"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",Advancement,6,3,3,0.5,0.3333333333333333,0.6666666666666666,False
+27-1013.00,"Fine Artists, Including Painters, Sculptors, and Illustrators",Advancement,3,1,2,0.3333333333333333,0.0,0.0,False
+27-1026.00,Merchandise Displayers and Window Trimmers,Advancement,12,3,9,0.25,0.6666666666666666,0.0,False
+27-2011.00,Actors,Advancement,4,2,2,0.5,0.5,0.0,False
+27-2012.00,Producers and Directors,Advancement,2,1,1,0.5,0.0,0.0,False
+27-2022.00,Coaches and Scouts,Advancement,1,0,1,0.0,,0.0,False
+27-2031.00,Dancers,Advancement,1,0,1,0.0,,0.0,False
+27-2042.00,Musicians and Singers,Advancement,3,0,3,0.0,,0.0,False
+27-3031.00,Public Relations Specialists,Advancement,2,0,2,0.0,,0.0,False
+27-3041.00,Editors,Advancement,3,3,0,1.0,0.0,,False
+27-4011.00,Audio and Video Technicians,Advancement,5,3,2,0.6,0.3333333333333333,0.0,False
+29-1031.00,Dietitians and Nutritionists,Advancement,4,1,3,0.25,0.0,0.0,False
+29-1122.00,Occupational Therapists,Advancement,1,0,1,0.0,,0.0,False
+29-1123.00,Physical Therapists,Advancement,5,0,5,0.0,,0.0,False
+29-1126.00,Respiratory Therapists,Advancement,2,2,0,1.0,0.0,,False
+29-1131.00,Veterinarians,Advancement,1,1,0,1.0,1.0,,False
+29-1141.00,Registered Nurses,Advancement,16,8,8,0.5,0.25,0.25,False
+29-1229.00,"Physicians, All Other",Advancement,2,0,2,0.0,,0.0,False
+29-2011.00,Medical and Clinical Laboratory Technologists,Advancement,11,3,8,0.2727272727272727,0.3333333333333333,0.0,False
+29-2034.00,Radiologic Technologists and Technicians,Advancement,5,2,3,0.4,0.5,0.0,False
+29-2042.00,Emergency Medical Technicians,Advancement,2,1,1,0.5,0.0,0.0,False
+29-2061.00,Licensed Practical and Licensed Vocational Nurses,Advancement,5,1,4,0.2,0.0,0.0,False
+29-2072.00,Medical Records Specialists,Advancement,1,1,0,1.0,0.0,,False
+31-1122.00,Personal Care Aides,Advancement,6,4,2,0.6666666666666666,0.0,0.0,False
+31-1131.00,Nursing Assistants,Advancement,16,6,10,0.375,0.0,0.5,False
+31-9091.00,Dental Assistants,Advancement,7,1,6,0.14285714285714285,0.0,0.0,False
+31-9092.00,Medical Assistants,Advancement,13,4,9,0.3076923076923077,0.25,0.1111111111111111,False
+33-2011.00,Firefighters,Advancement,1,0,1,0.0,,0.0,False
+33-3012.00,Correctional Officers and Jailers,Advancement,7,5,2,0.7142857142857143,0.2,0.0,False
+33-3021.00,Detectives and Criminal Investigators,Advancement,2,0,2,0.0,,0.0,False
+33-3051.00,Police and Sheriff's Patrol Officers,Advancement,8,5,3,0.625,0.0,0.3333333333333333,False
+33-9032.00,Security Guards,Advancement,6,2,4,0.3333333333333333,0.0,0.0,False
+33-9099.00,"Protective Service Workers, All Other",Advancement,8,3,5,0.375,0.6666666666666666,0.4,False
+35-1012.00,First-Line Supervisors of Food Preparation and Serving Workers,Advancement,2,0,2,0.0,,0.0,False
+35-2014.00,"Cooks, Restaurant",Advancement,23,8,15,0.34782608695652173,0.25,0.26666666666666666,True
+35-2021.00,Food Preparation Workers,Advancement,7,5,2,0.7142857142857143,0.4,0.0,False
+35-3011.00,Bartenders,Advancement,2,1,1,0.5,0.0,0.0,False
+35-3023.00,Fast Food and Counter Workers,Advancement,4,2,2,0.5,0.0,0.0,False
+35-3031.00,Waiters and Waitresses,Advancement,6,1,5,0.16666666666666666,0.0,0.2,False
+37-1011.00,First-Line Supervisors of Housekeeping and Janitorial Workers,Advancement,12,4,8,0.3333333333333333,0.25,0.125,False
+37-1012.00,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",Advancement,2,0,2,0.0,,1.0,False
+37-2011.00,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",Advancement,24,8,16,0.3333333333333333,0.375,0.25,True
+37-2012.00,Maids and Housekeeping Cleaners,Advancement,15,0,15,0.0,,0.2,False
+37-2019.00,"Building Cleaning Workers, All Other",Advancement,1,0,1,0.0,,0.0,False
+37-3011.00,Landscaping and Groundskeeping Workers,Advancement,5,2,3,0.4,0.5,0.3333333333333333,False
+39-1022.00,First-Line Supervisors of Personal Service Workers,Advancement,2,1,1,0.5,1.0,0.0,False
+39-3091.00,Amusement and Recreation Attendants,Advancement,6,1,5,0.16666666666666666,0.0,0.0,False
+39-5012.00,"Hairdressers, Hairstylists, and Cosmetologists",Advancement,5,2,3,0.4,0.5,0.3333333333333333,False
+39-9011.00,Childcare Workers,Advancement,21,9,12,0.42857142857142855,0.2222222222222222,0.08333333333333333,True
+39-9031.00,Exercise Trainers and Group Fitness Instructors,Advancement,1,0,1,0.0,,0.0,False
+41-1011.00,First-Line Supervisors of Retail Sales Workers,Advancement,14,4,10,0.2857142857142857,0.25,0.1,False
+41-1012.00,First-Line Supervisors of Non-Retail Sales Workers,Advancement,15,8,7,0.5333333333333333,0.375,0.0,False
+41-2011.00,Cashiers,Advancement,28,16,12,0.5714285714285714,0.125,0.08333333333333333,True
+41-2021.00,Counter and Rental Clerks,Advancement,5,1,4,0.2,1.0,0.25,False
+41-2031.00,Retail Salespersons,Advancement,52,17,35,0.3269230769230769,0.47058823529411764,0.14285714285714285,True
+41-3021.00,Insurance Sales Agents,Advancement,20,10,10,0.5,0.5,0.1,True
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Advancement,3,2,1,0.6666666666666666,0.5,0.0,False
+41-9091.00,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",Advancement,4,2,2,0.5,0.0,0.0,False
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Advancement,9,3,6,0.3333333333333333,0.0,0.0,False
+43-2011.00,"Switchboard Operators, Including Answering Service",Advancement,4,1,3,0.25,0.0,0.0,False
+43-3011.00,Bill and Account Collectors,Advancement,2,1,1,0.5,0.0,0.0,False
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",Advancement,23,6,17,0.2608695652173913,0.5,0.35294117647058826,True
+43-3051.00,Payroll and Timekeeping Clerks,Advancement,2,1,1,0.5,1.0,0.0,False
+43-3071.00,Tellers,Advancement,8,6,2,0.75,0.0,0.0,False
+43-4051.00,Customer Service Representatives,Advancement,10,6,4,0.6,0.3333333333333333,0.0,False
+43-4071.00,File Clerks,Advancement,1,1,0,1.0,0.0,,False
+43-4081.00,"Hotel, Motel, and Resort Desk Clerks",Advancement,1,0,1,0.0,,0.0,False
+43-4171.00,Receptionists and Information Clerks,Advancement,7,5,2,0.7142857142857143,0.2,0.0,False
+43-5021.00,Couriers and Messengers,Advancement,6,1,5,0.16666666666666666,1.0,0.4,False
+43-5032.00,"Dispatchers, Except Police, Fire, and Ambulance",Advancement,11,6,5,0.5454545454545454,0.0,0.4,False
+43-5052.00,Postal Service Mail Carriers,Advancement,6,2,4,0.3333333333333333,0.0,0.0,False
+43-5061.00,"Production, Planning, and Expediting Clerks",Advancement,8,4,4,0.5,0.0,0.0,False
+43-5071.00,"Shipping, Receiving, and Inventory Clerks",Advancement,1,0,1,0.0,,1.0,False
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Advancement,5,1,4,0.2,0.0,0.0,False
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Advancement,26,6,20,0.23076923076923078,0.3333333333333333,0.05,True
+43-9021.00,Data Entry Keyers,Advancement,3,0,3,0.0,,0.0,False
+43-9022.00,Word Processors and Typists,Advancement,1,1,0,1.0,0.0,,False
+43-9041.00,Insurance Claims and Policy Processing Clerks,Advancement,6,4,2,0.6666666666666666,0.25,0.0,False
+43-9061.00,"Office Clerks, General",Advancement,6,2,4,0.3333333333333333,1.0,0.25,False
+43-9199.00,"Office and Administrative Support Workers, All Other",Advancement,15,5,10,0.3333333333333333,0.0,0.2,False
+45-2011.00,Agricultural Inspectors,Advancement,1,0,1,0.0,,0.0,False
+45-2091.00,Agricultural Equipment Operators,Advancement,9,2,7,0.2222222222222222,0.5,0.2857142857142857,False
+45-2092.00,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",Advancement,3,0,3,0.0,,0.3333333333333333,False
+45-4011.00,Forest and Conservation Workers,Advancement,1,0,1,0.0,,0.0,False
+47-1011.00,First-Line Supervisors of Construction Trades and Extraction Workers,Advancement,1,1,0,1.0,0.0,,False
+47-2021.00,Brickmasons and Blockmasons,Advancement,3,2,1,0.6666666666666666,0.5,1.0,False
+47-2031.00,Carpenters,Advancement,3,0,3,0.0,,0.3333333333333333,False
+47-2044.00,Tile and Stone Setters,Advancement,22,8,14,0.36363636363636365,0.5,0.14285714285714285,True
+47-2061.00,Construction Laborers,Advancement,15,6,9,0.4,0.3333333333333333,0.0,False
+47-2073.00,Operating Engineers and Other Construction Equipment Operators,Advancement,5,1,4,0.2,0.0,0.25,False
+47-2081.00,Drywall and Ceiling Tile Installers,Advancement,2,0,2,0.0,,0.5,False
+47-2111.00,Electricians,Advancement,13,6,7,0.46153846153846156,0.3333333333333333,0.14285714285714285,False
+47-2121.00,Glaziers,Advancement,1,0,1,0.0,,0.0,False
+47-2131.00,"Insulation Workers, Floor, Ceiling, and Wall",Advancement,1,0,1,0.0,,0.0,False
+47-2141.00,"Painters, Construction and Maintenance",Advancement,6,2,4,0.3333333333333333,0.5,0.0,False
+47-2152.00,"Plumbers, Pipefitters, and Steamfitters",Advancement,5,2,3,0.4,0.0,0.0,False
+47-2181.00,Roofers,Advancement,3,2,1,0.6666666666666666,0.5,0.0,False
+47-2211.00,Sheet Metal Workers,Advancement,6,3,3,0.5,0.3333333333333333,0.3333333333333333,False
+47-4011.00,Construction and Building Inspectors,Advancement,1,0,1,0.0,,0.0,False
+47-4041.00,Hazardous Materials Removal Workers,Advancement,1,1,0,1.0,0.0,,False
+47-5022.00,"Excavating and Loading Machine and Dragline Operators, Surface Mining",Advancement,1,1,0,1.0,0.0,,False
+47-5032.00,"Explosives Workers, Ordnance Handling Experts, and Blasters",Advancement,1,0,1,0.0,,0.0,False
+49-1011.00,"First-Line Supervisors of Mechanics, Installers, and Repairers",Advancement,22,7,15,0.3181818181818182,0.2857142857142857,0.13333333333333333,True
+49-3023.00,Automotive Service Technicians and Mechanics,Advancement,20,8,12,0.4,0.25,0.16666666666666666,True
+49-9071.00,"Maintenance and Repair Workers, General",Advancement,7,4,3,0.5714285714285714,0.5,0.3333333333333333,False
+51-1011.00,First-Line Supervisors of Production and Operating Workers,Advancement,2,1,1,0.5,0.0,0.0,False
+51-2022.00,Electrical and Electronic Equipment Assemblers,Advancement,1,0,1,0.0,,0.0,False
+51-2031.00,Engine and Other Machine Assemblers,Advancement,1,0,1,0.0,,0.0,False
+51-2041.00,Structural Metal Fabricators and Fitters,Advancement,1,0,1,0.0,,1.0,False
+51-2092.00,Team Assemblers,Advancement,6,1,5,0.16666666666666666,0.0,0.0,False
+51-3011.00,Bakers,Advancement,2,2,0,1.0,0.5,,False
+51-3022.00,"Meat, Poultry, and Fish Cutters and Trimmers",Advancement,3,2,1,0.6666666666666666,0.5,0.0,False
+51-3092.00,Food Batchmakers,Advancement,2,0,2,0.0,,0.0,False
+51-4021.00,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",Advancement,4,0,4,0.0,,0.25,False
+51-4041.00,Machinists,Advancement,2,0,2,0.0,,0.5,False
+51-4111.00,Tool and Die Makers,Advancement,8,3,5,0.375,0.0,0.2,False
+51-4121.00,"Welders, Cutters, Solderers, and Brazers",Advancement,7,4,3,0.5714285714285714,0.0,0.0,False
+51-5112.00,Printing Press Operators,Advancement,5,1,4,0.2,0.0,0.5,False
+51-5113.00,Print Binding and Finishing Workers,Advancement,1,0,1,0.0,,0.0,False
+51-6031.00,Sewing Machine Operators,Advancement,1,0,1,0.0,,0.0,False
+51-6041.00,Shoe and Leather Workers and Repairers,Advancement,1,0,1,0.0,,1.0,False
+51-6052.00,"Tailors, Dressmakers, and Custom Sewers",Advancement,2,0,2,0.0,,0.0,False
+51-6061.00,Textile Bleaching and Dyeing Machine Operators and Tenders,Advancement,7,2,5,0.2857142857142857,0.5,0.0,False
+51-6093.00,Upholsterers,Advancement,4,2,2,0.5,0.0,0.0,False
+51-6099.00,"Textile, Apparel, and Furnishings Workers, All Other",Advancement,2,0,2,0.0,,0.5,False
+51-7011.00,Cabinetmakers and Bench Carpenters,Advancement,2,2,0,1.0,0.5,,False
+51-7041.00,"Sawing Machine Setters, Operators, and Tenders, Wood",Advancement,2,1,1,0.5,0.0,1.0,False
+51-8021.00,Stationary Engineers and Boiler Operators,Advancement,1,1,0,1.0,1.0,,False
+51-9011.00,Chemical Equipment Operators and Tenders,Advancement,2,1,1,0.5,0.0,0.0,False
+51-9021.00,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",Advancement,2,1,1,0.5,0.0,0.0,False
+51-9023.00,"Mixing and Blending Machine Setters, Operators, and Tenders",Advancement,1,0,1,0.0,,0.0,False
+51-9061.00,"Inspectors, Testers, Sorters, Samplers, and Weighers",Advancement,3,1,2,0.3333333333333333,0.0,0.0,False
+51-9071.00,Jewelers and Precious Stone and Metal Workers,Advancement,1,1,0,1.0,0.0,,False
+51-9081.00,Dental Laboratory Technicians,Advancement,1,1,0,1.0,0.0,,False
+51-9111.00,Packaging and Filling Machine Operators and Tenders,Advancement,1,0,1,0.0,,0.0,False
+51-9124.00,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",Advancement,2,1,1,0.5,0.0,0.0,False
+53-1043.00,First-Line Supervisors of Material-Moving Machine and Vehicle Operators,Advancement,8,6,2,0.75,0.3333333333333333,0.0,False
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Advancement,29,10,19,0.3448275862068966,0.4,0.0,True
+53-3033.00,Light Truck Drivers,Advancement,12,3,9,0.25,0.3333333333333333,0.1111111111111111,False
+53-3051.00,"Bus Drivers, School",Advancement,10,1,9,0.1,0.0,0.3333333333333333,False
+53-7011.00,Conveyor Operators and Tenders,Advancement,34,8,26,0.23529411764705882,0.125,0.07692307692307693,True
+53-7051.00,Industrial Truck and Tractor Operators,Advancement,10,4,6,0.4,0.25,0.16666666666666666,False
+53-7061.00,Cleaners of Vehicles and Equipment,Advancement,1,0,1,0.0,,0.0,False
+53-7062.00,"Laborers and Freight, Stock, and Material Movers, Hand",Advancement,26,8,18,0.3076923076923077,0.25,0.05555555555555555,True
+53-7064.00,"Packers and Packagers, Hand",Advancement,1,0,1,0.0,,0.0,False
+53-7065.00,Stockers and Order Fillers,Advancement,12,6,6,0.5,0.3333333333333333,0.0,False
+55-2013.00,First-Line Supervisors of All Other Tactical Operations Specialists,Advancement,1,1,0,1.0,1.0,,False
+55-3016.00,Infantry,Advancement,1,1,0,1.0,0.0,,False
+11-1021.00,General and Operations Managers,Interesting work,47,43,4,0.9148936170212766,0.20930232558139536,0.25,True
+11-1031.00,Legislators,Interesting work,1,1,0,1.0,0.0,,False
+11-2022.00,Sales Managers,Interesting work,12,11,1,0.9166666666666666,0.09090909090909091,0.0,False
+11-3021.00,Computer and Information Systems Managers,Interesting work,3,2,1,0.6666666666666666,0.5,0.0,False
+11-3031.00,Financial Managers,Interesting work,11,11,0,1.0,0.2727272727272727,,False
+11-3051.00,Industrial Production Managers,Interesting work,3,3,0,1.0,0.3333333333333333,,False
+11-3071.00,"Transportation, Storage, and Distribution Managers",Interesting work,1,1,0,1.0,0.0,,False
+11-3121.00,Human Resources Managers,Interesting work,2,2,0,1.0,0.0,,False
+11-9021.00,Construction Managers,Interesting work,4,3,1,0.75,0.3333333333333333,0.0,False
+11-9032.00,"Education Administrators, Kindergarten through Secondary",Interesting work,3,3,0,1.0,0.3333333333333333,,False
+11-9041.00,Architectural and Engineering Managers,Interesting work,1,0,1,0.0,,0.0,False
+11-9051.00,Food Service Managers,Interesting work,2,1,1,0.5,0.0,1.0,False
+11-9081.00,Lodging Managers,Interesting work,1,1,0,1.0,0.0,,False
+11-9111.00,Medical and Health Services Managers,Interesting work,5,4,1,0.8,0.0,0.0,False
+11-9151.00,Social and Community Service Managers,Interesting work,1,1,0,1.0,0.0,,False
+13-1023.00,"Purchasing Agents, Except Wholesale, Retail, and Farm Products",Interesting work,3,3,0,1.0,0.0,,False
+13-1031.00,"Claims Adjusters, Examiners, and Investigators",Interesting work,17,15,2,0.8823529411764706,0.13333333333333333,0.0,False
+13-1041.00,Compliance Officers,Interesting work,5,5,0,1.0,0.2,,False
+13-1071.00,Human Resources Specialists,Interesting work,13,13,0,1.0,0.15384615384615385,,False
+13-1082.00,Project Management Specialists,Interesting work,22,19,3,0.8636363636363636,0.15789473684210525,0.0,True
+13-1111.00,Management Analysts,Interesting work,6,5,1,0.8333333333333334,0.2,0.0,False
+13-1161.00,Market Research Analysts and Marketing Specialists,Interesting work,2,2,0,1.0,0.5,,False
+13-1199.00,"Business Operations Specialists, All Other",Interesting work,12,11,1,0.9166666666666666,0.09090909090909091,0.0,False
+13-2011.00,Accountants and Auditors,Interesting work,20,16,4,0.8,0.0,0.0,True
+13-2051.00,Financial and Investment Analysts,Interesting work,1,0,1,0.0,,0.0,False
+13-2072.00,Loan Officers,Interesting work,3,2,1,0.6666666666666666,0.0,0.0,False
+15-1211.00,Computer Systems Analysts,Interesting work,1,0,1,0.0,,0.0,False
+15-1232.00,Computer User Support Specialists,Interesting work,3,2,1,0.6666666666666666,0.5,0.0,False
+15-1241.00,Computer Network Architects,Interesting work,1,1,0,1.0,1.0,,False
+15-1244.00,Network and Computer Systems Administrators,Interesting work,1,1,0,1.0,0.0,,False
+15-1252.00,Software Developers,Interesting work,2,1,1,0.5,0.0,0.0,False
+15-1299.00,"Computer Occupations, All Other",Interesting work,2,1,1,0.5,1.0,0.0,False
+15-2031.00,Operations Research Analysts,Interesting work,2,1,1,0.5,0.0,0.0,False
+17-1011.00,"Architects, Except Landscape and Naval",Interesting work,4,4,0,1.0,0.25,,False
+17-1022.00,Surveyors,Interesting work,1,1,0,1.0,0.0,,False
+17-2041.00,Chemical Engineers,Interesting work,3,3,0,1.0,0.0,,False
+17-2051.00,Civil Engineers,Interesting work,6,6,0,1.0,0.16666666666666666,,False
+17-2071.00,Electrical Engineers,Interesting work,6,4,2,0.6666666666666666,0.0,0.0,False
+17-2112.00,Industrial Engineers,Interesting work,1,1,0,1.0,0.0,,False
+17-2141.00,Mechanical Engineers,Interesting work,13,11,2,0.8461538461538461,0.0,0.0,False
+17-2199.00,"Engineers, All Other",Interesting work,14,10,4,0.7142857142857143,0.2,0.0,False
+17-3023.00,Electrical and Electronic Engineering Technologists and Technicians,Interesting work,7,6,1,0.8571428571428571,0.0,0.0,False
+17-3029.00,"Engineering Technologists and Technicians, Except Drafters, All Other",Interesting work,3,3,0,1.0,0.3333333333333333,,False
+19-2012.00,Physicists,Interesting work,1,1,0,1.0,0.0,,False
+19-2021.00,Atmospheric and Space Scientists,Interesting work,1,1,0,1.0,0.0,,False
+19-2031.00,Chemists,Interesting work,5,4,1,0.8,0.0,0.0,False
+19-2042.00,"Geoscientists, Except Hydrologists and Geographers",Interesting work,1,1,0,1.0,0.0,,False
+19-3011.00,Economists,Interesting work,1,1,0,1.0,0.0,,False
+19-3034.00,School Psychologists,Interesting work,4,4,0,1.0,0.0,,False
+19-3091.00,Anthropologists and Archeologists,Interesting work,3,3,0,1.0,0.3333333333333333,,False
+19-4012.00,Agricultural Technicians,Interesting work,1,1,0,1.0,0.0,,False
+19-4099.00,"Life, Physical, and Social Science Technicians, All Other",Interesting work,4,3,1,0.75,0.0,0.0,False
+21-1012.00,"Educational, Guidance, and Career Counselors and Advisors",Interesting work,12,11,1,0.9166666666666666,0.09090909090909091,0.0,False
+21-1021.00,"Child, Family, and School Social Workers",Interesting work,19,18,1,0.9473684210526315,0.1111111111111111,0.0,False
+21-1093.00,Social and Human Service Assistants,Interesting work,4,3,1,0.75,0.0,0.0,False
+21-2011.00,Clergy,Interesting work,8,8,0,1.0,0.5,,False
+21-2099.00,"Religious Workers, All Other",Interesting work,3,3,0,1.0,0.6666666666666666,,False
+23-1011.00,Lawyers,Interesting work,14,12,2,0.8571428571428571,0.4166666666666667,0.0,False
+23-1023.00,"Judges, Magistrate Judges, and Magistrates",Interesting work,1,0,1,0.0,,0.0,False
+23-2011.00,Paralegals and Legal Assistants,Interesting work,7,7,0,1.0,0.14285714285714285,,False
+25-1071.00,"Health Specialties Teachers, Postsecondary",Interesting work,15,15,0,1.0,0.06666666666666667,,False
+25-2011.00,"Preschool Teachers, Except Special Education",Interesting work,8,8,0,1.0,0.25,,False
+25-2021.00,"Elementary School Teachers, Except Special Education",Interesting work,38,36,2,0.9473684210526315,0.1388888888888889,0.0,True
+25-2031.00,"Secondary School Teachers, Except Special and Career/Technical Education",Interesting work,32,31,1,0.96875,0.1935483870967742,0.0,True
+25-2056.00,"Special Education Teachers, Elementary School",Interesting work,6,6,0,1.0,0.5,,False
+25-4012.00,Curators,Interesting work,1,1,0,1.0,0.0,,False
+25-4022.00,Librarians and Media Collections Specialists,Interesting work,7,7,0,1.0,0.14285714285714285,,False
+25-9042.00,"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",Interesting work,5,5,0,1.0,0.4,,False
+27-1013.00,"Fine Artists, Including Painters, Sculptors, and Illustrators",Interesting work,4,3,1,0.75,0.3333333333333333,0.0,False
+27-1026.00,Merchandise Displayers and Window Trimmers,Interesting work,12,11,1,0.9166666666666666,0.18181818181818182,0.0,False
+27-2011.00,Actors,Interesting work,5,4,1,0.8,0.25,0.0,False
+27-2012.00,Producers and Directors,Interesting work,2,2,0,1.0,0.0,,False
+27-2022.00,Coaches and Scouts,Interesting work,3,3,0,1.0,0.0,,False
+27-2031.00,Dancers,Interesting work,1,1,0,1.0,0.0,,False
+27-2042.00,Musicians and Singers,Interesting work,3,3,0,1.0,0.0,,False
+27-3031.00,Public Relations Specialists,Interesting work,2,1,1,0.5,0.0,0.0,False
+27-3041.00,Editors,Interesting work,2,2,0,1.0,0.5,,False
+27-4011.00,Audio and Video Technicians,Interesting work,6,6,0,1.0,0.16666666666666666,,False
+29-1021.00,"Dentists, General",Interesting work,1,1,0,1.0,0.0,,False
+29-1031.00,Dietitians and Nutritionists,Interesting work,4,3,1,0.75,0.0,0.0,False
+29-1051.00,Pharmacists,Interesting work,1,1,0,1.0,0.0,,False
+29-1122.00,Occupational Therapists,Interesting work,3,2,1,0.6666666666666666,0.0,0.0,False
+29-1123.00,Physical Therapists,Interesting work,5,5,0,1.0,0.0,,False
+29-1126.00,Respiratory Therapists,Interesting work,3,3,0,1.0,0.0,,False
+29-1131.00,Veterinarians,Interesting work,1,1,0,1.0,1.0,,False
+29-1141.00,Registered Nurses,Interesting work,17,15,2,0.8823529411764706,0.26666666666666666,0.0,False
+29-1229.00,"Physicians, All Other",Interesting work,2,2,0,1.0,0.0,,False
+29-2011.00,Medical and Clinical Laboratory Technologists,Interesting work,11,10,1,0.9090909090909091,0.1,0.0,False
+29-2034.00,Radiologic Technologists and Technicians,Interesting work,5,5,0,1.0,0.2,,False
+29-2042.00,Emergency Medical Technicians,Interesting work,2,2,0,1.0,0.0,,False
+29-2061.00,Licensed Practical and Licensed Vocational Nurses,Interesting work,6,6,0,1.0,0.0,,False
+29-2072.00,Medical Records Specialists,Interesting work,1,1,0,1.0,0.0,,False
+31-1122.00,Personal Care Aides,Interesting work,5,4,1,0.8,0.0,0.0,False
+31-1131.00,Nursing Assistants,Interesting work,16,14,2,0.875,0.2857142857142857,0.0,False
+31-9091.00,Dental Assistants,Interesting work,7,7,0,1.0,0.0,,False
+31-9092.00,Medical Assistants,Interesting work,13,12,1,0.9230769230769231,0.25,0.0,False
+33-2011.00,Firefighters,Interesting work,2,2,0,1.0,0.5,,False
+33-3012.00,Correctional Officers and Jailers,Interesting work,6,4,2,0.6666666666666666,0.0,0.0,False
+33-3021.00,Detectives and Criminal Investigators,Interesting work,2,1,1,0.5,0.0,0.0,False
+33-3051.00,Police and Sheriff's Patrol Officers,Interesting work,10,10,0,1.0,0.1,,False
+33-9032.00,Security Guards,Interesting work,6,4,2,0.6666666666666666,0.0,0.0,False
+33-9099.00,"Protective Service Workers, All Other",Interesting work,9,6,3,0.6666666666666666,0.6666666666666666,0.0,False
+35-1012.00,First-Line Supervisors of Food Preparation and Serving Workers,Interesting work,2,1,1,0.5,0.0,0.0,False
+35-2014.00,"Cooks, Restaurant",Interesting work,24,18,6,0.75,0.3333333333333333,0.0,True
+35-2021.00,Food Preparation Workers,Interesting work,8,5,3,0.625,0.2,0.3333333333333333,False
+35-3011.00,Bartenders,Interesting work,2,2,0,1.0,0.0,,False
+35-3023.00,Fast Food and Counter Workers,Interesting work,3,3,0,1.0,0.0,,False
+35-3031.00,Waiters and Waitresses,Interesting work,5,4,1,0.8,0.0,1.0,False
+37-1011.00,First-Line Supervisors of Housekeeping and Janitorial Workers,Interesting work,13,10,3,0.7692307692307693,0.3,0.0,False
+37-1012.00,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",Interesting work,2,2,0,1.0,1.0,,False
+37-2011.00,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",Interesting work,25,15,10,0.6,0.4666666666666667,0.0,True
+37-2012.00,Maids and Housekeeping Cleaners,Interesting work,14,10,4,0.7142857142857143,0.3,0.0,False
+37-2019.00,"Building Cleaning Workers, All Other",Interesting work,1,1,0,1.0,0.0,,False
+37-3011.00,Landscaping and Groundskeeping Workers,Interesting work,5,4,1,0.8,0.5,0.0,False
+39-1022.00,First-Line Supervisors of Personal Service Workers,Interesting work,2,2,0,1.0,0.5,,False
+39-3091.00,Amusement and Recreation Attendants,Interesting work,6,4,2,0.6666666666666666,0.0,0.0,False
+39-5012.00,"Hairdressers, Hairstylists, and Cosmetologists",Interesting work,4,3,1,0.75,0.6666666666666666,0.0,False
+39-9011.00,Childcare Workers,Interesting work,21,19,2,0.9047619047619048,0.15789473684210525,0.0,True
+39-9031.00,Exercise Trainers and Group Fitness Instructors,Interesting work,1,1,0,1.0,0.0,,False
+41-1011.00,First-Line Supervisors of Retail Sales Workers,Interesting work,15,9,6,0.6,0.2222222222222222,0.0,False
+41-1012.00,First-Line Supervisors of Non-Retail Sales Workers,Interesting work,14,12,2,0.8571428571428571,0.25,0.0,False
+41-2011.00,Cashiers,Interesting work,28,21,7,0.75,0.14285714285714285,0.0,True
+41-2021.00,Counter and Rental Clerks,Interesting work,6,5,1,0.8333333333333334,0.4,0.0,False
+41-2031.00,Retail Salespersons,Interesting work,50,32,18,0.64,0.25,0.05555555555555555,True
+41-3021.00,Insurance Sales Agents,Interesting work,19,17,2,0.8947368421052632,0.35294117647058826,0.0,False
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Interesting work,3,3,0,1.0,0.3333333333333333,,False
+41-9091.00,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",Interesting work,4,2,2,0.5,0.0,0.0,False
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Interesting work,9,7,2,0.7777777777777778,0.0,0.0,False
+43-2011.00,"Switchboard Operators, Including Answering Service",Interesting work,4,3,1,0.75,0.0,0.0,False
+43-3011.00,Bill and Account Collectors,Interesting work,2,1,1,0.5,0.0,0.0,False
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",Interesting work,24,19,5,0.7916666666666666,0.42105263157894735,0.2,True
+43-3051.00,Payroll and Timekeeping Clerks,Interesting work,1,1,0,1.0,1.0,,False
+43-3071.00,Tellers,Interesting work,9,8,1,0.8888888888888888,0.0,0.0,False
+43-4051.00,Customer Service Representatives,Interesting work,10,6,4,0.6,0.3333333333333333,0.0,False
+43-4071.00,File Clerks,Interesting work,1,1,0,1.0,0.0,,False
+43-4081.00,"Hotel, Motel, and Resort Desk Clerks",Interesting work,1,1,0,1.0,0.0,,False
+43-4171.00,Receptionists and Information Clerks,Interesting work,7,4,3,0.5714285714285714,0.25,0.0,False
+43-5021.00,Couriers and Messengers,Interesting work,6,4,2,0.6666666666666666,0.75,0.0,False
+43-5032.00,"Dispatchers, Except Police, Fire, and Ambulance",Interesting work,11,11,0,1.0,0.18181818181818182,,False
+43-5052.00,Postal Service Mail Carriers,Interesting work,7,3,4,0.42857142857142855,0.0,0.0,False
+43-5061.00,"Production, Planning, and Expediting Clerks",Interesting work,7,6,1,0.8571428571428571,0.0,0.0,False
+43-5071.00,"Shipping, Receiving, and Inventory Clerks",Interesting work,1,1,0,1.0,1.0,,False
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Interesting work,6,3,3,0.5,0.0,0.0,False
+43-6013.00,Medical Secretaries and Administrative Assistants,Interesting work,1,0,1,0.0,,0.0,False
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Interesting work,35,27,8,0.7714285714285715,0.14814814814814814,0.0,True
+43-9021.00,Data Entry Keyers,Interesting work,3,1,2,0.3333333333333333,0.0,0.0,False
+43-9041.00,Insurance Claims and Policy Processing Clerks,Interesting work,5,5,0,1.0,0.2,,False
+43-9061.00,"Office Clerks, General",Interesting work,6,4,2,0.6666666666666666,0.75,0.0,False
+43-9199.00,"Office and Administrative Support Workers, All Other",Interesting work,16,12,4,0.75,0.16666666666666666,0.0,False
+45-2011.00,Agricultural Inspectors,Interesting work,1,1,0,1.0,0.0,,False
+45-2091.00,Agricultural Equipment Operators,Interesting work,12,12,0,1.0,0.3333333333333333,,False
+45-2092.00,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",Interesting work,3,2,1,0.6666666666666666,0.5,0.0,False
+45-4011.00,Forest and Conservation Workers,Interesting work,1,0,1,0.0,,0.0,False
+47-1011.00,First-Line Supervisors of Construction Trades and Extraction Workers,Interesting work,1,1,0,1.0,0.0,,False
+47-2021.00,Brickmasons and Blockmasons,Interesting work,5,5,0,1.0,0.6,,False
+47-2031.00,Carpenters,Interesting work,3,2,1,0.6666666666666666,0.5,0.0,False
+47-2044.00,Tile and Stone Setters,Interesting work,23,21,2,0.9130434782608695,0.2857142857142857,0.0,True
+47-2061.00,Construction Laborers,Interesting work,15,12,3,0.8,0.25,0.0,False
+47-2073.00,Operating Engineers and Other Construction Equipment Operators,Interesting work,3,3,0,1.0,0.3333333333333333,,False
+47-2081.00,Drywall and Ceiling Tile Installers,Interesting work,2,2,0,1.0,0.5,,False
+47-2111.00,Electricians,Interesting work,12,11,1,0.9166666666666666,0.2727272727272727,0.0,False
+47-2121.00,Glaziers,Interesting work,1,1,0,1.0,0.0,,False
+47-2131.00,"Insulation Workers, Floor, Ceiling, and Wall",Interesting work,1,1,0,1.0,0.0,,False
+47-2141.00,"Painters, Construction and Maintenance",Interesting work,7,4,3,0.5714285714285714,0.25,0.0,False
+47-2152.00,"Plumbers, Pipefitters, and Steamfitters",Interesting work,5,5,0,1.0,0.0,,False
+47-2181.00,Roofers,Interesting work,3,1,2,0.3333333333333333,0.0,0.5,False
+47-2211.00,Sheet Metal Workers,Interesting work,5,4,1,0.8,0.25,1.0,False
+47-4011.00,Construction and Building Inspectors,Interesting work,1,1,0,1.0,0.0,,False
+47-5022.00,"Excavating and Loading Machine and Dragline Operators, Surface Mining",Interesting work,1,1,0,1.0,0.0,,False
+47-5032.00,"Explosives Workers, Ordnance Handling Experts, and Blasters",Interesting work,1,0,1,0.0,,0.0,False
+49-1011.00,"First-Line Supervisors of Mechanics, Installers, and Repairers",Interesting work,21,13,8,0.6190476190476191,0.38461538461538464,0.0,True
+49-3023.00,Automotive Service Technicians and Mechanics,Interesting work,20,18,2,0.9,0.2222222222222222,0.0,True
+49-9071.00,"Maintenance and Repair Workers, General",Interesting work,6,6,0,1.0,0.5,,False
+51-1011.00,First-Line Supervisors of Production and Operating Workers,Interesting work,4,4,0,1.0,0.0,,False
+51-2022.00,Electrical and Electronic Equipment Assemblers,Interesting work,1,0,1,0.0,,0.0,False
+51-2031.00,Engine and Other Machine Assemblers,Interesting work,1,1,0,1.0,0.0,,False
+51-2041.00,Structural Metal Fabricators and Fitters,Interesting work,1,1,0,1.0,1.0,,False
+51-2092.00,Team Assemblers,Interesting work,5,1,4,0.2,0.0,0.0,False
+51-3011.00,Bakers,Interesting work,2,2,0,1.0,0.5,,False
+51-3022.00,"Meat, Poultry, and Fish Cutters and Trimmers",Interesting work,2,2,0,1.0,0.5,,False
+51-3092.00,Food Batchmakers,Interesting work,2,1,1,0.5,0.0,0.0,False
+51-4021.00,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",Interesting work,4,2,2,0.5,0.0,0.5,False
+51-4041.00,Machinists,Interesting work,2,1,1,0.5,1.0,0.0,False
+51-4111.00,Tool and Die Makers,Interesting work,8,7,1,0.875,0.14285714285714285,0.0,False
+51-4121.00,"Welders, Cutters, Solderers, and Brazers",Interesting work,7,7,0,1.0,0.0,,False
+51-5112.00,Printing Press Operators,Interesting work,5,4,1,0.8,0.5,0.0,False
+51-5113.00,Print Binding and Finishing Workers,Interesting work,1,1,0,1.0,0.0,,False
+51-6031.00,Sewing Machine Operators,Interesting work,1,0,1,0.0,,0.0,False
+51-6041.00,Shoe and Leather Workers and Repairers,Interesting work,1,1,0,1.0,1.0,,False
+51-6052.00,"Tailors, Dressmakers, and Custom Sewers",Interesting work,3,3,0,1.0,0.3333333333333333,,False
+51-6061.00,Textile Bleaching and Dyeing Machine Operators and Tenders,Interesting work,6,2,4,0.3333333333333333,0.5,0.0,False
+51-6093.00,Upholsterers,Interesting work,4,4,0,1.0,0.0,,False
+51-6099.00,"Textile, Apparel, and Furnishings Workers, All Other",Interesting work,1,1,0,1.0,1.0,,False
+51-7011.00,Cabinetmakers and Bench Carpenters,Interesting work,1,1,0,1.0,0.0,,False
+51-7041.00,"Sawing Machine Setters, Operators, and Tenders, Wood",Interesting work,2,2,0,1.0,0.5,,False
+51-8021.00,Stationary Engineers and Boiler Operators,Interesting work,1,1,0,1.0,1.0,,False
+51-9011.00,Chemical Equipment Operators and Tenders,Interesting work,2,2,0,1.0,0.0,,False
+51-9021.00,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",Interesting work,1,1,0,1.0,0.0,,False
+51-9023.00,"Mixing and Blending Machine Setters, Operators, and Tenders",Interesting work,2,1,1,0.5,1.0,0.0,False
+51-9061.00,"Inspectors, Testers, Sorters, Samplers, and Weighers",Interesting work,3,3,0,1.0,0.0,,False
+51-9071.00,Jewelers and Precious Stone and Metal Workers,Interesting work,1,0,1,0.0,,0.0,False
+51-9081.00,Dental Laboratory Technicians,Interesting work,1,1,0,1.0,0.0,,False
+51-9111.00,Packaging and Filling Machine Operators and Tenders,Interesting work,1,1,0,1.0,0.0,,False
+51-9124.00,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",Interesting work,3,2,1,0.6666666666666666,0.0,1.0,False
+53-1043.00,First-Line Supervisors of Material-Moving Machine and Vehicle Operators,Interesting work,7,7,0,1.0,0.2857142857142857,,False
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Interesting work,28,22,6,0.7857142857142857,0.18181818181818182,0.0,True
+53-3033.00,Light Truck Drivers,Interesting work,12,11,1,0.9166666666666666,0.09090909090909091,0.0,False
+53-3051.00,"Bus Drivers, School",Interesting work,10,9,1,0.9,0.3333333333333333,0.0,False
+53-7011.00,Conveyor Operators and Tenders,Interesting work,31,23,8,0.7419354838709677,0.08695652173913043,0.0,True
+53-7051.00,Industrial Truck and Tractor Operators,Interesting work,11,6,5,0.5454545454545454,0.16666666666666666,0.2,False
+53-7061.00,Cleaners of Vehicles and Equipment,Interesting work,1,0,1,0.0,,0.0,False
+53-7062.00,"Laborers and Freight, Stock, and Material Movers, Hand",Interesting work,26,8,18,0.3076923076923077,0.375,0.0,True
+53-7064.00,"Packers and Packagers, Hand",Interesting work,1,0,1,0.0,,0.0,False
+53-7065.00,Stockers and Order Fillers,Interesting work,13,9,4,0.6923076923076923,0.2222222222222222,0.0,False
+55-2013.00,First-Line Supervisors of All Other Tactical Operations Specialists,Interesting work,1,1,0,1.0,1.0,,False
+55-3016.00,Infantry,Interesting work,1,1,0,1.0,0.0,,False
+11-1021.00,General and Operations Managers,Independence,38,33,5,0.868421052631579,0.21212121212121213,0.2,True
+11-1031.00,Legislators,Independence,1,1,0,1.0,0.0,,False
+11-2022.00,Sales Managers,Independence,10,10,0,1.0,0.1,,False
+11-3021.00,Computer and Information Systems Managers,Independence,3,3,0,1.0,0.3333333333333333,,False
+11-3031.00,Financial Managers,Independence,10,8,2,0.8,0.375,0.0,False
+11-3051.00,Industrial Production Managers,Independence,3,3,0,1.0,0.3333333333333333,,False
+11-3121.00,Human Resources Managers,Independence,2,1,1,0.5,0.0,0.0,False
+11-9021.00,Construction Managers,Independence,4,4,0,1.0,0.25,,False
+11-9032.00,"Education Administrators, Kindergarten through Secondary",Independence,3,3,0,1.0,0.3333333333333333,,False
+11-9041.00,Architectural and Engineering Managers,Independence,1,0,1,0.0,,0.0,False
+11-9051.00,Food Service Managers,Independence,1,1,0,1.0,0.0,,False
+11-9081.00,Lodging Managers,Independence,1,1,0,1.0,0.0,,False
+11-9111.00,Medical and Health Services Managers,Independence,4,4,0,1.0,0.0,,False
+11-9151.00,Social and Community Service Managers,Independence,1,1,0,1.0,0.0,,False
+13-1023.00,"Purchasing Agents, Except Wholesale, Retail, and Farm Products",Independence,2,2,0,1.0,0.0,,False
+13-1031.00,"Claims Adjusters, Examiners, and Investigators",Independence,15,11,4,0.7333333333333333,0.18181818181818182,0.0,False
+13-1041.00,Compliance Officers,Independence,6,6,0,1.0,0.3333333333333333,,False
+13-1071.00,Human Resources Specialists,Independence,10,7,3,0.7,0.14285714285714285,0.0,False
+13-1082.00,Project Management Specialists,Independence,17,15,2,0.8823529411764706,0.2,0.0,False
+13-1111.00,Management Analysts,Independence,3,3,0,1.0,0.3333333333333333,,False
+13-1161.00,Market Research Analysts and Marketing Specialists,Independence,2,2,0,1.0,0.5,,False
+13-1199.00,"Business Operations Specialists, All Other",Independence,11,9,2,0.8181818181818182,0.1111111111111111,0.0,False
+13-2011.00,Accountants and Auditors,Independence,15,15,0,1.0,0.0,,False
+13-2051.00,Financial and Investment Analysts,Independence,1,0,1,0.0,,0.0,False
+13-2072.00,Loan Officers,Independence,2,2,0,1.0,0.0,,False
+15-1232.00,Computer User Support Specialists,Independence,2,2,0,1.0,0.5,,False
+15-1241.00,Computer Network Architects,Independence,1,1,0,1.0,1.0,,False
+15-1244.00,Network and Computer Systems Administrators,Independence,1,1,0,1.0,0.0,,False
+15-1252.00,Software Developers,Independence,1,1,0,1.0,0.0,,False
+15-1299.00,"Computer Occupations, All Other",Independence,1,0,1,0.0,,0.0,False
+15-2031.00,Operations Research Analysts,Independence,1,1,0,1.0,0.0,,False
+17-1011.00,"Architects, Except Landscape and Naval",Independence,3,2,1,0.6666666666666666,0.5,0.0,False
+17-1022.00,Surveyors,Independence,1,1,0,1.0,0.0,,False
+17-2041.00,Chemical Engineers,Independence,3,2,1,0.6666666666666666,0.0,0.0,False
+17-2051.00,Civil Engineers,Independence,5,4,1,0.8,0.25,0.0,False
+17-2071.00,Electrical Engineers,Independence,3,3,0,1.0,0.0,,False
+17-2112.00,Industrial Engineers,Independence,1,1,0,1.0,0.0,,False
+17-2141.00,Mechanical Engineers,Independence,9,8,1,0.8888888888888888,0.0,0.0,False
+17-2199.00,"Engineers, All Other",Independence,13,13,0,1.0,0.15384615384615385,,False
+17-3011.00,Architectural and Civil Drafters,Independence,1,1,0,1.0,1.0,,False
+17-3023.00,Electrical and Electronic Engineering Technologists and Technicians,Independence,5,4,1,0.8,0.0,0.0,False
+17-3029.00,"Engineering Technologists and Technicians, Except Drafters, All Other",Independence,3,3,0,1.0,0.3333333333333333,,False
+19-2012.00,Physicists,Independence,1,1,0,1.0,0.0,,False
+19-2031.00,Chemists,Independence,4,3,1,0.75,0.0,0.0,False
+19-2042.00,"Geoscientists, Except Hydrologists and Geographers",Independence,1,1,0,1.0,0.0,,False
+19-3011.00,Economists,Independence,1,1,0,1.0,0.0,,False
+19-3034.00,School Psychologists,Independence,3,3,0,1.0,0.0,,False
+19-3091.00,Anthropologists and Archeologists,Independence,3,3,0,1.0,0.3333333333333333,,False
+19-4012.00,Agricultural Technicians,Independence,1,1,0,1.0,0.0,,False
+19-4099.00,"Life, Physical, and Social Science Technicians, All Other",Independence,4,4,0,1.0,0.0,,False
+21-1012.00,"Educational, Guidance, and Career Counselors and Advisors",Independence,8,7,1,0.875,0.14285714285714285,0.0,False
+21-1021.00,"Child, Family, and School Social Workers",Independence,17,16,1,0.9411764705882353,0.125,0.0,False
+21-1093.00,Social and Human Service Assistants,Independence,3,3,0,1.0,0.0,,False
+21-2011.00,Clergy,Independence,5,5,0,1.0,0.4,,False
+21-2099.00,"Religious Workers, All Other",Independence,3,3,0,1.0,0.6666666666666666,,False
+23-1011.00,Lawyers,Independence,12,12,0,1.0,0.3333333333333333,,False
+23-2011.00,Paralegals and Legal Assistants,Independence,6,6,0,1.0,0.16666666666666666,,False
+25-1071.00,"Health Specialties Teachers, Postsecondary",Independence,13,13,0,1.0,0.07692307692307693,,False
+25-2011.00,"Preschool Teachers, Except Special Education",Independence,6,4,2,0.6666666666666666,0.5,0.0,False
+25-2021.00,"Elementary School Teachers, Except Special Education",Independence,31,21,10,0.6774193548387096,0.19047619047619047,0.0,True
+25-2031.00,"Secondary School Teachers, Except Special and Career/Technical Education",Independence,22,19,3,0.8636363636363636,0.15789473684210525,0.0,True
+25-2056.00,"Special Education Teachers, Elementary School",Independence,5,3,2,0.6,0.3333333333333333,0.5,False
+25-4012.00,Curators,Independence,1,1,0,1.0,0.0,,False
+25-4022.00,Librarians and Media Collections Specialists,Independence,4,3,1,0.75,0.0,0.0,False
+25-9042.00,"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",Independence,2,1,1,0.5,1.0,0.0,False
+27-1013.00,"Fine Artists, Including Painters, Sculptors, and Illustrators",Independence,4,3,1,0.75,0.3333333333333333,0.0,False
+27-1026.00,Merchandise Displayers and Window Trimmers,Independence,10,6,4,0.6,0.0,0.25,False
+27-2011.00,Actors,Independence,4,3,1,0.75,0.3333333333333333,0.0,False
+27-2012.00,Producers and Directors,Independence,1,1,0,1.0,0.0,,False
+27-2022.00,Coaches and Scouts,Independence,3,3,0,1.0,0.0,,False
+27-2031.00,Dancers,Independence,1,1,0,1.0,0.0,,False
+27-2042.00,Musicians and Singers,Independence,3,3,0,1.0,0.0,,False
+27-3031.00,Public Relations Specialists,Independence,1,1,0,1.0,0.0,,False
+27-3041.00,Editors,Independence,4,3,1,0.75,0.3333333333333333,0.0,False
+27-4011.00,Audio and Video Technicians,Independence,5,5,0,1.0,0.2,,False
+29-1031.00,Dietitians and Nutritionists,Independence,2,2,0,1.0,0.0,,False
+29-1122.00,Occupational Therapists,Independence,2,2,0,1.0,0.0,,False
+29-1123.00,Physical Therapists,Independence,4,3,1,0.75,0.0,0.0,False
+29-1126.00,Respiratory Therapists,Independence,3,3,0,1.0,0.0,,False
+29-1131.00,Veterinarians,Independence,1,0,1,0.0,,1.0,False
+29-1141.00,Registered Nurses,Independence,15,13,2,0.8666666666666667,0.3076923076923077,0.0,False
+29-1229.00,"Physicians, All Other",Independence,1,1,0,1.0,0.0,,False
+29-2011.00,Medical and Clinical Laboratory Technologists,Independence,10,8,2,0.8,0.125,0.0,False
+29-2034.00,Radiologic Technologists and Technicians,Independence,4,3,1,0.75,0.0,0.0,False
+29-2042.00,Emergency Medical Technicians,Independence,1,1,0,1.0,0.0,,False
+29-2061.00,Licensed Practical and Licensed Vocational Nurses,Independence,3,3,0,1.0,0.0,,False
+29-2072.00,Medical Records Specialists,Independence,1,1,0,1.0,0.0,,False
+31-1122.00,Personal Care Aides,Independence,5,5,0,1.0,0.0,,False
+31-1131.00,Nursing Assistants,Independence,15,15,0,1.0,0.26666666666666666,,False
+31-9091.00,Dental Assistants,Independence,7,3,4,0.42857142857142855,0.0,0.0,False
+31-9092.00,Medical Assistants,Independence,10,8,2,0.8,0.125,0.5,False
+33-2011.00,Firefighters,Independence,1,0,1,0.0,,1.0,False
+33-3012.00,Correctional Officers and Jailers,Independence,6,3,3,0.5,0.0,0.0,False
+33-3021.00,Detectives and Criminal Investigators,Independence,1,1,0,1.0,0.0,,False
+33-3051.00,Police and Sheriff's Patrol Officers,Independence,8,7,1,0.875,0.14285714285714285,0.0,False
+33-9032.00,Security Guards,Independence,5,2,3,0.4,0.0,0.0,False
+33-9099.00,"Protective Service Workers, All Other",Independence,8,7,1,0.875,0.42857142857142855,0.0,False
+35-1012.00,First-Line Supervisors of Food Preparation and Serving Workers,Independence,1,1,0,1.0,0.0,,False
+35-2014.00,"Cooks, Restaurant",Independence,19,11,8,0.5789473684210527,0.2727272727272727,0.375,False
+35-2021.00,Food Preparation Workers,Independence,7,3,4,0.42857142857142855,0.3333333333333333,0.25,False
+35-3011.00,Bartenders,Independence,1,0,1,0.0,,0.0,False
+35-3023.00,Fast Food and Counter Workers,Independence,2,2,0,1.0,0.0,,False
+35-3031.00,Waiters and Waitresses,Independence,5,3,2,0.6,0.3333333333333333,0.0,False
+37-1011.00,First-Line Supervisors of Housekeeping and Janitorial Workers,Independence,13,11,2,0.8461538461538461,0.2727272727272727,0.0,False
+37-1012.00,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",Independence,2,2,0,1.0,1.0,,False
+37-2011.00,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",Independence,22,16,6,0.7272727272727273,0.25,0.3333333333333333,True
+37-2012.00,Maids and Housekeeping Cleaners,Independence,14,9,5,0.6428571428571429,0.3333333333333333,0.0,False
+37-2019.00,"Building Cleaning Workers, All Other",Independence,1,1,0,1.0,0.0,,False
+37-3011.00,Landscaping and Groundskeeping Workers,Independence,5,5,0,1.0,0.4,,False
+39-1022.00,First-Line Supervisors of Personal Service Workers,Independence,2,1,1,0.5,1.0,0.0,False
+39-3091.00,Amusement and Recreation Attendants,Independence,5,4,1,0.8,0.0,0.0,False
+39-5012.00,"Hairdressers, Hairstylists, and Cosmetologists",Independence,4,4,0,1.0,0.5,,False
+39-9011.00,Childcare Workers,Independence,16,14,2,0.875,0.21428571428571427,0.0,False
+39-9031.00,Exercise Trainers and Group Fitness Instructors,Independence,1,1,0,1.0,0.0,,False
+41-1011.00,First-Line Supervisors of Retail Sales Workers,Independence,10,8,2,0.8,0.125,0.0,False
+41-1012.00,First-Line Supervisors of Non-Retail Sales Workers,Independence,13,11,2,0.8461538461538461,0.18181818181818182,0.0,False
+41-2011.00,Cashiers,Independence,17,10,7,0.5882352941176471,0.2,0.14285714285714285,False
+41-2021.00,Counter and Rental Clerks,Independence,5,5,0,1.0,0.4,,False
+41-2031.00,Retail Salespersons,Independence,36,30,6,0.8333333333333334,0.23333333333333334,0.3333333333333333,True
+41-3021.00,Insurance Sales Agents,Independence,18,17,1,0.9444444444444444,0.35294117647058826,0.0,False
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Independence,2,2,0,1.0,0.0,,False
+41-9091.00,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",Independence,3,3,0,1.0,0.0,,False
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Independence,6,5,1,0.8333333333333334,0.0,0.0,False
+43-2011.00,"Switchboard Operators, Including Answering Service",Independence,4,3,1,0.75,0.0,0.0,False
+43-3011.00,Bill and Account Collectors,Independence,1,1,0,1.0,0.0,,False
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",Independence,22,21,1,0.9545454545454546,0.3333333333333333,1.0,True
+43-3051.00,Payroll and Timekeeping Clerks,Independence,2,2,0,1.0,0.5,,False
+43-3071.00,Tellers,Independence,7,5,2,0.7142857142857143,0.0,0.0,False
+43-4051.00,Customer Service Representatives,Independence,7,6,1,0.8571428571428571,0.0,0.0,False
+43-4071.00,File Clerks,Independence,1,1,0,1.0,0.0,,False
+43-4081.00,"Hotel, Motel, and Resort Desk Clerks",Independence,1,1,0,1.0,0.0,,False
+43-4171.00,Receptionists and Information Clerks,Independence,5,5,0,1.0,0.2,,False
+43-5021.00,Couriers and Messengers,Independence,6,5,1,0.8333333333333334,0.4,1.0,False
+43-5032.00,"Dispatchers, Except Police, Fire, and Ambulance",Independence,7,5,2,0.7142857142857143,0.2,0.0,False
+43-5052.00,Postal Service Mail Carriers,Independence,5,5,0,1.0,0.0,,False
+43-5061.00,"Production, Planning, and Expediting Clerks",Independence,8,7,1,0.875,0.0,0.0,False
+43-5071.00,"Shipping, Receiving, and Inventory Clerks",Independence,1,1,0,1.0,1.0,,False
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Independence,5,5,0,1.0,0.0,,False
+43-6013.00,Medical Secretaries and Administrative Assistants,Independence,1,1,0,1.0,0.0,,False
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Independence,30,28,2,0.9333333333333333,0.14285714285714285,0.0,True
+43-9021.00,Data Entry Keyers,Independence,3,3,0,1.0,0.0,,False
+43-9022.00,Word Processors and Typists,Independence,1,0,1,0.0,,0.0,False
+43-9041.00,Insurance Claims and Policy Processing Clerks,Independence,4,3,1,0.75,0.3333333333333333,0.0,False
+43-9061.00,"Office Clerks, General",Independence,4,4,0,1.0,0.5,,False
+43-9199.00,"Office and Administrative Support Workers, All Other",Independence,16,15,1,0.9375,0.06666666666666667,1.0,False
+45-2011.00,Agricultural Inspectors,Independence,1,1,0,1.0,0.0,,False
+45-2091.00,Agricultural Equipment Operators,Independence,9,9,0,1.0,0.4444444444444444,,False
+45-2092.00,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",Independence,3,2,1,0.6666666666666666,0.5,0.0,False
+45-4011.00,Forest and Conservation Workers,Independence,1,1,0,1.0,0.0,,False
+47-2021.00,Brickmasons and Blockmasons,Independence,5,4,1,0.8,0.5,1.0,False
+47-2031.00,Carpenters,Independence,3,3,0,1.0,0.3333333333333333,,False
+47-2044.00,Tile and Stone Setters,Independence,18,16,2,0.8888888888888888,0.25,1.0,False
+47-2061.00,Construction Laborers,Independence,13,12,1,0.9230769230769231,0.16666666666666666,0.0,False
+47-2073.00,Operating Engineers and Other Construction Equipment Operators,Independence,3,3,0,1.0,0.0,,False
+47-2081.00,Drywall and Ceiling Tile Installers,Independence,2,1,1,0.5,0.0,1.0,False
+47-2111.00,Electricians,Independence,11,10,1,0.9090909090909091,0.3,0.0,False
+47-2121.00,Glaziers,Independence,1,1,0,1.0,0.0,,False
+47-2141.00,"Painters, Construction and Maintenance",Independence,6,5,1,0.8333333333333334,0.2,0.0,False
+47-2152.00,"Plumbers, Pipefitters, and Steamfitters",Independence,5,4,1,0.8,0.0,0.0,False
+47-2181.00,Roofers,Independence,2,2,0,1.0,0.5,,False
+47-2211.00,Sheet Metal Workers,Independence,5,4,1,0.8,0.25,1.0,False
+47-4011.00,Construction and Building Inspectors,Independence,1,0,1,0.0,,0.0,False
+47-5022.00,"Excavating and Loading Machine and Dragline Operators, Surface Mining",Independence,1,1,0,1.0,0.0,,False
+47-5032.00,"Explosives Workers, Ordnance Handling Experts, and Blasters",Independence,1,1,0,1.0,0.0,,False
+49-1011.00,"First-Line Supervisors of Mechanics, Installers, and Repairers",Independence,17,15,2,0.8823529411764706,0.3333333333333333,0.0,False
+49-3023.00,Automotive Service Technicians and Mechanics,Independence,18,18,0,1.0,0.2222222222222222,,False
+49-9071.00,"Maintenance and Repair Workers, General",Independence,5,5,0,1.0,0.4,,False
+51-1011.00,First-Line Supervisors of Production and Operating Workers,Independence,3,3,0,1.0,0.0,,False
+51-2022.00,Electrical and Electronic Equipment Assemblers,Independence,1,1,0,1.0,0.0,,False
+51-2031.00,Engine and Other Machine Assemblers,Independence,1,1,0,1.0,0.0,,False
+51-2041.00,Structural Metal Fabricators and Fitters,Independence,1,1,0,1.0,1.0,,False
+51-2092.00,Team Assemblers,Independence,4,2,2,0.5,0.0,0.0,False
+51-3011.00,Bakers,Independence,2,2,0,1.0,0.5,,False
+51-3022.00,"Meat, Poultry, and Fish Cutters and Trimmers",Independence,2,2,0,1.0,0.5,,False
+51-3092.00,Food Batchmakers,Independence,2,1,1,0.5,0.0,0.0,False
+51-4021.00,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",Independence,3,3,0,1.0,0.3333333333333333,,False
+51-4041.00,Machinists,Independence,2,2,0,1.0,0.5,,False
+51-4111.00,Tool and Die Makers,Independence,6,5,1,0.8333333333333334,0.2,0.0,False
+51-4121.00,"Welders, Cutters, Solderers, and Brazers",Independence,5,5,0,1.0,0.0,,False
+51-5112.00,Printing Press Operators,Independence,4,3,1,0.75,0.3333333333333333,1.0,False
+51-5113.00,Print Binding and Finishing Workers,Independence,1,0,1,0.0,,0.0,False
+51-6031.00,Sewing Machine Operators,Independence,1,0,1,0.0,,0.0,False
+51-6041.00,Shoe and Leather Workers and Repairers,Independence,1,1,0,1.0,1.0,,False
+51-6052.00,"Tailors, Dressmakers, and Custom Sewers",Independence,2,2,0,1.0,0.5,,False
+51-6061.00,Textile Bleaching and Dyeing Machine Operators and Tenders,Independence,6,4,2,0.6666666666666666,0.25,0.0,False
+51-6093.00,Upholsterers,Independence,4,4,0,1.0,0.0,,False
+51-6099.00,"Textile, Apparel, and Furnishings Workers, All Other",Independence,2,2,0,1.0,0.5,,False
+51-7011.00,Cabinetmakers and Bench Carpenters,Independence,2,2,0,1.0,0.5,,False
+51-7041.00,"Sawing Machine Setters, Operators, and Tenders, Wood",Independence,2,2,0,1.0,0.5,,False
+51-8021.00,Stationary Engineers and Boiler Operators,Independence,1,1,0,1.0,1.0,,False
+51-9011.00,Chemical Equipment Operators and Tenders,Independence,2,1,1,0.5,0.0,0.0,False
+51-9021.00,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",Independence,1,0,1,0.0,,0.0,False
+51-9023.00,"Mixing and Blending Machine Setters, Operators, and Tenders",Independence,1,1,0,1.0,1.0,,False
+51-9061.00,"Inspectors, Testers, Sorters, Samplers, and Weighers",Independence,2,2,0,1.0,0.0,,False
+51-9071.00,Jewelers and Precious Stone and Metal Workers,Independence,1,1,0,1.0,0.0,,False
+51-9081.00,Dental Laboratory Technicians,Independence,1,1,0,1.0,0.0,,False
+51-9111.00,Packaging and Filling Machine Operators and Tenders,Independence,1,1,0,1.0,0.0,,False
+51-9124.00,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",Independence,2,2,0,1.0,0.5,,False
+53-1043.00,First-Line Supervisors of Material-Moving Machine and Vehicle Operators,Independence,8,6,2,0.75,0.16666666666666666,0.5,False
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Independence,22,18,4,0.8181818181818182,0.1111111111111111,0.25,True
+53-3033.00,Light Truck Drivers,Independence,13,11,2,0.8461538461538461,0.18181818181818182,0.0,False
+53-3051.00,"Bus Drivers, School",Independence,10,7,3,0.7,0.2857142857142857,0.3333333333333333,False
+53-7011.00,Conveyor Operators and Tenders,Independence,29,25,4,0.8620689655172413,0.08,0.0,True
+53-7051.00,Industrial Truck and Tractor Operators,Independence,9,8,1,0.8888888888888888,0.25,0.0,False
+53-7061.00,Cleaners of Vehicles and Equipment,Independence,1,0,1,0.0,,0.0,False
+53-7062.00,"Laborers and Freight, Stock, and Material Movers, Hand",Independence,22,17,5,0.7727272727272727,0.17647058823529413,0.0,True
+53-7065.00,Stockers and Order Fillers,Independence,14,13,1,0.9285714285714286,0.15384615384615385,0.0,False
+55-2013.00,First-Line Supervisors of All Other Tactical Operations Specialists,Independence,1,1,0,1.0,1.0,,False
+11-1021.00,General and Operations Managers,Helping others,40,35,5,0.875,0.22857142857142856,0.0,True
+11-1031.00,Legislators,Helping others,1,1,0,1.0,0.0,,False
+11-2022.00,Sales Managers,Helping others,7,6,1,0.8571428571428571,0.16666666666666666,0.0,False
+11-3021.00,Computer and Information Systems Managers,Helping others,2,2,0,1.0,0.5,,False
+11-3031.00,Financial Managers,Helping others,9,8,1,0.8888888888888888,0.25,0.0,False
+11-3051.00,Industrial Production Managers,Helping others,3,3,0,1.0,0.3333333333333333,,False
+11-3071.00,"Transportation, Storage, and Distribution Managers",Helping others,1,0,1,0.0,,0.0,False
+11-3121.00,Human Resources Managers,Helping others,2,2,0,1.0,0.0,,False
+11-9021.00,Construction Managers,Helping others,3,3,0,1.0,0.3333333333333333,,False
+11-9032.00,"Education Administrators, Kindergarten through Secondary",Helping others,3,3,0,1.0,0.3333333333333333,,False
+11-9041.00,Architectural and Engineering Managers,Helping others,1,0,1,0.0,,0.0,False
+11-9051.00,Food Service Managers,Helping others,1,1,0,1.0,0.0,,False
+11-9081.00,Lodging Managers,Helping others,2,2,0,1.0,0.0,,False
+11-9111.00,Medical and Health Services Managers,Helping others,5,5,0,1.0,0.0,,False
+11-9151.00,Social and Community Service Managers,Helping others,1,1,0,1.0,0.0,,False
+13-1023.00,"Purchasing Agents, Except Wholesale, Retail, and Farm Products",Helping others,2,2,0,1.0,0.0,,False
+13-1031.00,"Claims Adjusters, Examiners, and Investigators",Helping others,16,15,1,0.9375,0.13333333333333333,0.0,False
+13-1041.00,Compliance Officers,Helping others,5,5,0,1.0,0.2,,False
+13-1071.00,Human Resources Specialists,Helping others,11,11,0,1.0,0.18181818181818182,,False
+13-1082.00,Project Management Specialists,Helping others,17,14,3,0.8235294117647058,0.14285714285714285,0.3333333333333333,False
+13-1111.00,Management Analysts,Helping others,3,3,0,1.0,0.3333333333333333,,False
+13-1161.00,Market Research Analysts and Marketing Specialists,Helping others,2,2,0,1.0,0.5,,False
+13-1199.00,"Business Operations Specialists, All Other",Helping others,11,10,1,0.9090909090909091,0.1,0.0,False
+13-2011.00,Accountants and Auditors,Helping others,15,13,2,0.8666666666666667,0.0,0.0,False
+13-2051.00,Financial and Investment Analysts,Helping others,1,1,0,1.0,0.0,,False
+13-2072.00,Loan Officers,Helping others,3,3,0,1.0,0.0,,False
+15-1232.00,Computer User Support Specialists,Helping others,2,2,0,1.0,0.5,,False
+15-1241.00,Computer Network Architects,Helping others,1,1,0,1.0,1.0,,False
+15-1244.00,Network and Computer Systems Administrators,Helping others,1,1,0,1.0,0.0,,False
+15-1252.00,Software Developers,Helping others,2,1,1,0.5,0.0,0.0,False
+15-1299.00,"Computer Occupations, All Other",Helping others,1,1,0,1.0,1.0,,False
+15-2031.00,Operations Research Analysts,Helping others,1,1,0,1.0,0.0,,False
+17-1011.00,"Architects, Except Landscape and Naval",Helping others,4,4,0,1.0,0.25,,False
+17-1022.00,Surveyors,Helping others,1,1,0,1.0,0.0,,False
+17-2041.00,Chemical Engineers,Helping others,2,2,0,1.0,0.0,,False
+17-2051.00,Civil Engineers,Helping others,5,4,1,0.8,0.25,0.0,False
+17-2071.00,Electrical Engineers,Helping others,4,3,1,0.75,0.0,0.0,False
+17-2112.00,Industrial Engineers,Helping others,1,1,0,1.0,0.0,,False
+17-2141.00,Mechanical Engineers,Helping others,7,5,2,0.7142857142857143,0.0,0.0,False
+17-2199.00,"Engineers, All Other",Helping others,12,8,4,0.6666666666666666,0.25,0.0,False
+17-3023.00,Electrical and Electronic Engineering Technologists and Technicians,Helping others,5,1,4,0.2,0.0,0.0,False
+17-3029.00,"Engineering Technologists and Technicians, Except Drafters, All Other",Helping others,3,3,0,1.0,0.3333333333333333,,False
+19-2021.00,Atmospheric and Space Scientists,Helping others,1,1,0,1.0,0.0,,False
+19-2031.00,Chemists,Helping others,3,2,1,0.6666666666666666,0.0,0.0,False
+19-2042.00,"Geoscientists, Except Hydrologists and Geographers",Helping others,1,1,0,1.0,0.0,,False
+19-3011.00,Economists,Helping others,1,1,0,1.0,0.0,,False
+19-3034.00,School Psychologists,Helping others,4,4,0,1.0,0.0,,False
+19-3091.00,Anthropologists and Archeologists,Helping others,2,1,1,0.5,0.0,0.0,False
+19-4012.00,Agricultural Technicians,Helping others,1,1,0,1.0,0.0,,False
+19-4099.00,"Life, Physical, and Social Science Technicians, All Other",Helping others,4,4,0,1.0,0.0,,False
+21-1012.00,"Educational, Guidance, and Career Counselors and Advisors",Helping others,12,11,1,0.9166666666666666,0.09090909090909091,0.0,False
+21-1021.00,"Child, Family, and School Social Workers",Helping others,19,19,0,1.0,0.10526315789473684,,False
+21-1093.00,Social and Human Service Assistants,Helping others,4,4,0,1.0,0.0,,False
+21-2011.00,Clergy,Helping others,8,8,0,1.0,0.5,,False
+21-2099.00,"Religious Workers, All Other",Helping others,3,3,0,1.0,0.6666666666666666,,False
+23-1011.00,Lawyers,Helping others,12,12,0,1.0,0.4166666666666667,,False
+23-2011.00,Paralegals and Legal Assistants,Helping others,6,6,0,1.0,0.16666666666666666,,False
+25-1071.00,"Health Specialties Teachers, Postsecondary",Helping others,13,13,0,1.0,0.07692307692307693,,False
+25-2011.00,"Preschool Teachers, Except Special Education",Helping others,8,8,0,1.0,0.25,,False
+25-2021.00,"Elementary School Teachers, Except Special Education",Helping others,37,37,0,1.0,0.16216216216216217,,True
+25-2031.00,"Secondary School Teachers, Except Special and Career/Technical Education",Helping others,31,31,0,1.0,0.1935483870967742,,True
+25-2056.00,"Special Education Teachers, Elementary School",Helping others,6,6,0,1.0,0.5,,False
+25-4012.00,Curators,Helping others,1,1,0,1.0,0.0,,False
+25-4022.00,Librarians and Media Collections Specialists,Helping others,6,5,1,0.8333333333333334,0.0,0.0,False
+25-9042.00,"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",Helping others,6,6,0,1.0,0.5,,False
+27-1013.00,"Fine Artists, Including Painters, Sculptors, and Illustrators",Helping others,2,1,1,0.5,1.0,0.0,False
+27-1026.00,Merchandise Displayers and Window Trimmers,Helping others,7,6,1,0.8571428571428571,0.16666666666666666,0.0,False
+27-2011.00,Actors,Helping others,4,1,3,0.25,0.0,0.3333333333333333,False
+27-2012.00,Producers and Directors,Helping others,1,1,0,1.0,0.0,,False
+27-2022.00,Coaches and Scouts,Helping others,3,3,0,1.0,0.0,,False
+27-2031.00,Dancers,Helping others,1,1,0,1.0,0.0,,False
+27-2042.00,Musicians and Singers,Helping others,3,3,0,1.0,0.0,,False
+27-3031.00,Public Relations Specialists,Helping others,2,1,1,0.5,0.0,0.0,False
+27-3041.00,Editors,Helping others,4,2,2,0.5,0.5,0.0,False
+27-4011.00,Audio and Video Technicians,Helping others,5,5,0,1.0,0.2,,False
+29-1021.00,"Dentists, General",Helping others,1,1,0,1.0,0.0,,False
+29-1031.00,Dietitians and Nutritionists,Helping others,4,4,0,1.0,0.0,,False
+29-1051.00,Pharmacists,Helping others,1,1,0,1.0,0.0,,False
+29-1122.00,Occupational Therapists,Helping others,2,1,1,0.5,0.0,0.0,False
+29-1123.00,Physical Therapists,Helping others,4,4,0,1.0,0.0,,False
+29-1126.00,Respiratory Therapists,Helping others,3,3,0,1.0,0.0,,False
+29-1141.00,Registered Nurses,Helping others,15,15,0,1.0,0.26666666666666666,,False
+29-1229.00,"Physicians, All Other",Helping others,1,1,0,1.0,0.0,,False
+29-2011.00,Medical and Clinical Laboratory Technologists,Helping others,12,12,0,1.0,0.08333333333333333,,False
+29-2034.00,Radiologic Technologists and Technicians,Helping others,5,5,0,1.0,0.2,,False
+29-2042.00,Emergency Medical Technicians,Helping others,1,1,0,1.0,0.0,,False
+29-2061.00,Licensed Practical and Licensed Vocational Nurses,Helping others,5,5,0,1.0,0.0,,False
+29-2072.00,Medical Records Specialists,Helping others,1,1,0,1.0,0.0,,False
+31-1122.00,Personal Care Aides,Helping others,6,6,0,1.0,0.0,,False
+31-1131.00,Nursing Assistants,Helping others,17,16,1,0.9411764705882353,0.3125,0.0,False
+31-9091.00,Dental Assistants,Helping others,6,5,1,0.8333333333333334,0.0,0.0,False
+31-9092.00,Medical Assistants,Helping others,15,15,0,1.0,0.2,,False
+33-2011.00,Firefighters,Helping others,1,1,0,1.0,1.0,,False
+33-3012.00,Correctional Officers and Jailers,Helping others,6,5,1,0.8333333333333334,0.2,0.0,False
+33-3021.00,Detectives and Criminal Investigators,Helping others,2,1,1,0.5,0.0,0.0,False
+33-3051.00,Police and Sheriff's Patrol Officers,Helping others,9,9,0,1.0,0.1111111111111111,,False
+33-9032.00,Security Guards,Helping others,5,4,1,0.8,0.0,0.0,False
+33-9099.00,"Protective Service Workers, All Other",Helping others,6,6,0,1.0,0.5,,False
+35-2014.00,"Cooks, Restaurant",Helping others,22,21,1,0.9545454545454546,0.3333333333333333,0.0,True
+35-2021.00,Food Preparation Workers,Helping others,8,7,1,0.875,0.2857142857142857,0.0,False
+35-3011.00,Bartenders,Helping others,2,2,0,1.0,0.0,,False
+35-3023.00,Fast Food and Counter Workers,Helping others,3,2,1,0.6666666666666666,0.0,0.0,False
+35-3031.00,Waiters and Waitresses,Helping others,6,5,1,0.8333333333333334,0.2,0.0,False
+37-1011.00,First-Line Supervisors of Housekeeping and Janitorial Workers,Helping others,13,11,2,0.8461538461538461,0.2727272727272727,0.0,False
+37-1012.00,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",Helping others,2,2,0,1.0,1.0,,False
+37-2011.00,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",Helping others,22,16,6,0.7272727272727273,0.3125,0.16666666666666666,True
+37-2012.00,Maids and Housekeeping Cleaners,Helping others,14,13,1,0.9285714285714286,0.23076923076923078,0.0,False
+37-2019.00,"Building Cleaning Workers, All Other",Helping others,1,1,0,1.0,0.0,,False
+37-3011.00,Landscaping and Groundskeeping Workers,Helping others,5,5,0,1.0,0.4,,False
+39-1022.00,First-Line Supervisors of Personal Service Workers,Helping others,2,2,0,1.0,0.5,,False
+39-3091.00,Amusement and Recreation Attendants,Helping others,6,3,3,0.5,0.0,0.0,False
+39-5012.00,"Hairdressers, Hairstylists, and Cosmetologists",Helping others,4,4,0,1.0,0.5,,False
+39-9011.00,Childcare Workers,Helping others,23,22,1,0.9565217391304348,0.22727272727272727,1.0,True
+39-9031.00,Exercise Trainers and Group Fitness Instructors,Helping others,1,1,0,1.0,0.0,,False
+41-1011.00,First-Line Supervisors of Retail Sales Workers,Helping others,13,12,1,0.9230769230769231,0.16666666666666666,0.0,False
+41-1012.00,First-Line Supervisors of Non-Retail Sales Workers,Helping others,14,14,0,1.0,0.21428571428571427,,False
+41-2011.00,Cashiers,Helping others,28,26,2,0.9285714285714286,0.07692307692307693,0.5,True
+41-2021.00,Counter and Rental Clerks,Helping others,5,5,0,1.0,0.4,,False
+41-2031.00,Retail Salespersons,Helping others,44,40,4,0.9090909090909091,0.225,0.5,True
+41-3021.00,Insurance Sales Agents,Helping others,17,17,0,1.0,0.35294117647058826,,False
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Helping others,2,2,0,1.0,0.0,,False
+41-9091.00,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",Helping others,4,3,1,0.75,0.0,0.0,False
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Helping others,7,7,0,1.0,0.0,,False
+43-2011.00,"Switchboard Operators, Including Answering Service",Helping others,4,4,0,1.0,0.0,,False
+43-3011.00,Bill and Account Collectors,Helping others,1,1,0,1.0,0.0,,False
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",Helping others,20,15,5,0.75,0.4,0.4,True
+43-3051.00,Payroll and Timekeeping Clerks,Helping others,1,0,1,0.0,,0.0,False
+43-3071.00,Tellers,Helping others,9,8,1,0.8888888888888888,0.0,0.0,False
+43-4051.00,Customer Service Representatives,Helping others,9,9,0,1.0,0.2222222222222222,,False
+43-4071.00,File Clerks,Helping others,1,1,0,1.0,0.0,,False
+43-4171.00,Receptionists and Information Clerks,Helping others,7,5,2,0.7142857142857143,0.2,0.0,False
+43-5021.00,Couriers and Messengers,Helping others,6,5,1,0.8333333333333334,0.4,1.0,False
+43-5032.00,"Dispatchers, Except Police, Fire, and Ambulance",Helping others,10,9,1,0.9,0.2222222222222222,0.0,False
+43-5052.00,Postal Service Mail Carriers,Helping others,4,4,0,1.0,0.0,,False
+43-5061.00,"Production, Planning, and Expediting Clerks",Helping others,7,6,1,0.8571428571428571,0.0,0.0,False
+43-5071.00,"Shipping, Receiving, and Inventory Clerks",Helping others,1,1,0,1.0,1.0,,False
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Helping others,5,3,2,0.6,0.0,0.0,False
+43-6013.00,Medical Secretaries and Administrative Assistants,Helping others,1,1,0,1.0,0.0,,False
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Helping others,33,30,3,0.9090909090909091,0.13333333333333333,0.0,True
+43-9021.00,Data Entry Keyers,Helping others,3,3,0,1.0,0.0,,False
+43-9022.00,Word Processors and Typists,Helping others,1,1,0,1.0,0.0,,False
+43-9041.00,Insurance Claims and Policy Processing Clerks,Helping others,4,4,0,1.0,0.25,,False
+43-9061.00,"Office Clerks, General",Helping others,5,5,0,1.0,0.6,,False
+43-9199.00,"Office and Administrative Support Workers, All Other",Helping others,13,12,1,0.9230769230769231,0.16666666666666666,0.0,False
+45-2011.00,Agricultural Inspectors,Helping others,1,1,0,1.0,0.0,,False
+45-2091.00,Agricultural Equipment Operators,Helping others,8,8,0,1.0,0.5,,False
+45-2092.00,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",Helping others,3,2,1,0.6666666666666666,0.0,1.0,False
+45-4011.00,Forest and Conservation Workers,Helping others,1,0,1,0.0,,0.0,False
+47-2021.00,Brickmasons and Blockmasons,Helping others,5,4,1,0.8,0.75,0.0,False
+47-2031.00,Carpenters,Helping others,3,3,0,1.0,0.3333333333333333,,False
+47-2044.00,Tile and Stone Setters,Helping others,22,18,4,0.8181818181818182,0.2777777777777778,0.0,True
+47-2061.00,Construction Laborers,Helping others,17,14,3,0.8235294117647058,0.21428571428571427,0.0,False
+47-2073.00,Operating Engineers and Other Construction Equipment Operators,Helping others,5,4,1,0.8,0.0,1.0,False
+47-2081.00,Drywall and Ceiling Tile Installers,Helping others,2,1,1,0.5,1.0,0.0,False
+47-2111.00,Electricians,Helping others,11,10,1,0.9090909090909091,0.3,0.0,False
+47-2121.00,Glaziers,Helping others,1,1,0,1.0,0.0,,False
+47-2131.00,"Insulation Workers, Floor, Ceiling, and Wall",Helping others,1,1,0,1.0,0.0,,False
+47-2141.00,"Painters, Construction and Maintenance",Helping others,7,6,1,0.8571428571428571,0.16666666666666666,0.0,False
+47-2152.00,"Plumbers, Pipefitters, and Steamfitters",Helping others,4,4,0,1.0,0.0,,False
+47-2181.00,Roofers,Helping others,3,2,1,0.6666666666666666,0.5,0.0,False
+47-2211.00,Sheet Metal Workers,Helping others,4,3,1,0.75,0.3333333333333333,1.0,False
+47-4011.00,Construction and Building Inspectors,Helping others,1,1,0,1.0,0.0,,False
+47-5022.00,"Excavating and Loading Machine and Dragline Operators, Surface Mining",Helping others,1,1,0,1.0,0.0,,False
+49-1011.00,"First-Line Supervisors of Mechanics, Installers, and Repairers",Helping others,16,14,2,0.875,0.2857142857142857,0.0,False
+49-3023.00,Automotive Service Technicians and Mechanics,Helping others,16,16,0,1.0,0.25,,False
+49-9071.00,"Maintenance and Repair Workers, General",Helping others,7,7,0,1.0,0.42857142857142855,,False
+51-1011.00,First-Line Supervisors of Production and Operating Workers,Helping others,1,1,0,1.0,0.0,,False
+51-2022.00,Electrical and Electronic Equipment Assemblers,Helping others,1,1,0,1.0,0.0,,False
+51-2031.00,Engine and Other Machine Assemblers,Helping others,1,1,0,1.0,0.0,,False
+51-2041.00,Structural Metal Fabricators and Fitters,Helping others,1,1,0,1.0,1.0,,False
+51-2092.00,Team Assemblers,Helping others,5,4,1,0.8,0.0,0.0,False
+51-3011.00,Bakers,Helping others,2,2,0,1.0,0.5,,False
+51-3022.00,"Meat, Poultry, and Fish Cutters and Trimmers",Helping others,3,3,0,1.0,0.3333333333333333,,False
+51-3092.00,Food Batchmakers,Helping others,1,1,0,1.0,0.0,,False
+51-4021.00,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",Helping others,2,1,1,0.5,1.0,0.0,False
+51-4041.00,Machinists,Helping others,1,1,0,1.0,0.0,,False
+51-4111.00,Tool and Die Makers,Helping others,7,7,0,1.0,0.14285714285714285,,False
+51-4121.00,"Welders, Cutters, Solderers, and Brazers",Helping others,4,4,0,1.0,0.0,,False
+51-5112.00,Printing Press Operators,Helping others,3,3,0,1.0,0.6666666666666666,,False
+51-5113.00,Print Binding and Finishing Workers,Helping others,1,1,0,1.0,0.0,,False
+51-6031.00,Sewing Machine Operators,Helping others,1,1,0,1.0,0.0,,False
+51-6041.00,Shoe and Leather Workers and Repairers,Helping others,1,1,0,1.0,1.0,,False
+51-6052.00,"Tailors, Dressmakers, and Custom Sewers",Helping others,3,3,0,1.0,0.3333333333333333,,False
+51-6061.00,Textile Bleaching and Dyeing Machine Operators and Tenders,Helping others,7,5,2,0.7142857142857143,0.2,0.0,False
+51-6093.00,Upholsterers,Helping others,3,1,2,0.3333333333333333,0.0,0.0,False
+51-6099.00,"Textile, Apparel, and Furnishings Workers, All Other",Helping others,1,0,1,0.0,,0.0,False
+51-7011.00,Cabinetmakers and Bench Carpenters,Helping others,2,2,0,1.0,0.5,,False
+51-7041.00,"Sawing Machine Setters, Operators, and Tenders, Wood",Helping others,3,3,0,1.0,0.3333333333333333,,False
+51-8021.00,Stationary Engineers and Boiler Operators,Helping others,1,1,0,1.0,1.0,,False
+51-9011.00,Chemical Equipment Operators and Tenders,Helping others,2,1,1,0.5,0.0,0.0,False
+51-9021.00,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",Helping others,1,1,0,1.0,0.0,,False
+51-9023.00,"Mixing and Blending Machine Setters, Operators, and Tenders",Helping others,2,1,1,0.5,1.0,0.0,False
+51-9061.00,"Inspectors, Testers, Sorters, Samplers, and Weighers",Helping others,3,3,0,1.0,0.0,,False
+51-9071.00,Jewelers and Precious Stone and Metal Workers,Helping others,1,1,0,1.0,0.0,,False
+51-9081.00,Dental Laboratory Technicians,Helping others,1,1,0,1.0,0.0,,False
+51-9111.00,Packaging and Filling Machine Operators and Tenders,Helping others,1,1,0,1.0,0.0,,False
+51-9124.00,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",Helping others,3,3,0,1.0,0.3333333333333333,,False
+53-1043.00,First-Line Supervisors of Material-Moving Machine and Vehicle Operators,Helping others,7,7,0,1.0,0.2857142857142857,,False
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Helping others,26,22,4,0.8461538461538461,0.18181818181818182,0.0,True
+53-3033.00,Light Truck Drivers,Helping others,14,10,4,0.7142857142857143,0.1,0.25,False
+53-3051.00,"Bus Drivers, School",Helping others,10,10,0,1.0,0.3,,False
+53-7011.00,Conveyor Operators and Tenders,Helping others,31,27,4,0.8709677419354839,0.07407407407407407,0.0,True
+53-7051.00,Industrial Truck and Tractor Operators,Helping others,10,7,3,0.7,0.14285714285714285,0.3333333333333333,False
+53-7061.00,Cleaners of Vehicles and Equipment,Helping others,1,1,0,1.0,0.0,,False
+53-7062.00,"Laborers and Freight, Stock, and Material Movers, Hand",Helping others,25,23,2,0.92,0.08695652173913043,0.0,True
+53-7065.00,Stockers and Order Fillers,Helping others,13,10,3,0.7692307692307693,0.2,0.3333333333333333,False
+55-2013.00,First-Line Supervisors of All Other Tactical Operations Specialists,Helping others,1,1,0,1.0,1.0,,False
+11-1021.00,General and Operations Managers,Useful to society,36,29,7,0.8055555555555556,0.2413793103448276,0.0,True
+11-1031.00,Legislators,Useful to society,1,1,0,1.0,0.0,,False
+11-2022.00,Sales Managers,Useful to society,7,4,3,0.5714285714285714,0.25,0.0,False
+11-3021.00,Computer and Information Systems Managers,Useful to society,2,2,0,1.0,0.5,,False
+11-3031.00,Financial Managers,Useful to society,10,9,1,0.9,0.2222222222222222,0.0,False
+11-3051.00,Industrial Production Managers,Useful to society,3,2,1,0.6666666666666666,0.5,0.0,False
+11-3071.00,"Transportation, Storage, and Distribution Managers",Useful to society,2,1,1,0.5,0.0,0.0,False
+11-3121.00,Human Resources Managers,Useful to society,2,1,1,0.5,0.0,0.0,False
+11-9021.00,Construction Managers,Useful to society,3,3,0,1.0,0.3333333333333333,,False
+11-9032.00,"Education Administrators, Kindergarten through Secondary",Useful to society,3,3,0,1.0,0.3333333333333333,,False
+11-9041.00,Architectural and Engineering Managers,Useful to society,1,0,1,0.0,,0.0,False
+11-9051.00,Food Service Managers,Useful to society,2,2,0,1.0,0.0,,False
+11-9081.00,Lodging Managers,Useful to society,3,3,0,1.0,0.0,,False
+11-9111.00,Medical and Health Services Managers,Useful to society,5,5,0,1.0,0.0,,False
+11-9151.00,Social and Community Service Managers,Useful to society,1,1,0,1.0,0.0,,False
+13-1023.00,"Purchasing Agents, Except Wholesale, Retail, and Farm Products",Useful to society,2,2,0,1.0,0.0,,False
+13-1031.00,"Claims Adjusters, Examiners, and Investigators",Useful to society,17,15,2,0.8823529411764706,0.13333333333333333,0.0,False
+13-1041.00,Compliance Officers,Useful to society,5,4,1,0.8,0.0,1.0,False
+13-1071.00,Human Resources Specialists,Useful to society,10,8,2,0.8,0.125,0.5,False
+13-1082.00,Project Management Specialists,Useful to society,18,14,4,0.7777777777777778,0.14285714285714285,0.25,False
+13-1111.00,Management Analysts,Useful to society,4,4,0,1.0,0.25,,False
+13-1161.00,Market Research Analysts and Marketing Specialists,Useful to society,2,1,1,0.5,0.0,1.0,False
+13-1199.00,"Business Operations Specialists, All Other",Useful to society,10,9,1,0.9,0.1111111111111111,0.0,False
+13-2011.00,Accountants and Auditors,Useful to society,17,14,3,0.8235294117647058,0.07142857142857142,0.0,False
+13-2051.00,Financial and Investment Analysts,Useful to society,1,0,1,0.0,,0.0,False
+13-2072.00,Loan Officers,Useful to society,3,3,0,1.0,0.0,,False
+15-1232.00,Computer User Support Specialists,Useful to society,2,0,2,0.0,,0.5,False
+15-1241.00,Computer Network Architects,Useful to society,1,1,0,1.0,1.0,,False
+15-1244.00,Network and Computer Systems Administrators,Useful to society,1,1,0,1.0,0.0,,False
+15-1252.00,Software Developers,Useful to society,1,1,0,1.0,0.0,,False
+15-1299.00,"Computer Occupations, All Other",Useful to society,1,1,0,1.0,1.0,,False
+15-2031.00,Operations Research Analysts,Useful to society,2,2,0,1.0,0.0,,False
+17-1011.00,"Architects, Except Landscape and Naval",Useful to society,4,4,0,1.0,0.25,,False
+17-1022.00,Surveyors,Useful to society,1,1,0,1.0,0.0,,False
+17-2041.00,Chemical Engineers,Useful to society,3,3,0,1.0,0.0,,False
+17-2051.00,Civil Engineers,Useful to society,4,4,0,1.0,0.25,,False
+17-2071.00,Electrical Engineers,Useful to society,4,3,1,0.75,0.0,0.0,False
+17-2112.00,Industrial Engineers,Useful to society,1,0,1,0.0,,0.0,False
+17-2141.00,Mechanical Engineers,Useful to society,11,8,3,0.7272727272727273,0.0,0.0,False
+17-2199.00,"Engineers, All Other",Useful to society,11,8,3,0.7272727272727273,0.25,0.0,False
+17-3023.00,Electrical and Electronic Engineering Technologists and Technicians,Useful to society,5,4,1,0.8,0.0,0.0,False
+17-3029.00,"Engineering Technologists and Technicians, Except Drafters, All Other",Useful to society,3,2,1,0.6666666666666666,0.5,0.0,False
+19-2012.00,Physicists,Useful to society,1,1,0,1.0,0.0,,False
+19-2021.00,Atmospheric and Space Scientists,Useful to society,1,1,0,1.0,0.0,,False
+19-2031.00,Chemists,Useful to society,4,3,1,0.75,0.0,0.0,False
+19-2042.00,"Geoscientists, Except Hydrologists and Geographers",Useful to society,1,1,0,1.0,0.0,,False
+19-3011.00,Economists,Useful to society,1,0,1,0.0,,0.0,False
+19-3034.00,School Psychologists,Useful to society,4,4,0,1.0,0.0,,False
+19-3091.00,Anthropologists and Archeologists,Useful to society,2,2,0,1.0,0.0,,False
+19-4012.00,Agricultural Technicians,Useful to society,1,1,0,1.0,0.0,,False
+19-4099.00,"Life, Physical, and Social Science Technicians, All Other",Useful to society,4,2,2,0.5,0.0,0.0,False
+21-1012.00,"Educational, Guidance, and Career Counselors and Advisors",Useful to society,12,12,0,1.0,0.08333333333333333,,False
+21-1021.00,"Child, Family, and School Social Workers",Useful to society,19,19,0,1.0,0.10526315789473684,,False
+21-1093.00,Social and Human Service Assistants,Useful to society,4,3,1,0.75,0.0,0.0,False
+21-2011.00,Clergy,Useful to society,7,7,0,1.0,0.42857142857142855,,False
+21-2099.00,"Religious Workers, All Other",Useful to society,3,2,1,0.6666666666666666,0.5,1.0,False
+23-1011.00,Lawyers,Useful to society,13,13,0,1.0,0.38461538461538464,,False
+23-1023.00,"Judges, Magistrate Judges, and Magistrates",Useful to society,1,1,0,1.0,0.0,,False
+23-2011.00,Paralegals and Legal Assistants,Useful to society,7,4,3,0.5714285714285714,0.25,0.0,False
+25-1071.00,"Health Specialties Teachers, Postsecondary",Useful to society,14,13,1,0.9285714285714286,0.07692307692307693,0.0,False
+25-2011.00,"Preschool Teachers, Except Special Education",Useful to society,8,8,0,1.0,0.25,,False
+25-2021.00,"Elementary School Teachers, Except Special Education",Useful to society,39,39,0,1.0,0.1794871794871795,,True
+25-2031.00,"Secondary School Teachers, Except Special and Career/Technical Education",Useful to society,31,31,0,1.0,0.1935483870967742,,True
+25-2056.00,"Special Education Teachers, Elementary School",Useful to society,6,6,0,1.0,0.5,,False
+25-4012.00,Curators,Useful to society,1,1,0,1.0,0.0,,False
+25-4022.00,Librarians and Media Collections Specialists,Useful to society,7,6,1,0.8571428571428571,0.16666666666666666,0.0,False
+25-9042.00,"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",Useful to society,6,6,0,1.0,0.5,,False
+27-1013.00,"Fine Artists, Including Painters, Sculptors, and Illustrators",Useful to society,3,2,1,0.6666666666666666,0.5,0.0,False
+27-1026.00,Merchandise Displayers and Window Trimmers,Useful to society,8,6,2,0.75,0.16666666666666666,0.0,False
+27-2011.00,Actors,Useful to society,5,3,2,0.6,0.0,0.5,False
+27-2012.00,Producers and Directors,Useful to society,1,1,0,1.0,0.0,,False
+27-2022.00,Coaches and Scouts,Useful to society,2,2,0,1.0,0.0,,False
+27-2031.00,Dancers,Useful to society,1,1,0,1.0,0.0,,False
+27-2042.00,Musicians and Singers,Useful to society,3,3,0,1.0,0.0,,False
+27-3031.00,Public Relations Specialists,Useful to society,2,0,2,0.0,,0.0,False
+27-3041.00,Editors,Useful to society,3,3,0,1.0,0.3333333333333333,,False
+27-4011.00,Audio and Video Technicians,Useful to society,6,5,1,0.8333333333333334,0.2,0.0,False
+29-1021.00,"Dentists, General",Useful to society,1,1,0,1.0,0.0,,False
+29-1031.00,Dietitians and Nutritionists,Useful to society,4,3,1,0.75,0.0,0.0,False
+29-1122.00,Occupational Therapists,Useful to society,2,2,0,1.0,0.0,,False
+29-1123.00,Physical Therapists,Useful to society,5,5,0,1.0,0.0,,False
+29-1126.00,Respiratory Therapists,Useful to society,3,3,0,1.0,0.0,,False
+29-1131.00,Veterinarians,Useful to society,1,1,0,1.0,1.0,,False
+29-1141.00,Registered Nurses,Useful to society,17,17,0,1.0,0.23529411764705882,,False
+29-1229.00,"Physicians, All Other",Useful to society,2,2,0,1.0,0.0,,False
+29-2011.00,Medical and Clinical Laboratory Technologists,Useful to society,12,11,1,0.9166666666666666,0.09090909090909091,0.0,False
+29-2034.00,Radiologic Technologists and Technicians,Useful to society,5,5,0,1.0,0.2,,False
+29-2042.00,Emergency Medical Technicians,Useful to society,1,1,0,1.0,0.0,,False
+29-2061.00,Licensed Practical and Licensed Vocational Nurses,Useful to society,6,6,0,1.0,0.0,,False
+29-2072.00,Medical Records Specialists,Useful to society,1,1,0,1.0,0.0,,False
+31-1122.00,Personal Care Aides,Useful to society,6,6,0,1.0,0.0,,False
+31-1131.00,Nursing Assistants,Useful to society,17,16,1,0.9411764705882353,0.3125,0.0,False
+31-9091.00,Dental Assistants,Useful to society,6,6,0,1.0,0.0,,False
+31-9092.00,Medical Assistants,Useful to society,15,15,0,1.0,0.2,,False
+33-2011.00,Firefighters,Useful to society,1,1,0,1.0,1.0,,False
+33-3012.00,Correctional Officers and Jailers,Useful to society,6,6,0,1.0,0.16666666666666666,,False
+33-3021.00,Detectives and Criminal Investigators,Useful to society,2,2,0,1.0,0.0,,False
+33-3051.00,Police and Sheriff's Patrol Officers,Useful to society,9,9,0,1.0,0.1111111111111111,,False
+33-9032.00,Security Guards,Useful to society,5,3,2,0.6,0.0,0.0,False
+33-9099.00,"Protective Service Workers, All Other",Useful to society,7,6,1,0.8571428571428571,0.5,0.0,False
+35-1012.00,First-Line Supervisors of Food Preparation and Serving Workers,Useful to society,1,1,0,1.0,0.0,,False
+35-2014.00,"Cooks, Restaurant",Useful to society,22,19,3,0.8636363636363636,0.3157894736842105,0.0,True
+35-2021.00,Food Preparation Workers,Useful to society,8,6,2,0.75,0.3333333333333333,0.0,False
+35-3011.00,Bartenders,Useful to society,2,1,1,0.5,0.0,0.0,False
+35-3023.00,Fast Food and Counter Workers,Useful to society,4,3,1,0.75,0.0,0.0,False
+35-3031.00,Waiters and Waitresses,Useful to society,6,3,3,0.5,0.0,0.3333333333333333,False
+37-1011.00,First-Line Supervisors of Housekeeping and Janitorial Workers,Useful to society,10,6,4,0.6,0.3333333333333333,0.0,False
+37-1012.00,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",Useful to society,1,1,0,1.0,1.0,,False
+37-2011.00,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",Useful to society,24,14,10,0.5833333333333334,0.2857142857142857,0.2,True
+37-2012.00,Maids and Housekeeping Cleaners,Useful to society,13,10,3,0.7692307692307693,0.2,0.3333333333333333,False
+37-2019.00,"Building Cleaning Workers, All Other",Useful to society,1,1,0,1.0,0.0,,False
+37-3011.00,Landscaping and Groundskeeping Workers,Useful to society,5,5,0,1.0,0.4,,False
+39-1022.00,First-Line Supervisors of Personal Service Workers,Useful to society,2,1,1,0.5,1.0,0.0,False
+39-3091.00,Amusement and Recreation Attendants,Useful to society,7,6,1,0.8571428571428571,0.0,0.0,False
+39-5012.00,"Hairdressers, Hairstylists, and Cosmetologists",Useful to society,5,4,1,0.8,0.5,0.0,False
+39-9011.00,Childcare Workers,Useful to society,21,19,2,0.9047619047619048,0.21052631578947367,0.0,True
+39-9031.00,Exercise Trainers and Group Fitness Instructors,Useful to society,1,1,0,1.0,0.0,,False
+41-1011.00,First-Line Supervisors of Retail Sales Workers,Useful to society,15,11,4,0.7333333333333333,0.18181818181818182,0.0,False
+41-1012.00,First-Line Supervisors of Non-Retail Sales Workers,Useful to society,12,10,2,0.8333333333333334,0.3,0.0,False
+41-2011.00,Cashiers,Useful to society,28,19,9,0.6785714285714286,0.15789473684210525,0.0,True
+41-2021.00,Counter and Rental Clerks,Useful to society,5,4,1,0.8,0.5,0.0,False
+41-2031.00,Retail Salespersons,Useful to society,46,31,15,0.6739130434782609,0.25806451612903225,0.2,True
+41-3021.00,Insurance Sales Agents,Useful to society,17,17,0,1.0,0.35294117647058826,,False
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Useful to society,2,2,0,1.0,0.0,,False
+41-9091.00,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",Useful to society,3,3,0,1.0,0.0,,False
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Useful to society,7,6,1,0.8571428571428571,0.0,0.0,False
+43-2011.00,"Switchboard Operators, Including Answering Service",Useful to society,4,2,2,0.5,0.0,0.0,False
+43-3011.00,Bill and Account Collectors,Useful to society,1,1,0,1.0,0.0,,False
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",Useful to society,15,6,9,0.4,0.5,0.4444444444444444,False
+43-3051.00,Payroll and Timekeeping Clerks,Useful to society,1,1,0,1.0,1.0,,False
+43-3071.00,Tellers,Useful to society,9,8,1,0.8888888888888888,0.0,0.0,False
+43-4051.00,Customer Service Representatives,Useful to society,10,8,2,0.8,0.25,0.0,False
+43-4071.00,File Clerks,Useful to society,1,1,0,1.0,0.0,,False
+43-4171.00,Receptionists and Information Clerks,Useful to society,7,5,2,0.7142857142857143,0.2,0.0,False
+43-5021.00,Couriers and Messengers,Useful to society,6,6,0,1.0,0.5,,False
+43-5032.00,"Dispatchers, Except Police, Fire, and Ambulance",Useful to society,9,7,2,0.7777777777777778,0.2857142857142857,0.0,False
+43-5052.00,Postal Service Mail Carriers,Useful to society,4,4,0,1.0,0.0,,False
+43-5061.00,"Production, Planning, and Expediting Clerks",Useful to society,8,7,1,0.875,0.0,0.0,False
+43-5071.00,"Shipping, Receiving, and Inventory Clerks",Useful to society,1,1,0,1.0,1.0,,False
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Useful to society,5,5,0,1.0,0.0,,False
+43-6013.00,Medical Secretaries and Administrative Assistants,Useful to society,1,1,0,1.0,0.0,,False
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Useful to society,31,23,8,0.7419354838709677,0.08695652173913043,0.125,True
+43-9021.00,Data Entry Keyers,Useful to society,3,3,0,1.0,0.0,,False
+43-9022.00,Word Processors and Typists,Useful to society,1,1,0,1.0,0.0,,False
+43-9041.00,Insurance Claims and Policy Processing Clerks,Useful to society,6,5,1,0.8333333333333334,0.0,1.0,False
+43-9061.00,"Office Clerks, General",Useful to society,7,4,3,0.5714285714285714,0.5,0.3333333333333333,False
+43-9199.00,"Office and Administrative Support Workers, All Other",Useful to society,13,10,3,0.7692307692307693,0.2,0.0,False
+45-2011.00,Agricultural Inspectors,Useful to society,1,1,0,1.0,0.0,,False
+45-2091.00,Agricultural Equipment Operators,Useful to society,7,5,2,0.7142857142857143,0.4,0.0,False
+45-2092.00,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",Useful to society,3,2,1,0.6666666666666666,0.5,0.0,False
+45-4011.00,Forest and Conservation Workers,Useful to society,1,0,1,0.0,,0.0,False
+47-1011.00,First-Line Supervisors of Construction Trades and Extraction Workers,Useful to society,1,1,0,1.0,0.0,,False
+47-2021.00,Brickmasons and Blockmasons,Useful to society,5,3,2,0.6,1.0,0.0,False
+47-2031.00,Carpenters,Useful to society,3,3,0,1.0,0.3333333333333333,,False
+47-2044.00,Tile and Stone Setters,Useful to society,20,17,3,0.85,0.17647058823529413,0.3333333333333333,True
+47-2061.00,Construction Laborers,Useful to society,15,13,2,0.8666666666666667,0.15384615384615385,0.0,False
+47-2073.00,Operating Engineers and Other Construction Equipment Operators,Useful to society,5,5,0,1.0,0.2,,False
+47-2081.00,Drywall and Ceiling Tile Installers,Useful to society,1,1,0,1.0,1.0,,False
+47-2111.00,Electricians,Useful to society,11,9,2,0.8181818181818182,0.3333333333333333,0.0,False
+47-2121.00,Glaziers,Useful to society,1,1,0,1.0,0.0,,False
+47-2131.00,"Insulation Workers, Floor, Ceiling, and Wall",Useful to society,1,0,1,0.0,,0.0,False
+47-2141.00,"Painters, Construction and Maintenance",Useful to society,7,6,1,0.8571428571428571,0.16666666666666666,0.0,False
+47-2152.00,"Plumbers, Pipefitters, and Steamfitters",Useful to society,3,2,1,0.6666666666666666,0.0,0.0,False
+47-2181.00,Roofers,Useful to society,3,3,0,1.0,0.3333333333333333,,False
+47-2211.00,Sheet Metal Workers,Useful to society,3,1,2,0.3333333333333333,0.0,0.5,False
+47-4011.00,Construction and Building Inspectors,Useful to society,1,1,0,1.0,0.0,,False
+47-5022.00,"Excavating and Loading Machine and Dragline Operators, Surface Mining",Useful to society,1,1,0,1.0,0.0,,False
+49-1011.00,"First-Line Supervisors of Mechanics, Installers, and Repairers",Useful to society,19,16,3,0.8421052631578947,0.25,0.0,False
+49-3023.00,Automotive Service Technicians and Mechanics,Useful to society,17,15,2,0.8823529411764706,0.26666666666666666,0.0,False
+49-9071.00,"Maintenance and Repair Workers, General",Useful to society,7,6,1,0.8571428571428571,0.5,0.0,False
+51-1011.00,First-Line Supervisors of Production and Operating Workers,Useful to society,2,2,0,1.0,0.0,,False
+51-2031.00,Engine and Other Machine Assemblers,Useful to society,1,1,0,1.0,0.0,,False
+51-2041.00,Structural Metal Fabricators and Fitters,Useful to society,1,1,0,1.0,1.0,,False
+51-2092.00,Team Assemblers,Useful to society,5,3,2,0.6,0.0,0.0,False
+51-3011.00,Bakers,Useful to society,1,1,0,1.0,0.0,,False
+51-3022.00,"Meat, Poultry, and Fish Cutters and Trimmers",Useful to society,3,2,1,0.6666666666666666,0.0,1.0,False
+51-3092.00,Food Batchmakers,Useful to society,2,1,1,0.5,0.0,0.0,False
+51-4021.00,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",Useful to society,2,2,0,1.0,0.5,,False
+51-4041.00,Machinists,Useful to society,1,1,0,1.0,0.0,,False
+51-4111.00,Tool and Die Makers,Useful to society,7,7,0,1.0,0.14285714285714285,,False
+51-4121.00,"Welders, Cutters, Solderers, and Brazers",Useful to society,6,4,2,0.6666666666666666,0.0,0.0,False
+51-5112.00,Printing Press Operators,Useful to society,4,2,2,0.5,1.0,0.0,False
+51-5113.00,Print Binding and Finishing Workers,Useful to society,1,0,1,0.0,,0.0,False
+51-6031.00,Sewing Machine Operators,Useful to society,1,1,0,1.0,0.0,,False
+51-6041.00,Shoe and Leather Workers and Repairers,Useful to society,1,1,0,1.0,1.0,,False
+51-6052.00,"Tailors, Dressmakers, and Custom Sewers",Useful to society,3,2,1,0.6666666666666666,0.0,1.0,False
+51-6061.00,Textile Bleaching and Dyeing Machine Operators and Tenders,Useful to society,6,5,1,0.8333333333333334,0.2,0.0,False
+51-6093.00,Upholsterers,Useful to society,4,4,0,1.0,0.0,,False
+51-6099.00,"Textile, Apparel, and Furnishings Workers, All Other",Useful to society,1,1,0,1.0,0.0,,False
+51-7011.00,Cabinetmakers and Bench Carpenters,Useful to society,2,2,0,1.0,0.5,,False
+51-7041.00,"Sawing Machine Setters, Operators, and Tenders, Wood",Useful to society,3,2,1,0.6666666666666666,0.5,0.0,False
+51-8021.00,Stationary Engineers and Boiler Operators,Useful to society,1,1,0,1.0,1.0,,False
+51-9011.00,Chemical Equipment Operators and Tenders,Useful to society,1,1,0,1.0,0.0,,False
+51-9021.00,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",Useful to society,1,1,0,1.0,0.0,,False
+51-9023.00,"Mixing and Blending Machine Setters, Operators, and Tenders",Useful to society,2,1,1,0.5,1.0,0.0,False
+51-9061.00,"Inspectors, Testers, Sorters, Samplers, and Weighers",Useful to society,3,3,0,1.0,0.0,,False
+51-9071.00,Jewelers and Precious Stone and Metal Workers,Useful to society,1,1,0,1.0,0.0,,False
+51-9081.00,Dental Laboratory Technicians,Useful to society,1,1,0,1.0,0.0,,False
+51-9111.00,Packaging and Filling Machine Operators and Tenders,Useful to society,1,1,0,1.0,0.0,,False
+51-9124.00,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",Useful to society,3,3,0,1.0,0.3333333333333333,,False
+53-1043.00,First-Line Supervisors of Material-Moving Machine and Vehicle Operators,Useful to society,8,8,0,1.0,0.25,,False
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Useful to society,28,24,4,0.8571428571428571,0.16666666666666666,0.0,True
+53-3033.00,Light Truck Drivers,Useful to society,13,9,4,0.6923076923076923,0.2222222222222222,0.0,False
+53-3051.00,"Bus Drivers, School",Useful to society,10,10,0,1.0,0.3,,False
+53-7011.00,Conveyor Operators and Tenders,Useful to society,32,21,11,0.65625,0.09523809523809523,0.09090909090909091,True
+53-7051.00,Industrial Truck and Tractor Operators,Useful to society,9,7,2,0.7777777777777778,0.14285714285714285,0.5,False
+53-7061.00,Cleaners of Vehicles and Equipment,Useful to society,1,1,0,1.0,0.0,,False
+53-7062.00,"Laborers and Freight, Stock, and Material Movers, Hand",Useful to society,25,17,8,0.68,0.17647058823529413,0.0,True
+53-7064.00,"Packers and Packagers, Hand",Useful to society,1,1,0,1.0,0.0,,False
+53-7065.00,Stockers and Order Fillers,Useful to society,11,6,5,0.5454545454545454,0.3333333333333333,0.2,False
+55-2013.00,First-Line Supervisors of All Other Tactical Operations Specialists,Useful to society,1,1,0,1.0,1.0,,False
+11-1021.00,General and Operations Managers,Control over work hours,24,17,7,0.7083333333333334,0.17647058823529413,0.42857142857142855,True
+11-1031.00,Legislators,Control over work hours,1,1,0,1.0,0.0,,False
+11-2022.00,Sales Managers,Control over work hours,7,6,1,0.8571428571428571,0.16666666666666666,0.0,False
+11-3021.00,Computer and Information Systems Managers,Control over work hours,2,1,1,0.5,1.0,0.0,False
+11-3031.00,Financial Managers,Control over work hours,4,4,0,1.0,0.25,,False
+11-3051.00,Industrial Production Managers,Control over work hours,1,1,0,1.0,1.0,,False
+11-3071.00,"Transportation, Storage, and Distribution Managers",Control over work hours,1,0,1,0.0,,0.0,False
+11-3121.00,Human Resources Managers,Control over work hours,2,1,1,0.5,0.0,0.0,False
+11-9021.00,Construction Managers,Control over work hours,2,1,1,0.5,1.0,0.0,False
+11-9032.00,"Education Administrators, Kindergarten through Secondary",Control over work hours,2,0,2,0.0,,0.0,False
+11-9041.00,Architectural and Engineering Managers,Control over work hours,1,1,0,1.0,0.0,,False
+11-9081.00,Lodging Managers,Control over work hours,3,3,0,1.0,0.0,,False
+11-9111.00,Medical and Health Services Managers,Control over work hours,3,3,0,1.0,0.0,,False
+13-1031.00,"Claims Adjusters, Examiners, and Investigators",Control over work hours,10,6,4,0.6,0.16666666666666666,0.0,False
+13-1041.00,Compliance Officers,Control over work hours,1,1,0,1.0,0.0,,False
+13-1071.00,Human Resources Specialists,Control over work hours,7,4,3,0.5714285714285714,0.25,0.0,False
+13-1082.00,Project Management Specialists,Control over work hours,13,10,3,0.7692307692307693,0.1,0.0,False
+13-1111.00,Management Analysts,Control over work hours,5,5,0,1.0,0.2,,False
+13-1161.00,Market Research Analysts and Marketing Specialists,Control over work hours,1,1,0,1.0,0.0,,False
+13-1199.00,"Business Operations Specialists, All Other",Control over work hours,6,5,1,0.8333333333333334,0.0,0.0,False
+13-2011.00,Accountants and Auditors,Control over work hours,13,10,3,0.7692307692307693,0.0,0.0,False
+13-2051.00,Financial and Investment Analysts,Control over work hours,1,0,1,0.0,,0.0,False
+13-2072.00,Loan Officers,Control over work hours,1,1,0,1.0,0.0,,False
+15-1232.00,Computer User Support Specialists,Control over work hours,1,1,0,1.0,1.0,,False
+15-1252.00,Software Developers,Control over work hours,1,1,0,1.0,0.0,,False
+15-1299.00,"Computer Occupations, All Other",Control over work hours,1,0,1,0.0,,0.0,False
+17-1011.00,"Architects, Except Landscape and Naval",Control over work hours,2,1,1,0.5,0.0,0.0,False
+17-2041.00,Chemical Engineers,Control over work hours,1,1,0,1.0,0.0,,False
+17-2051.00,Civil Engineers,Control over work hours,4,3,1,0.75,0.3333333333333333,0.0,False
+17-2071.00,Electrical Engineers,Control over work hours,2,2,0,1.0,0.0,,False
+17-2141.00,Mechanical Engineers,Control over work hours,5,3,2,0.6,0.0,0.0,False
+17-2199.00,"Engineers, All Other",Control over work hours,8,7,1,0.875,0.14285714285714285,0.0,False
+17-3011.00,Architectural and Civil Drafters,Control over work hours,1,1,0,1.0,1.0,,False
+17-3023.00,Electrical and Electronic Engineering Technologists and Technicians,Control over work hours,5,2,3,0.4,0.0,0.0,False
+17-3029.00,"Engineering Technologists and Technicians, Except Drafters, All Other",Control over work hours,2,2,0,1.0,0.5,,False
+19-2012.00,Physicists,Control over work hours,1,1,0,1.0,0.0,,False
+19-2031.00,Chemists,Control over work hours,2,1,1,0.5,0.0,0.0,False
+19-2042.00,"Geoscientists, Except Hydrologists and Geographers",Control over work hours,1,1,0,1.0,0.0,,False
+19-3011.00,Economists,Control over work hours,1,1,0,1.0,0.0,,False
+19-3034.00,School Psychologists,Control over work hours,3,3,0,1.0,0.0,,False
+19-4012.00,Agricultural Technicians,Control over work hours,1,0,1,0.0,,0.0,False
+19-4099.00,"Life, Physical, and Social Science Technicians, All Other",Control over work hours,3,0,3,0.0,,0.0,False
+21-1012.00,"Educational, Guidance, and Career Counselors and Advisors",Control over work hours,8,5,3,0.625,0.0,0.3333333333333333,False
+21-1021.00,"Child, Family, and School Social Workers",Control over work hours,12,10,2,0.8333333333333334,0.1,0.0,False
+21-2011.00,Clergy,Control over work hours,4,4,0,1.0,0.5,,False
+21-2099.00,"Religious Workers, All Other",Control over work hours,3,2,1,0.6666666666666666,1.0,0.0,False
+23-1011.00,Lawyers,Control over work hours,9,8,1,0.8888888888888888,0.375,0.0,False
+23-2011.00,Paralegals and Legal Assistants,Control over work hours,4,1,3,0.25,0.0,0.0,False
+25-1071.00,"Health Specialties Teachers, Postsecondary",Control over work hours,9,9,0,1.0,0.0,,False
+25-2011.00,"Preschool Teachers, Except Special Education",Control over work hours,4,0,4,0.0,,0.25,False
+25-2021.00,"Elementary School Teachers, Except Special Education",Control over work hours,18,3,15,0.16666666666666666,0.3333333333333333,0.06666666666666667,False
+25-2031.00,"Secondary School Teachers, Except Special and Career/Technical Education",Control over work hours,7,2,5,0.2857142857142857,0.0,0.0,False
+25-2056.00,"Special Education Teachers, Elementary School",Control over work hours,3,1,2,0.3333333333333333,1.0,0.0,False
+25-4022.00,Librarians and Media Collections Specialists,Control over work hours,5,2,3,0.4,0.0,0.3333333333333333,False
+25-9042.00,"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",Control over work hours,2,1,1,0.5,0.0,0.0,False
+27-1013.00,"Fine Artists, Including Painters, Sculptors, and Illustrators",Control over work hours,4,3,1,0.75,0.3333333333333333,0.0,False
+27-1026.00,Merchandise Displayers and Window Trimmers,Control over work hours,5,4,1,0.8,0.0,1.0,False
+27-2011.00,Actors,Control over work hours,2,1,1,0.5,0.0,0.0,False
+27-2012.00,Producers and Directors,Control over work hours,1,1,0,1.0,0.0,,False
+27-2022.00,Coaches and Scouts,Control over work hours,3,2,1,0.6666666666666666,0.0,0.0,False
+27-2042.00,Musicians and Singers,Control over work hours,2,1,1,0.5,0.0,0.0,False
+27-3041.00,Editors,Control over work hours,3,3,0,1.0,0.3333333333333333,,False
+27-4011.00,Audio and Video Technicians,Control over work hours,3,2,1,0.6666666666666666,0.0,0.0,False
+29-1031.00,Dietitians and Nutritionists,Control over work hours,1,1,0,1.0,0.0,,False
+29-1122.00,Occupational Therapists,Control over work hours,3,2,1,0.6666666666666666,0.0,0.0,False
+29-1123.00,Physical Therapists,Control over work hours,4,3,1,0.75,0.0,0.0,False
+29-1126.00,Respiratory Therapists,Control over work hours,3,3,0,1.0,0.0,,False
+29-1141.00,Registered Nurses,Control over work hours,12,8,4,0.6666666666666666,0.375,0.25,False
+29-1229.00,"Physicians, All Other",Control over work hours,1,0,1,0.0,,0.0,False
+29-2011.00,Medical and Clinical Laboratory Technologists,Control over work hours,6,4,2,0.6666666666666666,0.0,0.5,False
+29-2034.00,Radiologic Technologists and Technicians,Control over work hours,3,3,0,1.0,0.0,,False
+29-2042.00,Emergency Medical Technicians,Control over work hours,2,1,1,0.5,0.0,0.0,False
+29-2061.00,Licensed Practical and Licensed Vocational Nurses,Control over work hours,5,2,3,0.4,0.0,0.0,False
+31-1122.00,Personal Care Aides,Control over work hours,5,2,3,0.4,0.0,0.0,False
+31-1131.00,Nursing Assistants,Control over work hours,11,3,8,0.2727272727272727,0.0,0.25,False
+31-9091.00,Dental Assistants,Control over work hours,5,3,2,0.6,0.0,0.0,False
+31-9092.00,Medical Assistants,Control over work hours,6,3,3,0.5,0.0,0.3333333333333333,False
+33-2011.00,Firefighters,Control over work hours,1,0,1,0.0,,0.0,False
+33-3012.00,Correctional Officers and Jailers,Control over work hours,2,0,2,0.0,,0.0,False
+33-3021.00,Detectives and Criminal Investigators,Control over work hours,1,0,1,0.0,,0.0,False
+33-3051.00,Police and Sheriff's Patrol Officers,Control over work hours,4,3,1,0.75,0.3333333333333333,0.0,False
+33-9032.00,Security Guards,Control over work hours,3,0,3,0.0,,0.0,False
+33-9099.00,"Protective Service Workers, All Other",Control over work hours,4,1,3,0.25,0.0,0.3333333333333333,False
+35-2014.00,"Cooks, Restaurant",Control over work hours,13,5,8,0.38461538461538464,0.4,0.125,False
+35-2021.00,Food Preparation Workers,Control over work hours,4,0,4,0.0,,0.5,False
+35-3023.00,Fast Food and Counter Workers,Control over work hours,2,0,2,0.0,,0.0,False
+35-3031.00,Waiters and Waitresses,Control over work hours,4,0,4,0.0,,0.25,False
+37-1011.00,First-Line Supervisors of Housekeeping and Janitorial Workers,Control over work hours,7,6,1,0.8571428571428571,0.3333333333333333,0.0,False
+37-1012.00,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",Control over work hours,2,2,0,1.0,1.0,,False
+37-2011.00,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",Control over work hours,19,11,8,0.5789473684210527,0.2727272727272727,0.5,False
+37-2012.00,Maids and Housekeeping Cleaners,Control over work hours,9,7,2,0.7777777777777778,0.14285714285714285,0.0,False
+37-2019.00,"Building Cleaning Workers, All Other",Control over work hours,1,1,0,1.0,0.0,,False
+37-3011.00,Landscaping and Groundskeeping Workers,Control over work hours,3,2,1,0.6666666666666666,0.5,0.0,False
+39-1022.00,First-Line Supervisors of Personal Service Workers,Control over work hours,2,1,1,0.5,0.0,1.0,False
+39-3091.00,Amusement and Recreation Attendants,Control over work hours,3,0,3,0.0,,0.0,False
+39-5012.00,"Hairdressers, Hairstylists, and Cosmetologists",Control over work hours,3,2,1,0.6666666666666666,0.5,0.0,False
+39-9011.00,Childcare Workers,Control over work hours,12,4,8,0.3333333333333333,0.25,0.125,False
+39-9031.00,Exercise Trainers and Group Fitness Instructors,Control over work hours,1,1,0,1.0,0.0,,False
+41-1011.00,First-Line Supervisors of Retail Sales Workers,Control over work hours,4,3,1,0.75,0.0,0.0,False
+41-1012.00,First-Line Supervisors of Non-Retail Sales Workers,Control over work hours,12,10,2,0.8333333333333334,0.2,0.0,False
+41-2011.00,Cashiers,Control over work hours,19,5,14,0.2631578947368421,0.0,0.21428571428571427,False
+41-2021.00,Counter and Rental Clerks,Control over work hours,3,2,1,0.6666666666666666,0.5,0.0,False
+41-2031.00,Retail Salespersons,Control over work hours,31,19,12,0.6129032258064516,0.2631578947368421,0.08333333333333333,True
+41-3021.00,Insurance Sales Agents,Control over work hours,14,9,5,0.6428571428571429,0.3333333333333333,0.4,False
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",Control over work hours,3,3,0,1.0,0.3333333333333333,,False
+41-9091.00,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",Control over work hours,2,1,1,0.5,0.0,0.0,False
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,Control over work hours,5,5,0,1.0,0.0,,False
+43-2011.00,"Switchboard Operators, Including Answering Service",Control over work hours,2,0,2,0.0,,0.0,False
+43-3011.00,Bill and Account Collectors,Control over work hours,1,0,1,0.0,,0.0,False
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",Control over work hours,15,9,6,0.6,0.4444444444444444,0.3333333333333333,False
+43-3051.00,Payroll and Timekeeping Clerks,Control over work hours,1,1,0,1.0,0.0,,False
+43-3071.00,Tellers,Control over work hours,7,2,5,0.2857142857142857,0.0,0.0,False
+43-4051.00,Customer Service Representatives,Control over work hours,2,1,1,0.5,1.0,0.0,False
+43-4071.00,File Clerks,Control over work hours,1,1,0,1.0,0.0,,False
+43-4171.00,Receptionists and Information Clerks,Control over work hours,4,1,3,0.25,0.0,0.0,False
+43-5021.00,Couriers and Messengers,Control over work hours,4,3,1,0.75,0.6666666666666666,0.0,False
+43-5032.00,"Dispatchers, Except Police, Fire, and Ambulance",Control over work hours,5,2,3,0.4,0.0,0.3333333333333333,False
+43-5052.00,Postal Service Mail Carriers,Control over work hours,4,1,3,0.25,0.0,0.0,False
+43-5061.00,"Production, Planning, and Expediting Clerks",Control over work hours,5,1,4,0.2,0.0,0.0,False
+43-5071.00,"Shipping, Receiving, and Inventory Clerks",Control over work hours,1,0,1,0.0,,1.0,False
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,Control over work hours,4,4,0,1.0,0.0,,False
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",Control over work hours,20,10,10,0.5,0.1,0.1,True
+43-9021.00,Data Entry Keyers,Control over work hours,3,0,3,0.0,,0.0,False
+43-9022.00,Word Processors and Typists,Control over work hours,1,0,1,0.0,,0.0,False
+43-9041.00,Insurance Claims and Policy Processing Clerks,Control over work hours,3,1,2,0.3333333333333333,0.0,0.5,False
+43-9061.00,"Office Clerks, General",Control over work hours,3,1,2,0.3333333333333333,1.0,0.0,False
+43-9199.00,"Office and Administrative Support Workers, All Other",Control over work hours,9,8,1,0.8888888888888888,0.25,0.0,False
+45-2091.00,Agricultural Equipment Operators,Control over work hours,6,4,2,0.6666666666666666,0.5,0.0,False
+45-2092.00,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",Control over work hours,2,2,0,1.0,0.5,,False
+45-4011.00,Forest and Conservation Workers,Control over work hours,1,0,1,0.0,,0.0,False
+47-2021.00,Brickmasons and Blockmasons,Control over work hours,3,0,3,0.0,,1.0,False
+47-2044.00,Tile and Stone Setters,Control over work hours,8,5,3,0.625,0.4,0.3333333333333333,False
+47-2061.00,Construction Laborers,Control over work hours,12,5,7,0.4166666666666667,0.2,0.14285714285714285,False
+47-2073.00,Operating Engineers and Other Construction Equipment Operators,Control over work hours,3,1,2,0.3333333333333333,0.0,0.0,False
+47-2111.00,Electricians,Control over work hours,5,4,1,0.8,0.25,1.0,False
+47-2121.00,Glaziers,Control over work hours,1,1,0,1.0,0.0,,False
+47-2141.00,"Painters, Construction and Maintenance",Control over work hours,2,2,0,1.0,0.0,,False
+47-2181.00,Roofers,Control over work hours,2,1,1,0.5,0.0,1.0,False
+47-2211.00,Sheet Metal Workers,Control over work hours,1,1,0,1.0,1.0,,False
+47-4011.00,Construction and Building Inspectors,Control over work hours,1,0,1,0.0,,0.0,False
+47-5022.00,"Excavating and Loading Machine and Dragline Operators, Surface Mining",Control over work hours,1,1,0,1.0,0.0,,False
+47-5032.00,"Explosives Workers, Ordnance Handling Experts, and Blasters",Control over work hours,1,1,0,1.0,0.0,,False
+49-1011.00,"First-Line Supervisors of Mechanics, Installers, and Repairers",Control over work hours,9,5,4,0.5555555555555556,0.4,0.0,False
+49-3023.00,Automotive Service Technicians and Mechanics,Control over work hours,11,8,3,0.7272727272727273,0.375,0.0,False
+49-9071.00,"Maintenance and Repair Workers, General",Control over work hours,5,5,0,1.0,0.4,,False
+51-1011.00,First-Line Supervisors of Production and Operating Workers,Control over work hours,1,0,1,0.0,,0.0,False
+51-2092.00,Team Assemblers,Control over work hours,1,0,1,0.0,,0.0,False
+51-3011.00,Bakers,Control over work hours,1,0,1,0.0,,1.0,False
+51-3022.00,"Meat, Poultry, and Fish Cutters and Trimmers",Control over work hours,2,0,2,0.0,,0.5,False
+51-3092.00,Food Batchmakers,Control over work hours,2,1,1,0.5,0.0,0.0,False
+51-4021.00,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",Control over work hours,4,1,3,0.25,0.0,0.3333333333333333,False
+51-4041.00,Machinists,Control over work hours,1,1,0,1.0,1.0,,False
+51-4111.00,Tool and Die Makers,Control over work hours,4,2,2,0.5,0.5,0.0,False
+51-4121.00,"Welders, Cutters, Solderers, and Brazers",Control over work hours,1,0,1,0.0,,0.0,False
+51-5112.00,Printing Press Operators,Control over work hours,1,1,0,1.0,0.0,,False
+51-5113.00,Print Binding and Finishing Workers,Control over work hours,1,0,1,0.0,,0.0,False
+51-6041.00,Shoe and Leather Workers and Repairers,Control over work hours,1,0,1,0.0,,1.0,False
+51-6052.00,"Tailors, Dressmakers, and Custom Sewers",Control over work hours,2,0,2,0.0,,0.0,False
+51-6061.00,Textile Bleaching and Dyeing Machine Operators and Tenders,Control over work hours,6,1,5,0.16666666666666666,0.0,0.0,False
+51-6093.00,Upholsterers,Control over work hours,1,1,0,1.0,0.0,,False
+51-6099.00,"Textile, Apparel, and Furnishings Workers, All Other",Control over work hours,1,1,0,1.0,1.0,,False
+51-7041.00,"Sawing Machine Setters, Operators, and Tenders, Wood",Control over work hours,1,1,0,1.0,1.0,,False
+51-8021.00,Stationary Engineers and Boiler Operators,Control over work hours,1,0,1,0.0,,1.0,False
+51-9011.00,Chemical Equipment Operators and Tenders,Control over work hours,1,0,1,0.0,,0.0,False
+51-9021.00,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",Control over work hours,1,0,1,0.0,,0.0,False
+51-9023.00,"Mixing and Blending Machine Setters, Operators, and Tenders",Control over work hours,1,0,1,0.0,,0.0,False
+51-9061.00,"Inspectors, Testers, Sorters, Samplers, and Weighers",Control over work hours,1,1,0,1.0,0.0,,False
+51-9071.00,Jewelers and Precious Stone and Metal Workers,Control over work hours,1,0,1,0.0,,0.0,False
+51-9111.00,Packaging and Filling Machine Operators and Tenders,Control over work hours,1,0,1,0.0,,0.0,False
+51-9124.00,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",Control over work hours,3,1,2,0.3333333333333333,0.0,0.5,False
+53-1043.00,First-Line Supervisors of Material-Moving Machine and Vehicle Operators,Control over work hours,3,0,3,0.0,,0.3333333333333333,False
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,Control over work hours,20,8,12,0.4,0.125,0.25,True
+53-3033.00,Light Truck Drivers,Control over work hours,5,4,1,0.8,0.5,0.0,False
+53-3051.00,"Bus Drivers, School",Control over work hours,7,2,5,0.2857142857142857,0.5,0.4,False
+53-7011.00,Conveyor Operators and Tenders,Control over work hours,18,2,16,0.1111111111111111,0.0,0.0625,False
+53-7051.00,Industrial Truck and Tractor Operators,Control over work hours,5,1,4,0.2,0.0,0.25,False
+53-7062.00,"Laborers and Freight, Stock, and Material Movers, Hand",Control over work hours,14,1,13,0.07142857142857142,0.0,0.15384615384615385,False
+53-7064.00,"Packers and Packagers, Hand",Control over work hours,1,0,1,0.0,,0.0,False
+53-7065.00,Stockers and Order Fillers,Control over work hours,6,2,4,0.3333333333333333,0.0,0.25,False
