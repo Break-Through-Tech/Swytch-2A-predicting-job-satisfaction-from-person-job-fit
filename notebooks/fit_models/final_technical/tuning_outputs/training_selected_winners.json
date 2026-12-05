@@ -1,0 +1,14 @@
+{
+  "Binary": {
+    "family": "Random forest",
+    "variant": "All features",
+    "cv_mean": 0.4295885057342966,
+    "threshold": 0.51
+  },
+  "Four-class": {
+    "family": "Decision tree",
+    "variant": "Job conditions",
+    "cv_mean": 0.46846964642058175,
+    "threshold": 0.5
+  }
+}

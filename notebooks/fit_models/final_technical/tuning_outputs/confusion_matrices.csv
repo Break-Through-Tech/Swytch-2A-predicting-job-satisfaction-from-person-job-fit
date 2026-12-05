@@ -1,0 +1,385 @@
+task,variant,family,decision,truth,prediction,n
+Binary,Baseline,Random forest,Default,0,0,758
+Binary,Baseline,Random forest,Default,0,1,0
+Binary,Baseline,Random forest,Default,1,0,156
+Binary,Baseline,Random forest,Default,1,1,0
+Binary,Baseline,Random forest,Training-tuned threshold,0,0,588
+Binary,Baseline,Random forest,Training-tuned threshold,0,1,170
+Binary,Baseline,Random forest,Training-tuned threshold,1,0,98
+Binary,Baseline,Random forest,Training-tuned threshold,1,1,58
+Binary,Baseline,Logistic regression,Default,0,0,755
+Binary,Baseline,Logistic regression,Default,0,1,3
+Binary,Baseline,Logistic regression,Default,1,0,153
+Binary,Baseline,Logistic regression,Default,1,1,3
+Binary,Baseline,Logistic regression,Training-tuned threshold,0,0,517
+Binary,Baseline,Logistic regression,Training-tuned threshold,0,1,241
+Binary,Baseline,Logistic regression,Training-tuned threshold,1,0,82
+Binary,Baseline,Logistic regression,Training-tuned threshold,1,1,74
+Binary,Baseline,Decision tree,Default,0,0,411
+Binary,Baseline,Decision tree,Default,0,1,347
+Binary,Baseline,Decision tree,Default,1,0,67
+Binary,Baseline,Decision tree,Default,1,1,89
+Binary,Baseline,Decision tree,Training-tuned threshold,0,0,149
+Binary,Baseline,Decision tree,Training-tuned threshold,0,1,609
+Binary,Baseline,Decision tree,Training-tuned threshold,1,0,27
+Binary,Baseline,Decision tree,Training-tuned threshold,1,1,129
+Binary,Baseline,Keras,Default,0,0,484
+Binary,Baseline,Keras,Default,0,1,274
+Binary,Baseline,Keras,Default,1,0,76
+Binary,Baseline,Keras,Default,1,1,80
+Binary,Baseline,Keras,Training-tuned threshold,0,0,323
+Binary,Baseline,Keras,Training-tuned threshold,0,1,435
+Binary,Baseline,Keras,Training-tuned threshold,1,0,43
+Binary,Baseline,Keras,Training-tuned threshold,1,1,113
+Binary,ISSP fit + O*NET,Random forest,Default,0,0,513
+Binary,ISSP fit + O*NET,Random forest,Default,0,1,245
+Binary,ISSP fit + O*NET,Random forest,Default,1,0,56
+Binary,ISSP fit + O*NET,Random forest,Default,1,1,100
+Binary,ISSP fit + O*NET,Random forest,Training-tuned threshold,0,0,513
+Binary,ISSP fit + O*NET,Random forest,Training-tuned threshold,0,1,245
+Binary,ISSP fit + O*NET,Random forest,Training-tuned threshold,1,0,56
+Binary,ISSP fit + O*NET,Random forest,Training-tuned threshold,1,1,100
+Binary,ISSP fit + O*NET,Logistic regression,Default,0,0,468
+Binary,ISSP fit + O*NET,Logistic regression,Default,0,1,290
+Binary,ISSP fit + O*NET,Logistic regression,Default,1,0,43
+Binary,ISSP fit + O*NET,Logistic regression,Default,1,1,113
+Binary,ISSP fit + O*NET,Logistic regression,Training-tuned threshold,0,0,494
+Binary,ISSP fit + O*NET,Logistic regression,Training-tuned threshold,0,1,264
+Binary,ISSP fit + O*NET,Logistic regression,Training-tuned threshold,1,0,47
+Binary,ISSP fit + O*NET,Logistic regression,Training-tuned threshold,1,1,109
+Binary,ISSP fit + O*NET,Decision tree,Default,0,0,411
+Binary,ISSP fit + O*NET,Decision tree,Default,0,1,347
+Binary,ISSP fit + O*NET,Decision tree,Default,1,0,50
+Binary,ISSP fit + O*NET,Decision tree,Default,1,1,106
+Binary,ISSP fit + O*NET,Decision tree,Training-tuned threshold,0,0,411
+Binary,ISSP fit + O*NET,Decision tree,Training-tuned threshold,0,1,347
+Binary,ISSP fit + O*NET,Decision tree,Training-tuned threshold,1,0,50
+Binary,ISSP fit + O*NET,Decision tree,Training-tuned threshold,1,1,106
+Binary,ISSP fit + O*NET,Keras,Default,0,0,475
+Binary,ISSP fit + O*NET,Keras,Default,0,1,283
+Binary,ISSP fit + O*NET,Keras,Default,1,0,53
+Binary,ISSP fit + O*NET,Keras,Default,1,1,103
+Binary,ISSP fit + O*NET,Keras,Training-tuned threshold,0,0,462
+Binary,ISSP fit + O*NET,Keras,Training-tuned threshold,0,1,296
+Binary,ISSP fit + O*NET,Keras,Training-tuned threshold,1,0,48
+Binary,ISSP fit + O*NET,Keras,Training-tuned threshold,1,1,108
+Binary,Job conditions,Random forest,Default,0,0,547
+Binary,Job conditions,Random forest,Default,0,1,211
+Binary,Job conditions,Random forest,Default,1,0,51
+Binary,Job conditions,Random forest,Default,1,1,105
+Binary,Job conditions,Random forest,Training-tuned threshold,0,0,612
+Binary,Job conditions,Random forest,Training-tuned threshold,0,1,146
+Binary,Job conditions,Random forest,Training-tuned threshold,1,0,68
+Binary,Job conditions,Random forest,Training-tuned threshold,1,1,88
+Binary,Job conditions,Logistic regression,Default,0,0,740
+Binary,Job conditions,Logistic regression,Default,0,1,18
+Binary,Job conditions,Logistic regression,Default,1,0,131
+Binary,Job conditions,Logistic regression,Default,1,1,25
+Binary,Job conditions,Logistic regression,Training-tuned threshold,0,0,612
+Binary,Job conditions,Logistic regression,Training-tuned threshold,0,1,146
+Binary,Job conditions,Logistic regression,Training-tuned threshold,1,0,68
+Binary,Job conditions,Logistic regression,Training-tuned threshold,1,1,88
+Binary,Job conditions,Decision tree,Default,0,0,481
+Binary,Job conditions,Decision tree,Default,0,1,277
+Binary,Job conditions,Decision tree,Default,1,0,51
+Binary,Job conditions,Decision tree,Default,1,1,105
+Binary,Job conditions,Decision tree,Training-tuned threshold,0,0,658
+Binary,Job conditions,Decision tree,Training-tuned threshold,0,1,100
+Binary,Job conditions,Decision tree,Training-tuned threshold,1,0,84
+Binary,Job conditions,Decision tree,Training-tuned threshold,1,1,72
+Binary,Job conditions,Keras,Default,0,0,479
+Binary,Job conditions,Keras,Default,0,1,279
+Binary,Job conditions,Keras,Default,1,0,38
+Binary,Job conditions,Keras,Default,1,1,118
+Binary,Job conditions,Keras,Training-tuned threshold,0,0,507
+Binary,Job conditions,Keras,Training-tuned threshold,0,1,251
+Binary,Job conditions,Keras,Training-tuned threshold,1,0,45
+Binary,Job conditions,Keras,Training-tuned threshold,1,1,111
+Binary,All features,Random forest,Default,0,0,582
+Binary,All features,Random forest,Default,0,1,176
+Binary,All features,Random forest,Default,1,0,57
+Binary,All features,Random forest,Default,1,1,99
+Binary,All features,Random forest,Training-tuned threshold,0,0,591
+Binary,All features,Random forest,Training-tuned threshold,0,1,167
+Binary,All features,Random forest,Training-tuned threshold,1,0,60
+Binary,All features,Random forest,Training-tuned threshold,1,1,96
+Binary,All features,Logistic regression,Default,0,0,739
+Binary,All features,Logistic regression,Default,0,1,19
+Binary,All features,Logistic regression,Default,1,0,127
+Binary,All features,Logistic regression,Default,1,1,29
+Binary,All features,Logistic regression,Training-tuned threshold,0,0,557
+Binary,All features,Logistic regression,Training-tuned threshold,0,1,201
+Binary,All features,Logistic regression,Training-tuned threshold,1,0,59
+Binary,All features,Logistic regression,Training-tuned threshold,1,1,97
+Binary,All features,Decision tree,Default,0,0,658
+Binary,All features,Decision tree,Default,0,1,100
+Binary,All features,Decision tree,Default,1,0,84
+Binary,All features,Decision tree,Default,1,1,72
+Binary,All features,Decision tree,Training-tuned threshold,0,0,658
+Binary,All features,Decision tree,Training-tuned threshold,0,1,100
+Binary,All features,Decision tree,Training-tuned threshold,1,0,84
+Binary,All features,Decision tree,Training-tuned threshold,1,1,72
+Binary,All features,Keras,Default,0,0,739
+Binary,All features,Keras,Default,0,1,19
+Binary,All features,Keras,Default,1,0,130
+Binary,All features,Keras,Default,1,1,26
+Binary,All features,Keras,Training-tuned threshold,0,0,580
+Binary,All features,Keras,Training-tuned threshold,0,1,178
+Binary,All features,Keras,Training-tuned threshold,1,0,68
+Binary,All features,Keras,Training-tuned threshold,1,1,88
+Four-class,Baseline,Random forest,Default,1,1,49
+Four-class,Baseline,Random forest,Default,1,2,43
+Four-class,Baseline,Random forest,Default,1,3,28
+Four-class,Baseline,Random forest,Default,1,4,36
+Four-class,Baseline,Random forest,Default,2,1,73
+Four-class,Baseline,Random forest,Default,2,2,93
+Four-class,Baseline,Random forest,Default,2,3,96
+Four-class,Baseline,Random forest,Default,2,4,61
+Four-class,Baseline,Random forest,Default,3,1,63
+Four-class,Baseline,Random forest,Default,3,2,78
+Four-class,Baseline,Random forest,Default,3,3,86
+Four-class,Baseline,Random forest,Default,3,4,76
+Four-class,Baseline,Random forest,Default,4,1,25
+Four-class,Baseline,Random forest,Default,4,2,31
+Four-class,Baseline,Random forest,Default,4,3,38
+Four-class,Baseline,Random forest,Default,4,4,38
+Four-class,Baseline,Logistic regression,Default,1,1,64
+Four-class,Baseline,Logistic regression,Default,1,2,28
+Four-class,Baseline,Logistic regression,Default,1,3,21
+Four-class,Baseline,Logistic regression,Default,1,4,43
+Four-class,Baseline,Logistic regression,Default,2,1,99
+Four-class,Baseline,Logistic regression,Default,2,2,75
+Four-class,Baseline,Logistic regression,Default,2,3,69
+Four-class,Baseline,Logistic regression,Default,2,4,80
+Four-class,Baseline,Logistic regression,Default,3,1,63
+Four-class,Baseline,Logistic regression,Default,3,2,66
+Four-class,Baseline,Logistic regression,Default,3,3,52
+Four-class,Baseline,Logistic regression,Default,3,4,122
+Four-class,Baseline,Logistic regression,Default,4,1,30
+Four-class,Baseline,Logistic regression,Default,4,2,22
+Four-class,Baseline,Logistic regression,Default,4,3,24
+Four-class,Baseline,Logistic regression,Default,4,4,56
+Four-class,Baseline,Decision tree,Default,1,1,64
+Four-class,Baseline,Decision tree,Default,1,2,36
+Four-class,Baseline,Decision tree,Default,1,3,12
+Four-class,Baseline,Decision tree,Default,1,4,44
+Four-class,Baseline,Decision tree,Default,2,1,105
+Four-class,Baseline,Decision tree,Default,2,2,112
+Four-class,Baseline,Decision tree,Default,2,3,21
+Four-class,Baseline,Decision tree,Default,2,4,85
+Four-class,Baseline,Decision tree,Default,3,1,96
+Four-class,Baseline,Decision tree,Default,3,2,71
+Four-class,Baseline,Decision tree,Default,3,3,31
+Four-class,Baseline,Decision tree,Default,3,4,105
+Four-class,Baseline,Decision tree,Default,4,1,36
+Four-class,Baseline,Decision tree,Default,4,2,32
+Four-class,Baseline,Decision tree,Default,4,3,19
+Four-class,Baseline,Decision tree,Default,4,4,45
+Four-class,Baseline,Keras,Default,1,1,61
+Four-class,Baseline,Keras,Default,1,2,38
+Four-class,Baseline,Keras,Default,1,3,19
+Four-class,Baseline,Keras,Default,1,4,38
+Four-class,Baseline,Keras,Default,2,1,94
+Four-class,Baseline,Keras,Default,2,2,91
+Four-class,Baseline,Keras,Default,2,3,55
+Four-class,Baseline,Keras,Default,2,4,83
+Four-class,Baseline,Keras,Default,3,1,63
+Four-class,Baseline,Keras,Default,3,2,74
+Four-class,Baseline,Keras,Default,3,3,47
+Four-class,Baseline,Keras,Default,3,4,119
+Four-class,Baseline,Keras,Default,4,1,26
+Four-class,Baseline,Keras,Default,4,2,28
+Four-class,Baseline,Keras,Default,4,3,21
+Four-class,Baseline,Keras,Default,4,4,57
+Four-class,ISSP fit + O*NET,Random forest,Default,1,1,62
+Four-class,ISSP fit + O*NET,Random forest,Default,1,2,61
+Four-class,ISSP fit + O*NET,Random forest,Default,1,3,26
+Four-class,ISSP fit + O*NET,Random forest,Default,1,4,7
+Four-class,ISSP fit + O*NET,Random forest,Default,2,1,98
+Four-class,ISSP fit + O*NET,Random forest,Default,2,2,123
+Four-class,ISSP fit + O*NET,Random forest,Default,2,3,75
+Four-class,ISSP fit + O*NET,Random forest,Default,2,4,27
+Four-class,ISSP fit + O*NET,Random forest,Default,3,1,54
+Four-class,ISSP fit + O*NET,Random forest,Default,3,2,87
+Four-class,ISSP fit + O*NET,Random forest,Default,3,3,84
+Four-class,ISSP fit + O*NET,Random forest,Default,3,4,78
+Four-class,ISSP fit + O*NET,Random forest,Default,4,1,9
+Four-class,ISSP fit + O*NET,Random forest,Default,4,2,14
+Four-class,ISSP fit + O*NET,Random forest,Default,4,3,33
+Four-class,ISSP fit + O*NET,Random forest,Default,4,4,76
+Four-class,ISSP fit + O*NET,Logistic regression,Default,1,1,84
+Four-class,ISSP fit + O*NET,Logistic regression,Default,1,2,48
+Four-class,ISSP fit + O*NET,Logistic regression,Default,1,3,16
+Four-class,ISSP fit + O*NET,Logistic regression,Default,1,4,8
+Four-class,ISSP fit + O*NET,Logistic regression,Default,2,1,114
+Four-class,ISSP fit + O*NET,Logistic regression,Default,2,2,117
+Four-class,ISSP fit + O*NET,Logistic regression,Default,2,3,62
+Four-class,ISSP fit + O*NET,Logistic regression,Default,2,4,30
+Four-class,ISSP fit + O*NET,Logistic regression,Default,3,1,64
+Four-class,ISSP fit + O*NET,Logistic regression,Default,3,2,79
+Four-class,ISSP fit + O*NET,Logistic regression,Default,3,3,68
+Four-class,ISSP fit + O*NET,Logistic regression,Default,3,4,92
+Four-class,ISSP fit + O*NET,Logistic regression,Default,4,1,12
+Four-class,ISSP fit + O*NET,Logistic regression,Default,4,2,10
+Four-class,ISSP fit + O*NET,Logistic regression,Default,4,3,34
+Four-class,ISSP fit + O*NET,Logistic regression,Default,4,4,76
+Four-class,ISSP fit + O*NET,Decision tree,Default,1,1,61
+Four-class,ISSP fit + O*NET,Decision tree,Default,1,2,75
+Four-class,ISSP fit + O*NET,Decision tree,Default,1,3,16
+Four-class,ISSP fit + O*NET,Decision tree,Default,1,4,4
+Four-class,ISSP fit + O*NET,Decision tree,Default,2,1,94
+Four-class,ISSP fit + O*NET,Decision tree,Default,2,2,169
+Four-class,ISSP fit + O*NET,Decision tree,Default,2,3,41
+Four-class,ISSP fit + O*NET,Decision tree,Default,2,4,19
+Four-class,ISSP fit + O*NET,Decision tree,Default,3,1,73
+Four-class,ISSP fit + O*NET,Decision tree,Default,3,2,109
+Four-class,ISSP fit + O*NET,Decision tree,Default,3,3,63
+Four-class,ISSP fit + O*NET,Decision tree,Default,3,4,58
+Four-class,ISSP fit + O*NET,Decision tree,Default,4,1,23
+Four-class,ISSP fit + O*NET,Decision tree,Default,4,2,13
+Four-class,ISSP fit + O*NET,Decision tree,Default,4,3,32
+Four-class,ISSP fit + O*NET,Decision tree,Default,4,4,64
+Four-class,ISSP fit + O*NET,Keras,Default,1,1,77
+Four-class,ISSP fit + O*NET,Keras,Default,1,2,50
+Four-class,ISSP fit + O*NET,Keras,Default,1,3,19
+Four-class,ISSP fit + O*NET,Keras,Default,1,4,10
+Four-class,ISSP fit + O*NET,Keras,Default,2,1,113
+Four-class,ISSP fit + O*NET,Keras,Default,2,2,99
+Four-class,ISSP fit + O*NET,Keras,Default,2,3,67
+Four-class,ISSP fit + O*NET,Keras,Default,2,4,44
+Four-class,ISSP fit + O*NET,Keras,Default,3,1,53
+Four-class,ISSP fit + O*NET,Keras,Default,3,2,65
+Four-class,ISSP fit + O*NET,Keras,Default,3,3,79
+Four-class,ISSP fit + O*NET,Keras,Default,3,4,106
+Four-class,ISSP fit + O*NET,Keras,Default,4,1,14
+Four-class,ISSP fit + O*NET,Keras,Default,4,2,6
+Four-class,ISSP fit + O*NET,Keras,Default,4,3,24
+Four-class,ISSP fit + O*NET,Keras,Default,4,4,88
+Four-class,Job conditions,Random forest,Default,1,1,93
+Four-class,Job conditions,Random forest,Default,1,2,38
+Four-class,Job conditions,Random forest,Default,1,3,21
+Four-class,Job conditions,Random forest,Default,1,4,4
+Four-class,Job conditions,Random forest,Default,2,1,103
+Four-class,Job conditions,Random forest,Default,2,2,127
+Four-class,Job conditions,Random forest,Default,2,3,68
+Four-class,Job conditions,Random forest,Default,2,4,25
+Four-class,Job conditions,Random forest,Default,3,1,34
+Four-class,Job conditions,Random forest,Default,3,2,96
+Four-class,Job conditions,Random forest,Default,3,3,113
+Four-class,Job conditions,Random forest,Default,3,4,60
+Four-class,Job conditions,Random forest,Default,4,1,11
+Four-class,Job conditions,Random forest,Default,4,2,10
+Four-class,Job conditions,Random forest,Default,4,3,31
+Four-class,Job conditions,Random forest,Default,4,4,80
+Four-class,Job conditions,Logistic regression,Default,1,1,39
+Four-class,Job conditions,Logistic regression,Default,1,2,97
+Four-class,Job conditions,Logistic regression,Default,1,3,18
+Four-class,Job conditions,Logistic regression,Default,1,4,2
+Four-class,Job conditions,Logistic regression,Default,2,1,29
+Four-class,Job conditions,Logistic regression,Default,2,2,210
+Four-class,Job conditions,Logistic regression,Default,2,3,76
+Four-class,Job conditions,Logistic regression,Default,2,4,8
+Four-class,Job conditions,Logistic regression,Default,3,1,3
+Four-class,Job conditions,Logistic regression,Default,3,2,126
+Four-class,Job conditions,Logistic regression,Default,3,3,149
+Four-class,Job conditions,Logistic regression,Default,3,4,25
+Four-class,Job conditions,Logistic regression,Default,4,1,4
+Four-class,Job conditions,Logistic regression,Default,4,2,14
+Four-class,Job conditions,Logistic regression,Default,4,3,63
+Four-class,Job conditions,Logistic regression,Default,4,4,51
+Four-class,Job conditions,Decision tree,Default,1,1,74
+Four-class,Job conditions,Decision tree,Default,1,2,48
+Four-class,Job conditions,Decision tree,Default,1,3,27
+Four-class,Job conditions,Decision tree,Default,1,4,7
+Four-class,Job conditions,Decision tree,Default,2,1,85
+Four-class,Job conditions,Decision tree,Default,2,2,147
+Four-class,Job conditions,Decision tree,Default,2,3,67
+Four-class,Job conditions,Decision tree,Default,2,4,24
+Four-class,Job conditions,Decision tree,Default,3,1,26
+Four-class,Job conditions,Decision tree,Default,3,2,100
+Four-class,Job conditions,Decision tree,Default,3,3,113
+Four-class,Job conditions,Decision tree,Default,3,4,64
+Four-class,Job conditions,Decision tree,Default,4,1,11
+Four-class,Job conditions,Decision tree,Default,4,2,16
+Four-class,Job conditions,Decision tree,Default,4,3,37
+Four-class,Job conditions,Decision tree,Default,4,4,68
+Four-class,Job conditions,Keras,Default,1,1,89
+Four-class,Job conditions,Keras,Default,1,2,43
+Four-class,Job conditions,Keras,Default,1,3,22
+Four-class,Job conditions,Keras,Default,1,4,2
+Four-class,Job conditions,Keras,Default,2,1,114
+Four-class,Job conditions,Keras,Default,2,2,109
+Four-class,Job conditions,Keras,Default,2,3,74
+Four-class,Job conditions,Keras,Default,2,4,26
+Four-class,Job conditions,Keras,Default,3,1,36
+Four-class,Job conditions,Keras,Default,3,2,82
+Four-class,Job conditions,Keras,Default,3,3,117
+Four-class,Job conditions,Keras,Default,3,4,68
+Four-class,Job conditions,Keras,Default,4,1,10
+Four-class,Job conditions,Keras,Default,4,2,10
+Four-class,Job conditions,Keras,Default,4,3,30
+Four-class,Job conditions,Keras,Default,4,4,82
+Four-class,All features,Random forest,Default,1,1,88
+Four-class,All features,Random forest,Default,1,2,42
+Four-class,All features,Random forest,Default,1,3,22
+Four-class,All features,Random forest,Default,1,4,4
+Four-class,All features,Random forest,Default,2,1,98
+Four-class,All features,Random forest,Default,2,2,132
+Four-class,All features,Random forest,Default,2,3,72
+Four-class,All features,Random forest,Default,2,4,21
+Four-class,All features,Random forest,Default,3,1,37
+Four-class,All features,Random forest,Default,3,2,89
+Four-class,All features,Random forest,Default,3,3,124
+Four-class,All features,Random forest,Default,3,4,53
+Four-class,All features,Random forest,Default,4,1,11
+Four-class,All features,Random forest,Default,4,2,9
+Four-class,All features,Random forest,Default,4,3,41
+Four-class,All features,Random forest,Default,4,4,71
+Four-class,All features,Logistic regression,Default,1,1,44
+Four-class,All features,Logistic regression,Default,1,2,89
+Four-class,All features,Logistic regression,Default,1,3,21
+Four-class,All features,Logistic regression,Default,1,4,2
+Four-class,All features,Logistic regression,Default,2,1,38
+Four-class,All features,Logistic regression,Default,2,2,193
+Four-class,All features,Logistic regression,Default,2,3,82
+Four-class,All features,Logistic regression,Default,2,4,10
+Four-class,All features,Logistic regression,Default,3,1,5
+Four-class,All features,Logistic regression,Default,3,2,134
+Four-class,All features,Logistic regression,Default,3,3,133
+Four-class,All features,Logistic regression,Default,3,4,31
+Four-class,All features,Logistic regression,Default,4,1,4
+Four-class,All features,Logistic regression,Default,4,2,14
+Four-class,All features,Logistic regression,Default,4,3,65
+Four-class,All features,Logistic regression,Default,4,4,49
+Four-class,All features,Decision tree,Default,1,1,78
+Four-class,All features,Decision tree,Default,1,2,48
+Four-class,All features,Decision tree,Default,1,3,25
+Four-class,All features,Decision tree,Default,1,4,5
+Four-class,All features,Decision tree,Default,2,1,93
+Four-class,All features,Decision tree,Default,2,2,147
+Four-class,All features,Decision tree,Default,2,3,65
+Four-class,All features,Decision tree,Default,2,4,18
+Four-class,All features,Decision tree,Default,3,1,33
+Four-class,All features,Decision tree,Default,3,2,100
+Four-class,All features,Decision tree,Default,3,3,110
+Four-class,All features,Decision tree,Default,3,4,60
+Four-class,All features,Decision tree,Default,4,1,13
+Four-class,All features,Decision tree,Default,4,2,16
+Four-class,All features,Decision tree,Default,4,3,36
+Four-class,All features,Decision tree,Default,4,4,67
+Four-class,All features,Keras,Default,1,1,93
+Four-class,All features,Keras,Default,1,2,35
+Four-class,All features,Keras,Default,1,3,24
+Four-class,All features,Keras,Default,1,4,4
+Four-class,All features,Keras,Default,2,1,121
+Four-class,All features,Keras,Default,2,2,114
+Four-class,All features,Keras,Default,2,3,60
+Four-class,All features,Keras,Default,2,4,28
+Four-class,All features,Keras,Default,3,1,47
+Four-class,All features,Keras,Default,3,2,83
+Four-class,All features,Keras,Default,3,3,103
+Four-class,All features,Keras,Default,3,4,70
+Four-class,All features,Keras,Default,4,1,14
+Four-class,All features,Keras,Default,4,2,5
+Four-class,All features,Keras,Default,4,3,30
+Four-class,All features,Keras,Default,4,4,83

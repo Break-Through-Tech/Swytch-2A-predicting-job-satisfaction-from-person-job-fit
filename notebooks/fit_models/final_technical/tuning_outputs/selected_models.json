@@ -1,0 +1,520 @@
+[
+  {
+    "task": "Binary",
+    "variant": "Baseline",
+    "family": "Random forest",
+    "candidate": 1,
+    "parameters": {
+      "class_weight": null,
+      "max_depth": 4,
+      "min_samples_leaf": 25
+    },
+    "cv_mean": 0.24741748508559347,
+    "cv_std": 0.014410673542619717,
+    "train_mean": 0.3395697513828954,
+    "final_epochs": null,
+    "threshold": 0.18
+  },
+  {
+    "task": "Binary",
+    "variant": "Baseline",
+    "family": "Logistic regression",
+    "candidate": 0,
+    "parameters": {
+      "C": 0.1,
+      "class_weight": null
+    },
+    "cv_mean": 0.24055027060994447,
+    "cv_std": 0.014414037034778839,
+    "train_mean": 0.28772433867555314,
+    "final_epochs": null,
+    "threshold": 0.18
+  },
+  {
+    "task": "Binary",
+    "variant": "Baseline",
+    "family": "Decision tree",
+    "candidate": 7,
+    "parameters": {
+      "max_depth": null,
+      "min_samples_leaf": 25
+    },
+    "cv_mean": 0.21064278623213328,
+    "cv_std": 0.009654752772267594,
+    "train_mean": 0.35983214610914493,
+    "final_epochs": null,
+    "threshold": 0.16
+  },
+  {
+    "task": "Binary",
+    "variant": "Baseline",
+    "family": "Keras",
+    "candidate": 1,
+    "parameters": {
+      "units": [
+        64,
+        32
+      ],
+      "dropout": 0.3,
+      "balanced": true
+    },
+    "cv_mean": 0.23167239860207545,
+    "cv_std": 0.017731543250442395,
+    "train_mean": 0.3636470866558958,
+    "final_epochs": 30,
+    "threshold": 0.44
+  },
+  {
+    "task": "Binary",
+    "variant": "ISSP fit + O*NET",
+    "family": "Random forest",
+    "candidate": 8,
+    "parameters": {
+      "class_weight": "balanced",
+      "max_depth": 8,
+      "min_samples_leaf": 5
+    },
+    "cv_mean": 0.3073504581260738,
+    "cv_std": 0.026727787304592687,
+    "train_mean": 0.7247374640516698,
+    "final_epochs": null,
+    "threshold": 0.5
+  },
+  {
+    "task": "Binary",
+    "variant": "ISSP fit + O*NET",
+    "family": "Logistic regression",
+    "candidate": 1,
+    "parameters": {
+      "C": 0.1,
+      "class_weight": "balanced"
+    },
+    "cv_mean": 0.3169994682084958,
+    "cv_std": 0.006583937503432373,
+    "train_mean": 0.3614595707578177,
+    "final_epochs": null,
+    "threshold": 0.52
+  },
+  {
+    "task": "Binary",
+    "variant": "ISSP fit + O*NET",
+    "family": "Decision tree",
+    "candidate": 5,
+    "parameters": {
+      "max_depth": 8,
+      "min_samples_leaf": 25
+    },
+    "cv_mean": 0.2577346481062891,
+    "cv_std": 0.007409814659454009,
+    "train_mean": 0.4012328372811669,
+    "final_epochs": null,
+    "threshold": 0.49
+  },
+  {
+    "task": "Binary",
+    "variant": "ISSP fit + O*NET",
+    "family": "Keras",
+    "candidate": 1,
+    "parameters": {
+      "units": [
+        64,
+        32
+      ],
+      "dropout": 0.3,
+      "balanced": true
+    },
+    "cv_mean": 0.3094953587045814,
+    "cv_std": 0.02852471589946987,
+    "train_mean": 0.45918395461325817,
+    "final_epochs": 19,
+    "threshold": 0.49
+  },
+  {
+    "task": "Binary",
+    "variant": "Job conditions",
+    "family": "Random forest",
+    "candidate": 11,
+    "parameters": {
+      "class_weight": "balanced",
+      "max_depth": null,
+      "min_samples_leaf": 25
+    },
+    "cv_mean": 0.4292508177902444,
+    "cv_std": 0.02482447338544651,
+    "train_mean": 0.5405801819463624,
+    "final_epochs": null,
+    "threshold": 0.55
+  },
+  {
+    "task": "Binary",
+    "variant": "Job conditions",
+    "family": "Logistic regression",
+    "candidate": 0,
+    "parameters": {
+      "C": 0.1,
+      "class_weight": null
+    },
+    "cv_mean": 0.4141885137348607,
+    "cv_std": 0.013491046825089758,
+    "train_mean": 0.4638657990803538,
+    "final_epochs": null,
+    "threshold": 0.23
+  },
+  {
+    "task": "Binary",
+    "variant": "Job conditions",
+    "family": "Decision tree",
+    "candidate": 0,
+    "parameters": {
+      "max_depth": 3,
+      "min_samples_leaf": 10
+    },
+    "cv_mean": 0.3647513420150997,
+    "cv_std": 0.01509572156230196,
+    "train_mean": 0.3859681748852011,
+    "final_epochs": null,
+    "threshold": 0.72
+  },
+  {
+    "task": "Binary",
+    "variant": "Job conditions",
+    "family": "Keras",
+    "candidate": 1,
+    "parameters": {
+      "units": [
+        64,
+        32
+      ],
+      "dropout": 0.3,
+      "balanced": true
+    },
+    "cv_mean": 0.40489904780790503,
+    "cv_std": 0.02560017514866259,
+    "train_mean": 0.5121916940520076,
+    "final_epochs": 18,
+    "threshold": 0.54
+  },
+  {
+    "task": "Binary",
+    "variant": "All features",
+    "family": "Random forest",
+    "candidate": 8,
+    "parameters": {
+      "class_weight": "balanced",
+      "max_depth": 8,
+      "min_samples_leaf": 5
+    },
+    "cv_mean": 0.4295885057342966,
+    "cv_std": 0.031133459702044248,
+    "train_mean": 0.8127384263341498,
+    "final_epochs": null,
+    "threshold": 0.51
+  },
+  {
+    "task": "Binary",
+    "variant": "All features",
+    "family": "Logistic regression",
+    "candidate": 0,
+    "parameters": {
+      "C": 0.1,
+      "class_weight": null
+    },
+    "cv_mean": 0.4054169854443101,
+    "cv_std": 0.027097882385866433,
+    "train_mean": 0.4797748958527523,
+    "final_epochs": null,
+    "threshold": 0.2
+  },
+  {
+    "task": "Binary",
+    "variant": "All features",
+    "family": "Decision tree",
+    "candidate": 0,
+    "parameters": {
+      "max_depth": 3,
+      "min_samples_leaf": 10
+    },
+    "cv_mean": 0.3623930970052795,
+    "cv_std": 0.015596138940741596,
+    "train_mean": 0.3841135513934814,
+    "final_epochs": null,
+    "threshold": 0.72
+  },
+  {
+    "task": "Binary",
+    "variant": "All features",
+    "family": "Keras",
+    "candidate": 2,
+    "parameters": {
+      "units": [
+        32
+      ],
+      "dropout": 0.2,
+      "balanced": false
+    },
+    "cv_mean": 0.38984715673672277,
+    "cv_std": 0.04650237836281309,
+    "train_mean": 0.5845012631214765,
+    "final_epochs": 24,
+    "threshold": 0.22
+  },
+  {
+    "task": "Four-class",
+    "variant": "Baseline",
+    "family": "Random forest",
+    "candidate": 10,
+    "parameters": {
+      "class_weight": "balanced",
+      "max_depth": null,
+      "min_samples_leaf": 5
+    },
+    "cv_mean": 0.28519665410388806,
+    "cv_std": 0.014390165391433504,
+    "train_mean": 0.7012580547248781,
+    "final_epochs": null,
+    "threshold": 0.5
+  },
+  {
+    "task": "Four-class",
+    "variant": "Baseline",
+    "family": "Logistic regression",
+    "candidate": 1,
+    "parameters": {
+      "C": 0.1,
+      "class_weight": "balanced"
+    },
+    "cv_mean": 0.2794252694853461,
+    "cv_std": 0.01764013121940227,
+    "train_mean": 0.3184649728938454,
+    "final_epochs": null,
+    "threshold": 0.5
+  },
+  {
+    "task": "Four-class",
+    "variant": "Baseline",
+    "family": "Decision tree",
+    "candidate": 5,
+    "parameters": {
+      "max_depth": 8,
+      "min_samples_leaf": 25
+    },
+    "cv_mean": 0.2754382717813018,
+    "cv_std": 0.015001275939874978,
+    "train_mean": 0.37830444484617604,
+    "final_epochs": null,
+    "threshold": 0.5
+  },
+  {
+    "task": "Four-class",
+    "variant": "Baseline",
+    "family": "Keras",
+    "candidate": 0,
+    "parameters": {
+      "units": [
+        32
+      ],
+      "dropout": 0.2,
+      "balanced": true
+    },
+    "cv_mean": 0.2733917136580414,
+    "cv_std": 0.011069087843123056,
+    "train_mean": 0.3581332265147427,
+    "final_epochs": 30,
+    "threshold": 0.5
+  },
+  {
+    "task": "Four-class",
+    "variant": "ISSP fit + O*NET",
+    "family": "Random forest",
+    "candidate": 10,
+    "parameters": {
+      "class_weight": "balanced",
+      "max_depth": null,
+      "min_samples_leaf": 5
+    },
+    "cv_mean": 0.3882198222911389,
+    "cv_std": 0.006293668924413312,
+    "train_mean": 0.7584936625342991,
+    "final_epochs": null,
+    "threshold": 0.5
+  },
+  {
+    "task": "Four-class",
+    "variant": "ISSP fit + O*NET",
+    "family": "Logistic regression",
+    "candidate": 1,
+    "parameters": {
+      "C": 0.1,
+      "class_weight": "balanced"
+    },
+    "cv_mean": 0.3806758476393843,
+    "cv_std": 0.0144005570888576,
+    "train_mean": 0.4112415844354084,
+    "final_epochs": null,
+    "threshold": 0.5
+  },
+  {
+    "task": "Four-class",
+    "variant": "ISSP fit + O*NET",
+    "family": "Decision tree",
+    "candidate": 1,
+    "parameters": {
+      "max_depth": 3,
+      "min_samples_leaf": 25
+    },
+    "cv_mean": 0.37163023651974053,
+    "cv_std": 0.028605427741333594,
+    "train_mean": 0.38800025060288235,
+    "final_epochs": null,
+    "threshold": 0.5
+  },
+  {
+    "task": "Four-class",
+    "variant": "ISSP fit + O*NET",
+    "family": "Keras",
+    "candidate": 1,
+    "parameters": {
+      "units": [
+        64,
+        32
+      ],
+      "dropout": 0.3,
+      "balanced": true
+    },
+    "cv_mean": 0.3817912218034205,
+    "cv_std": 0.010636580310965758,
+    "train_mean": 0.452468491755297,
+    "final_epochs": 28,
+    "threshold": 0.5
+  },
+  {
+    "task": "Four-class",
+    "variant": "Job conditions",
+    "family": "Random forest",
+    "candidate": 8,
+    "parameters": {
+      "class_weight": "balanced",
+      "max_depth": 8,
+      "min_samples_leaf": 5
+    },
+    "cv_mean": 0.468249344275861,
+    "cv_std": 0.002153308039875828,
+    "train_mean": 0.6736227639171611,
+    "final_epochs": null,
+    "threshold": 0.5
+  },
+  {
+    "task": "Four-class",
+    "variant": "Job conditions",
+    "family": "Logistic regression",
+    "candidate": 2,
+    "parameters": {
+      "C": 1.0,
+      "class_weight": null
+    },
+    "cv_mean": 0.4512392153992881,
+    "cv_std": 0.011003259182824762,
+    "train_mean": 0.48507294973557497,
+    "final_epochs": null,
+    "threshold": 0.5
+  },
+  {
+    "task": "Four-class",
+    "variant": "Job conditions",
+    "family": "Decision tree",
+    "candidate": 2,
+    "parameters": {
+      "max_depth": 5,
+      "min_samples_leaf": 10
+    },
+    "cv_mean": 0.46846964642058175,
+    "cv_std": 0.011526390013065777,
+    "train_mean": 0.5073045933151711,
+    "final_epochs": null,
+    "threshold": 0.5
+  },
+  {
+    "task": "Four-class",
+    "variant": "Job conditions",
+    "family": "Keras",
+    "candidate": 1,
+    "parameters": {
+      "units": [
+        64,
+        32
+      ],
+      "dropout": 0.3,
+      "balanced": true
+    },
+    "cv_mean": 0.4422923809355738,
+    "cv_std": 0.025697838013689016,
+    "train_mean": 0.5332023816379405,
+    "final_epochs": 30,
+    "threshold": 0.5
+  },
+  {
+    "task": "Four-class",
+    "variant": "All features",
+    "family": "Random forest",
+    "candidate": 10,
+    "parameters": {
+      "class_weight": "balanced",
+      "max_depth": null,
+      "min_samples_leaf": 5
+    },
+    "cv_mean": 0.45973198627943357,
+    "cv_std": 0.014509296183079317,
+    "train_mean": 0.8106913981279491,
+    "final_epochs": null,
+    "threshold": 0.5
+  },
+  {
+    "task": "Four-class",
+    "variant": "All features",
+    "family": "Logistic regression",
+    "candidate": 2,
+    "parameters": {
+      "C": 1.0,
+      "class_weight": null
+    },
+    "cv_mean": 0.45382634177324715,
+    "cv_std": 0.0209497393671978,
+    "train_mean": 0.5064587755848067,
+    "final_epochs": null,
+    "threshold": 0.5
+  },
+  {
+    "task": "Four-class",
+    "variant": "All features",
+    "family": "Decision tree",
+    "candidate": 3,
+    "parameters": {
+      "max_depth": 5,
+      "min_samples_leaf": 25
+    },
+    "cv_mean": 0.45577557053751966,
+    "cv_std": 0.02062593144059022,
+    "train_mean": 0.497309390599177,
+    "final_epochs": null,
+    "threshold": 0.5
+  },
+  {
+    "task": "Four-class",
+    "variant": "All features",
+    "family": "Keras",
+    "candidate": 1,
+    "parameters": {
+      "units": [
+        64,
+        32
+      ],
+      "dropout": 0.3,
+      "balanced": true
+    },
+    "cv_mean": 0.42927267739657066,
+    "cv_std": 0.009135845275270024,
+    "train_mean": 0.5514338062950878,
+    "final_epochs": 30,
+    "threshold": 0.5
+  }
+]

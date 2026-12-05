@@ -1,0 +1,10 @@
+score,subset,n,observed
+unmet_share_7,all,3656,3494
+unmet_share_7,train,2742,2609
+unmet_share_7,test,914,885
+severity_score_7,all,3656,3494
+severity_score_7,train,2742,2609
+severity_score_7,test,914,885
+weighted_severity_score_7,all,3656,3494
+weighted_severity_score_7,train,2742,2609
+weighted_severity_score_7,test,914,885

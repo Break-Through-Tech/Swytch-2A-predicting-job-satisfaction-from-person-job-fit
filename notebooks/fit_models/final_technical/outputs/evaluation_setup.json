@@ -1,0 +1,227 @@
+{
+  "seed": 42,
+  "sample_n": 3656,
+  "train_n": 2742,
+  "test_n": 914,
+  "targets": {
+    "Binary": "1 = completely satisfied; 0 = scores 2\u20137",
+    "Four-class": "1, 2, 3, 4; class 4 combines original scores 4\u20137"
+  },
+  "primary_metrics": {
+    "Binary": "average_precision",
+    "Four-class": "macro_f1"
+  },
+  "baseline_features": [
+    "age",
+    "educ_years",
+    "household_size",
+    "hours_worked_weekly",
+    "module_year",
+    "sex",
+    "marital_status",
+    "child_in_household",
+    "urban_rural",
+    "employment_relationship",
+    "supervises_others",
+    "union_member"
+  ],
+  "variants": {
+    "Dummy prior": [],
+    "Baseline": [],
+    "Unmet flags (7)": [
+      "unmet_job_security",
+      "unmet_income",
+      "unmet_advancement",
+      "unmet_interesting",
+      "unmet_independence",
+      "unmet_help_others",
+      "unmet_useful_society"
+    ],
+    "Unmet share (7)": [
+      "unmet_share_7"
+    ],
+    "Severity score (7)": [
+      "severity_score_7"
+    ],
+    "Weighted severity (7)": [
+      "weighted_severity_score_7"
+    ],
+    "Unmet flags (8)": [
+      "unmet_job_security",
+      "unmet_income",
+      "unmet_advancement",
+      "unmet_interesting",
+      "unmet_independence",
+      "unmet_help_others",
+      "unmet_useful_society",
+      "unmet_decide_hours"
+    ],
+    "ISSP fit + O*NET": [
+      "unmet_job_security",
+      "unmet_income",
+      "unmet_advancement",
+      "unmet_interesting",
+      "unmet_independence",
+      "unmet_help_others",
+      "unmet_useful_society",
+      "unmet_decide_hours",
+      "onet_autonomy",
+      "onet_autonomy_shortfall"
+    ],
+    "O*NET autonomy": [
+      "onet_autonomy"
+    ],
+    "O*NET autonomy + shortfall": [
+      "onet_autonomy",
+      "onet_autonomy_shortfall"
+    ],
+    "Job conditions": [
+      "actual_job_secure",
+      "actual_income_high",
+      "actual_advancement_high",
+      "actual_job_interesting",
+      "actual_work_independently",
+      "actual_help_others",
+      "actual_useful_society",
+      "working_hours_conditions"
+    ],
+    "Conditions + priorities": [
+      "actual_job_secure",
+      "actual_income_high",
+      "actual_advancement_high",
+      "actual_job_interesting",
+      "actual_work_independently",
+      "actual_help_others",
+      "actual_useful_society",
+      "working_hours_conditions",
+      "imp_job_security",
+      "imp_income",
+      "imp_advancement",
+      "imp_interesting",
+      "imp_independence",
+      "imp_help_others",
+      "imp_useful_society",
+      "imp_decide_hours"
+    ],
+    "Components + fit": [
+      "actual_job_secure",
+      "actual_income_high",
+      "actual_advancement_high",
+      "actual_job_interesting",
+      "actual_work_independently",
+      "actual_help_others",
+      "actual_useful_society",
+      "working_hours_conditions",
+      "imp_job_security",
+      "imp_income",
+      "imp_advancement",
+      "imp_interesting",
+      "imp_independence",
+      "imp_help_others",
+      "imp_useful_society",
+      "imp_decide_hours",
+      "unmet_job_security",
+      "unmet_income",
+      "unmet_advancement",
+      "unmet_interesting",
+      "unmet_independence",
+      "unmet_help_others",
+      "unmet_useful_society",
+      "unmet_decide_hours"
+    ],
+    "Components + severity score": [
+      "actual_job_secure",
+      "actual_income_high",
+      "actual_advancement_high",
+      "actual_job_interesting",
+      "actual_work_independently",
+      "actual_help_others",
+      "actual_useful_society",
+      "working_hours_conditions",
+      "imp_job_security",
+      "imp_income",
+      "imp_advancement",
+      "imp_interesting",
+      "imp_independence",
+      "imp_help_others",
+      "imp_useful_society",
+      "imp_decide_hours",
+      "severity_score_7"
+    ],
+    "Components + weighted score": [
+      "actual_job_secure",
+      "actual_income_high",
+      "actual_advancement_high",
+      "actual_job_interesting",
+      "actual_work_independently",
+      "actual_help_others",
+      "actual_useful_society",
+      "working_hours_conditions",
+      "imp_job_security",
+      "imp_income",
+      "imp_advancement",
+      "imp_interesting",
+      "imp_independence",
+      "imp_help_others",
+      "imp_useful_society",
+      "imp_decide_hours",
+      "weighted_severity_score_7"
+    ]
+  },
+  "rf_settings": {
+    "n_estimators": 200,
+    "max_depth": 8,
+    "min_samples_leaf": 25,
+    "class_weight": "balanced",
+    "max_features": "sqrt"
+  },
+  "model_choice": "Fixed comparison settings; no new tuning or selection on test scores.",
+  "threshold": "Default predict: binary 0.5; multiclass largest probability.",
+  "cross_validation": "Three shuffled stratified folds on training records, seed 42, shared across variants within task.",
+  "preprocessing": "Numeric median and categorical mode/one-hot fit separately inside each training fold; no global imputation.",
+  "fit_rules": {
+    "unmet_flags": "Importance 1\u20132 and condition 3\u20135; hours use provision codes 2\u20133. Unknown pairs remain missing.",
+    "unmet_share_7": "Number of unmet core priorities / 7, all seven pairs required.",
+    "severity_score_7": "Mean penalty / 3: affirmed conditions 1\u20132 -> 0; neutral 3 -> 1; disagree 4 -> 2; strongly disagree 5 -> 3. Only important attributes contribute.",
+    "weighted_severity_score_7": "Weighted penalty sum / (3 * sum of importance weights). Importance code 1 -> weight 2, code 2 -> 1, codes 3\u20135 -> 0. All seven pairs required. Zero if none important.",
+    "interpretation": "Research rules chosen without outcome fitting, not validated interval scales or SWYTCH proprietary scores. Neutral means not affirmed, not proven absence.",
+    "missingness": "Seven-pair aggregate scores need complete responses; flags can retain partial responses. Compare on complete-pair test records as sensitivity analysis; all people remain in training."
+  },
+  "bootstrap_draws": 500,
+  "interpretation": [
+    "Exploratory: existing test respondents have been examined before.",
+    "Unweighted associations; not causal effects or population estimates.",
+    "Intervals condition on trained models and omit training, occupation-cluster and survey-design uncertainty.",
+    "ISSP conditions are self-reported current-job information; O*NET is an occupation average.",
+    "New fixed-setting results are internally comparable, not replacements for earlier tuned benchmarks."
+  ],
+  "occupation_check": {
+    "crosswalk_mismatches": 0,
+    "ambiguous_isco_codes": [
+      3322,
+      7422,
+      5169
+    ],
+    "ambiguous_respondents": 27,
+    "ambiguity_handling": "Withhold O*NET attributes for conflicting one-to-many mappings; preserve source files and retain respondents.",
+    "usable_context_rows": 894,
+    "suppressed_context_rows": 0,
+    "occupation_descriptive_min_n": 20
+  },
+  "versions": {
+    "python": "3.14.0",
+    "pandas": "2.3.3",
+    "numpy": "2.3.5",
+    "sklearn": "1.9.0"
+  },
+  "source_sha256": {
+    "data/constructed_datasets/issp.csv": "fa39ec268197bf6dbfa12c6974adc324c10d55002064f442bdfd96ba90659a3f",
+    "data/crosswalks/isco2008_to_onet2019.csv": "9c80414aacc2bf1570e9c352af3a5e6c5a17c0b00b26d969d66d93bf1e4e3c3d",
+    "data/onet_work_context/freedom_to_make_decisions.csv": "f1f8e7011a25f47c0552a95f2525f63bd077aca9459bd3aeb0f410ef14d3ff74",
+    "data/onet_misc/occupation_data.csv": "a09eae1d6609686e44e05b7290993a1c8b523d8ca224bc0eedc194c855c3ee02",
+    "notebooks/fit_models/random_forest/job_fit_random_forest_assets/respondent_split.csv": "b742c7ce3cf8451a1cfe6ea9f3df3264b2cf8f397e27588146ff3125175fef49"
+  },
+  "analysis_sha256": "2172765b933775ce37cd8802ddcddd66fd6d96f2712517d472402e67c7e93d3a",
+  "executed_analysis_sha256": "bd30fa10605ac0f867f720609783dd318ec9c017727af7b765bea33cc413544a",
+  "source_revision_note": "The module description was edited after execution; executable statements and scoring rules are unchanged. The original execution hash is retained separately."
+}

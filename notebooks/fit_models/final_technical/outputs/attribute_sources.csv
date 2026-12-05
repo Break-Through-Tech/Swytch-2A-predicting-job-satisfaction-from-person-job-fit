@@ -1,0 +1,9 @@
+attribute,preference,job_condition,valid_pairs_all,valid_pairs_train,job_condition_source,onet_proxy
+Job security,imp_job_security,actual_job_secure,3583,2683,ISSP,No validated equivalent used
+High income,imp_income,actual_income_high,3582,2680,ISSP,No validated equivalent used
+Advancement,imp_advancement,actual_advancement_high,3578,2678,ISSP,No validated equivalent used
+Interesting work,imp_interesting,actual_job_interesting,3590,2687,ISSP,No validated equivalent used
+Independence,imp_independence,actual_work_independently,3586,2685,ISSP,Freedom to Make Decisions
+Helping others,imp_help_others,actual_help_others,3587,2685,ISSP,No validated equivalent used
+Useful to society,imp_useful_society,actual_useful_society,3575,2677,ISSP,No validated equivalent used
+Control over work hours,imp_decide_hours,working_hours_conditions,2732,2042,ISSP,No validated equivalent used
