@@ -89,8 +89,6 @@ After tuning, using background factors and original job-condition ratings:
 
 The forest has the highest observed test macro F1. Training validation narrowly preferred the tree (0.46847 versus 0.46825 for the forest), so the recorded selection remains the tree. The forest's improvement over the earlier model has a paired 95% interval of **−0.003 to +0.031**; this does not establish a clear gain.
 
-Full results, per-class scores, confusion matrices, and saved predictions are linked from the [findings report](notebooks/fit_models/final_technical/findings.html) and [tuning summary](notebooks/fit_models/final_technical/tuning_summary.html). Download or open the HTML files locally to view them; GitHub's file view shows their source.
-
 ## Setup and running the project
 
 The final runs used **Python 3.14.0**. Core versions are pinned in [requirements/base.txt](requirements/base.txt), notebook tools are listed in [requirements/notebooks.txt](requirements/notebooks.txt), and Keras/PyTorch versions are pinned in the [tuning requirements](notebooks/fit_models/final_technical/requirements-tuning.txt).
