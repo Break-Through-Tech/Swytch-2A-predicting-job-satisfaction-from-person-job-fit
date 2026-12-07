@@ -1,3 +1,5 @@
--r ../../../requirements.txt
+-r ../../../requirements/base.txt
+
+# Keras uses the PyTorch backend for the final neural-network comparison.
 keras==3.16.0
 torch==2.15.0

@@ -1,0 +1,7 @@
+# Dependencies for data analysis pipelines: versions used for the final model runs (Python 3.14).
+pandas==2.3.3
+numpy==2.3.5
+matplotlib==3.11.2
+scikit-learn==1.9.0
+scipy==1.18.0
+joblib==1.5.3
