@@ -1,4 +1,4 @@
-import os
+from pathlib import Path
 import re
 import pandas as pd
 
@@ -10,7 +10,8 @@ def clean_name(name):
 
 
 # 1. Read input dataset from repository path
-input_path = "data/onet_skills/transferable_skills.csv"
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+input_path = PROJECT_ROOT / "data/onet_skills/transferable_skills.csv"
 df = pd.read_csv(input_path)
 
 # 2. Clean element names and scale labels
@@ -52,9 +53,9 @@ ranked_df = (
 final_df = pd.merge(pivot_df, ranked_df, on="O*NET-SOC Code", how="left")
 
 # 7. Ensure target folder exists and export CSV
-output_dir = "data/formatted_onet"
-os.makedirs(output_dir, exist_ok=True)
-output_path = os.path.join(output_dir, "formatted_transferable_skills.csv")
+output_dir = PROJECT_ROOT / "data/formatted_onet"
+output_dir.mkdir(parents=True, exist_ok=True)
+output_path = output_dir / "formatted_transferable_skills.csv"
 
 final_df.to_csv(output_path, index=False)
 
